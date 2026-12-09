@@ -12,7 +12,8 @@ preguntas.json es una exportación de las pestañas TEMARIO, CULTURA GENERAL, AC
 Tests personalizados, filtros, exámenes originales, corrección inmediata o al final, explicación desplegable, historial y repaso de errores. Historial guardado en localStorage del dispositivo; sin cuenta ni sincronización. Una vez cargada correctamente la web en HTTPS, el service worker permite uso offline cuando los archivos están almacenados en caché.
 
 ## Estado del banco · 09/12/2026
-- 5447 preguntas tipo test y 137 modelos de examen tipo test publicados en el repositorio.
+- 5052 preguntas tipo test y 128 exámenes tipo test publicados; 4661 preguntas evaluables en test personalizado sin filtros ni descartes.
+- Se han eliminado 17 modelos redundantes (650 registros) de pruebas idénticas. Las preguntas repetidas en convocatorias distintas se mantienen y pueden aparecer juntas en un test. El grupo de repetición es informativo, no un filtro automático. Antes de importar nuevos modelos, comprobar municipio, convocatoria, fecha, enunciados, opciones y soluciones; conservar solo uno si son equivalentes.
 - 36 casos prácticos registrados en `casos.json`.
 - Últimas incorporaciones: Tiana (20 preguntas de auxiliar administrativo, respuestas de estudio no oficiales), Castelldefels (40 preguntas con solución oficial de 2020) y Sant Pol de Mar (4 supuestos de 2024, dos con criterios oficiales).
 - Se conserva la distinción entre respuesta oficial, respuesta de estudio y respuesta dudosa o excluida. No confundir extracción con validación de la vigencia normativa.
