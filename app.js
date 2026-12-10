@@ -69,7 +69,7 @@ function showCases(){if(!leave())return;session=null;app.innerHTML='<div class="
 
 $("homeNav").onclick=()=>{if(bank&&leave())home()};$("historyNav").onclick=()=>{if(bank)showHistory()};if($("casesNav"))$("casesNav").onclick=()=>{if(bank)showCases()};
 const PIN_KEY="opos-pin-unlocked-v1";
-const PIN_HASH="2a3d253e5273a3e67096224cca77d84c7fc096b0515320989df59d4b177636fe";
+const PIN_HASH="4162e4a359ba93cd0acae2746aadff52608c949b67a05f40f505d7123d1c05d2";
 function loadBank(){
 app.innerHTML='<section class="panel">Cargando banco de preguntas…</section>';
 fetch("preguntas.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(b=>{if(!Array.isArray(b.preguntas)||!Array.isArray(b.examenes))throw Error("Formato de datos");bank=b;exams=new Map(b.examenes.map(e=>[e.id,e]));home()}).catch(e=>{app.innerHTML='<section class="panel"><h2>No se pudo cargar el banco</h2><p>'+esc(e.message)+'</p><button id="reload" class="primary">Reintentar</button></section>';$("reload").onclick=()=>location.reload()});
