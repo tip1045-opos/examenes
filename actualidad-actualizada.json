@@ -1545,5 +1545,616 @@
     "fecha": "2026-12-10",
     "fuente": "https://press.vatican.va/content/leo-xiv/en/angelus/2026/documents/20261206-angelus.html",
     "explicacion": "El pontífice actual es León XIV, sucesor de Francisco."
+  },
+  "P-001162": {
+    "pregunta": "Qui ocupa la Direcció General de la Policia de la Generalitat de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Pere Ferrer i Sastre",
+      "Ramon Lamiel Villaró",
+      "Josep Lluís Trapero Álvarez",
+      "Daniel Limones Silva"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://direcciopublica.transparencia.gencat.cat/ca/agendas/josep-lluis-trapero-alvarez/eventos-pasados",
+    "explicacion": "Trapero és el director general de la Policia; Ferrer és un anterior titular, Limones dirigeix la coordinació de policies locals i Lamiel, el Servei Català de Trànsit."
+  },
+  "P-001319": {
+    "pregunta": "Qui ocupa la Direcció General de la Policia de la Generalitat de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Ramon Lamiel Villaró",
+      "Josep Lluís Trapero Álvarez",
+      "Daniel Limones Silva",
+      "Pere Ferrer i Sastre"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://direcciopublica.transparencia.gencat.cat/ca/agendas/josep-lluis-trapero-alvarez/eventos-pasados",
+    "explicacion": "Trapero és el director general de la Policia; Ferrer és un anterior titular, Limones dirigeix la coordinació de policies locals i Lamiel, el Servei Català de Trànsit."
+  },
+  "P-005691": {
+    "pregunta": "Qui ocupa la Direcció General de la Policia de la Generalitat de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Ramon Lamiel Villaró",
+      "Josep Lluís Trapero Álvarez",
+      "Daniel Limones Silva",
+      "Pere Ferrer i Sastre"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://direcciopublica.transparencia.gencat.cat/ca/agendas/josep-lluis-trapero-alvarez/eventos-pasados",
+    "explicacion": "Trapero és el director general de la Policia; Ferrer és un anterior titular, Limones dirigeix la coordinació de policies locals i Lamiel, el Servei Català de Trànsit."
+  },
+  "P-001364": {
+    "pregunta": "Qui ocupa la Direcció General de Coordinació de les Policies Locals de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Daniel Limones Silva",
+      "Josep Lluís Trapero Álvarez",
+      "Tomás Carrión Bernal",
+      "Ramon Lamiel Villaró"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://direcciopublica.transparencia.gencat.cat/ca/carrecs/daniel-limones-silva?start_date=2012-12-09",
+    "explicacion": "Limones exerceix el càrrec des del novembre de 2024; Trapero dirigeix la Policia, Carrión és secretari general d’Interior i Lamiel dirigeix Trànsit."
+  },
+  "P-005735": {
+    "pregunta": "Qui ocupa la Direcció General de Coordinació de les Policies Locals de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Ramon Lamiel Villaró",
+      "Daniel Limones Silva",
+      "Josep Lluís Trapero Álvarez",
+      "Tomás Carrión Bernal"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://direcciopublica.transparencia.gencat.cat/ca/carrecs/daniel-limones-silva?start_date=2012-12-09",
+    "explicacion": "Limones exerceix el càrrec des del novembre de 2024; Trapero dirigeix la Policia, Carrión és secretari general d’Interior i Lamiel dirigeix Trànsit."
+  },
+  "P-000123": {
+    "pregunta": "Qui ocupa el càrrec de fiscal general de l’Estat espanyol a 10 de desembre de 2026?",
+    "opciones": [
+      "Isabel Perelló Doménech",
+      "Teresa Peramato Martín",
+      "Álvaro García Ortiz",
+      "Dolores Delgado García"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.fiscal.es/w/t-p-m?delta=4&p_l_back_url=%2Fca-ES-VALENCIA%2Fbusqueda%3Fdelta%3D8%26start%3D599&p_l_back_url_title=Cerca&start=156",
+    "explicacion": "Peramato va ser nomenada pel Reial decret 1140/2025 i va prendre possessió l’11 de desembre de 2025. García Ortiz i Delgado són antics titulars; Perelló presideix el CGPJ."
+  },
+  "P-002748": {
+    "pregunta": "Qui ocupa el càrrec de fiscal general de l’Estat espanyol a 10 de desembre de 2026?",
+    "opciones": [
+      "Teresa Peramato Martín",
+      "Álvaro García Ortiz",
+      "Dolores Delgado García",
+      "Isabel Perelló Doménech"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.fiscal.es/w/t-p-m?delta=4&p_l_back_url=%2Fca-ES-VALENCIA%2Fbusqueda%3Fdelta%3D8%26start%3D599&p_l_back_url_title=Cerca&start=156",
+    "explicacion": "Peramato va ser nomenada pel Reial decret 1140/2025 i va prendre possessió l’11 de desembre de 2025. García Ortiz i Delgado són antics titulars; Perelló presideix el CGPJ."
+  },
+  "P-001514": {
+    "pregunta": "Qui exerceix la presidència de la Sala Segona (penal) del Tribunal Suprem a 10 de desembre de 2026?",
+    "opciones": [
+      "Pablo Llarena Conde",
+      "Julián Sánchez Melgar",
+      "Andrés Martínez Arrieta",
+      "Manuel Marchena Gómez"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-17122",
+    "explicacion": "Martínez Arrieta figura com a president de la Sala Segona en la composició oficial del Tribunal Suprem de 2026; Marchena és l’anterior president."
+  },
+  "P-004332": {
+    "pregunta": "Qui exerceix la presidència del Tribunal Superior de Justícia de Catalunya (TSJC) a 10 de desembre de 2026?",
+    "opciones": [
+      "Mercè Caso Señal",
+      "Jesús María Barrientos Pacho",
+      "Isabel Perelló Doménech",
+      "Teresa Peramato Martín"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.mjusticia.gob.es/es/ElMinisterio/GabineteComunicacion/Paginas/070425-nueva-presidenta-tsjc.aspx",
+    "explicacion": "Mercè Caso va prendre possessió el 7 d’abril de 2025 i va rellevar Barrientos; Perelló presideix el Suprem i el CGPJ; Peramato és fiscal general."
+  },
+  "P-006316": {
+    "pregunta": "Qui exerceix la presidència del Tribunal Suprem i del Consell General del Poder Judicial a 10 de desembre de 2026?",
+    "opciones": [
+      "Isabel Perelló Doménech",
+      "Mercè Caso Señal",
+      "Teresa Peramato Martín",
+      "Cándido Conde-Pumpido Tourón"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.mpr.gob.es/prencom/notas/paginas/2025/070425-nueva-presidenta-tsjc.aspx",
+    "explicacion": "Perelló presideix simultàniament ambdós òrgans. Caso presideix el TSJC, Peramato és fiscal general i Conde-Pumpido ha presidit el Tribunal Constitucional."
+  },
+  "P-006377": {
+    "pregunta": "Qui ocupa el càrrec de Síndic o Síndica de Greuges de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Rafael Ribó i Massó",
+      "Llum Rodríguez Rodríguez",
+      "Mercè Caso Señal",
+      "Esther Giménez-Salinas i Colomer"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.sindic.cat/ES/page.asp?id=620",
+    "explicacion": "Giménez-Salinas exerceix des del 14 de juliol de 2022; Ribó va ser el seu predecessor. Rodríguez és síndica major de Comptes i Caso presideix el TSJC."
+  },
+  "P-004390": {
+    "pregunta": "Qui ocupa la Secretaria General del Departament d’Economia i Finances de la Generalitat a 10 de desembre de 2026?",
+    "opciones": [
+      "Albert Dalmau Miranda",
+      "Tomás Carrión Bernal",
+      "Juli Fernández Iruela",
+      "Alícia Romero Llano"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://direcciopublica.transparencia.gencat.cat/ca/carrecs/juli-fernandez-iruela",
+    "explicacion": "Juli Fernández és secretari general d’Economia i Finances, no s’ha de confondre amb la titular del Departament ni amb el secretari general d’Interior."
+  },
+  "P-001742": {
+    "pregunta": "Qui presidia el Senat durant la XV legislatura de les Corts Generals, dissoltes el 6 d’octubre de 2026?",
+    "opciones": [
+      "Pío García-Escudero Márquez",
+      "Juan José Lucas Giménez",
+      "Pedro Rollán Ojeda",
+      "Ander Gil García"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.senado.es/web/composicionorganizacion/organossenado/presidente/agendapresidente/index.html?d=18102026",
+    "explicacion": "Pedro Rollán va presidir el Senat durant la XV legislatura. La sessió constitutiva de la XVI està prevista per al 23 de desembre de 2026; no s’anticipa el resultat."
+  },
+  "P-004413": {
+    "pregunta": "Qui presidia el Senat durant la XV legislatura de les Corts Generals, dissoltes el 6 d’octubre de 2026?",
+    "opciones": [
+      "Ander Gil García",
+      "Pío García-Escudero Márquez",
+      "Juan José Lucas Giménez",
+      "Pedro Rollán Ojeda"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.senado.es/web/composicionorganizacion/organossenado/presidente/agendapresidente/index.html?d=18102026",
+    "explicacion": "Pedro Rollán va presidir el Senat durant la XV legislatura. La sessió constitutiva de la XVI està prevista per al 23 de desembre de 2026; no s’anticipa el resultat."
+  },
+  "P-002940": {
+    "pregunta": "Qui presidia el Congrés dels Diputats durant la XV legislatura de les Corts Generals, dissoltes el 6 d’octubre de 2026?",
+    "opciones": [
+      "Francina Armengol Socias",
+      "Meritxell Batet Lamaña",
+      "Ana Pastor Julián",
+      "Patxi López Álvarez"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.congreso.es/es/cem/prte",
+    "explicacion": "Francina Armengol va presidir el Congrés durant la XV legislatura. Els altres tres són antics presidents. La XVI legislatura es constitueix el 23 de desembre de 2026."
+  },
+  "P-003815": {
+    "pregunta": "Qui presidia el Congrés dels Diputats durant la XV legislatura de les Corts Generals, dissoltes el 6 d’octubre de 2026?",
+    "opciones": [
+      "Patxi López Álvarez",
+      "Francina Armengol Socias",
+      "Meritxell Batet Lamaña",
+      "Ana Pastor Julián"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.congreso.es/es/cem/prte",
+    "explicacion": "Francina Armengol va presidir el Congrés durant la XV legislatura. Els altres tres són antics presidents. La XVI legislatura es constitueix el 23 de desembre de 2026."
+  },
+  "P-005251": {
+    "pregunta": "Qui presidia el Congrés dels Diputats durant la XV legislatura de les Corts Generals, dissoltes el 6 d’octubre de 2026?",
+    "opciones": [
+      "Patxi López Álvarez",
+      "Francina Armengol Socias",
+      "Meritxell Batet Lamaña",
+      "Ana Pastor Julián"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.congreso.es/es/cem/prte",
+    "explicacion": "Francina Armengol va presidir el Congrés durant la XV legislatura. Els altres tres són antics presidents. La XVI legislatura es constitueix el 23 de desembre de 2026."
+  },
+  "P-006266": {
+    "pregunta": "Qui presidia el Congrés dels Diputats durant la XV legislatura de les Corts Generals, dissoltes el 6 d’octubre de 2026?",
+    "opciones": [
+      "Ana Pastor Julián",
+      "Patxi López Álvarez",
+      "Francina Armengol Socias",
+      "Meritxell Batet Lamaña"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.congreso.es/es/cem/prte",
+    "explicacion": "Francina Armengol va presidir el Congrés durant la XV legislatura. Els altres tres són antics presidents. La XVI legislatura es constitueix el 23 de desembre de 2026."
+  },
+  "P-003645": {
+    "pregunta": "Qui exerceix la presidència de la Xunta de Galícia a 10 de desembre de 2026?",
+    "opciones": [
+      "Alberto Núñez Feijóo",
+      "Diego Calvo Pouso",
+      "Miguel Ángel Santalices Vieira",
+      "Alfonso Rueda Valenzuela"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://transparencia.xunta.gal/es/tema/transparencia-institucional/goberno-e-altos-cargos/composicion-do-goberno?content=%2F.content%2Funidades_informacion_transparencia%2Finteriores%2Ftema_2%2Faltos_cargos%2Fgoberno%2Ftransparencia_0200.xml",
+    "explicacion": "Rueda presideix la Xunta; Feijóo és el seu predecessor i els altres són polítics gallecs."
+  },
+  "P-003751": {
+    "pregunta": "Qui exerceix la presidència de la Generalitat Valenciana a 10 de desembre de 2026?",
+    "opciones": [
+      "Vicente Barrera Simó",
+      "Juanfran Pérez Llorca",
+      "Carlos Mazón Guixot",
+      "Ximo Puig Ferrer"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.gva.es/es/web/generalitat/president/biografia",
+    "explicacion": "Pérez Llorca presideix la Generalitat Valenciana des del desembre de 2025; Mazón i Puig en són antics presidents."
+  },
+  "P-004017": {
+    "pregunta": "Qui exerceix la presidència de la Generalitat Valenciana a 10 de desembre de 2026?",
+    "opciones": [
+      "Carlos Mazón Guixot",
+      "Ximo Puig Ferrer",
+      "Vicente Barrera Simó",
+      "Juanfran Pérez Llorca"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.gva.es/es/web/generalitat/president/biografia",
+    "explicacion": "Pérez Llorca presideix la Generalitat Valenciana des del desembre de 2025; Mazón i Puig en són antics presidents."
+  },
+  "P-004150": {
+    "pregunta": "Qui exerceix la presidència de la Comunitat de Madrid a 10 de desembre de 2026?",
+    "opciones": [
+      "Cristina Cifuentes Cuencas",
+      "Esperanza Aguirre Gil de Biedma",
+      "Isabel Díaz Ayuso",
+      "José Luis Martínez-Almeida"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://efe.com/espana/2026-12-06/presidentes-autonomicos-dialogo-constitucion/",
+    "explicacion": "Díaz Ayuso presideix la comunitat autònoma; Almeida és alcalde de Madrid, Cifuentes i Aguirre són expresidentes autonòmiques."
+  },
+  "P-005246": {
+    "pregunta": "Qui exerceix la presidència de la Comunitat de Madrid a 10 de desembre de 2026?",
+    "opciones": [
+      "Cristina Cifuentes Cuencas",
+      "Esperanza Aguirre Gil de Biedma",
+      "Isabel Díaz Ayuso",
+      "José Luis Martínez-Almeida"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://efe.com/espana/2026-12-06/presidentes-autonomicos-dialogo-constitucion/",
+    "explicacion": "Díaz Ayuso presideix la comunitat autònoma; Almeida és alcalde de Madrid, Cifuentes i Aguirre són expresidentes autonòmiques."
+  },
+  "P-004387": {
+    "pregunta": "Qui exerceix la presidència del Principat d’Astúries a 10 de desembre de 2026?",
+    "opciones": [
+      "Emiliano García-Page Sánchez",
+      "Adrián Barbón Rodríguez",
+      "Javier Fernández Fernández",
+      "Miguel Ángel Revilla Roiz"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://efe.com/espana/2026-12-06/presidentes-autonomicos-dialogo-constitucion/",
+    "explicacion": "Barbón presideix Astúries. Fernández va presidir Astúries anteriorment; Revilla va presidir Cantàbria i García-Page presideix Castella-la Manxa."
+  },
+  "P-003026": {
+    "pregunta": "Qui exerceix l’alcaldia de Madrid a 10 de desembre de 2026?",
+    "opciones": [
+      "Manuela Carmena Castrillo",
+      "Javier Ortega Smith-Molina",
+      "José Luis Martínez-Almeida Navasqüés",
+      "Isabel Díaz Ayuso"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Grupos-politicos/Grupo-Municipal-del-Partido-Popular/Jose-Luis-Martinez-Almeida-Navasques/?vgnextchannel=1fd92569d1b13310VgnVCM1000000c205a0aRCRD&vgnextfmt=default&vgnextoid=f9d16c88c14d8810VgnVCM2000001f4a900aRCRD",
+    "explicacion": "Almeida és alcalde de Madrid; Ayuso presideix la comunitat, Carmena és l’anterior alcaldessa i Ortega Smith és un polític municipal."
+  },
+  "P-004016": {
+    "pregunta": "Qui exerceix l’alcaldia de Madrid a 10 de desembre de 2026?",
+    "opciones": [
+      "José Luis Martínez-Almeida Navasqüés",
+      "Isabel Díaz Ayuso",
+      "Manuela Carmena Castrillo",
+      "Javier Ortega Smith-Molina"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Grupos-politicos/Grupo-Municipal-del-Partido-Popular/Jose-Luis-Martinez-Almeida-Navasques/?vgnextchannel=1fd92569d1b13310VgnVCM1000000c205a0aRCRD&vgnextfmt=default&vgnextoid=f9d16c88c14d8810VgnVCM2000001f4a900aRCRD",
+    "explicacion": "Almeida és alcalde de Madrid; Ayuso presideix la comunitat, Carmena és l’anterior alcaldessa i Ortega Smith és un polític municipal."
+  },
+  "P-001719": {
+    "pregunta": "Qui exerceix l’alcaldia de Castelldefels a 10 de desembre de 2026?",
+    "opciones": [
+      "Marcos Soler Giménez",
+      "Manuel Reyes López",
+      "Maria Miranda López",
+      "David Solé Gimeno"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.castelldefels.org/es/actualidad/el-castell/noticias/el-poal-nuevo-destino-alcalde-en-tu-barrio-y-parlem-amb-alcalde",
+    "explicacion": "Manu Reyes és l’alcalde; Miranda va ocupar anteriorment el càrrec i Solé i Soler són regidors."
+  },
+  "P-001784": {
+    "pregunta": "¿Quién ejerce la alcaldía de Castelldefels a 10 de diciembre de 2026?",
+    "opciones": [
+      "Manuel Reyes López",
+      "Maria Miranda López",
+      "David Solé Gimeno",
+      "Marcos Soler Giménez"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.castelldefels.org/es/actualidad/el-castell/noticias/el-poal-nuevo-destino-alcalde-en-tu-barrio-y-parlem-amb-alcalde",
+    "explicacion": "Manu Reyes es el alcalde; Miranda ocupó anteriormente la alcaldía y Solé y Soler son concejales."
+  },
+  "P-001777": {
+    "pregunta": "¿Qué concejal ocupa la delegación de Seguridad y Gobernación de Castelldefels a 10 de diciembre de 2026?",
+    "opciones": [
+      "Marcos Soler Giménez",
+      "Guillermo Massana",
+      "Nico Cerpa",
+      "David Solé Gimeno"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.castelldefels.org/ca/ajuntament/portal-de-transparencia/integritat-institucional/agendes-publiques-alts-carrecs",
+    "explicacion": "David Solé ejerce la delegación de Seguridad y Gobernación; Marcos Soler tiene Playas y Protección Civil."
+  },
+  "P-005855": {
+    "pregunta": "Qui ocupa la tinença d’alcaldia de Presidència i Seguretat de Cornellà de Llobregat a 10 de desembre de 2026?",
+    "opciones": [
+      "Lídia Gómez",
+      "Emília Briones Matamales",
+      "Noèlia Martínez",
+      "Joana Piñero"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.cornella.cat/ca/ajuntament/consistori/membres-ple-municipal/emilia-briones-matamales",
+    "explicacion": "L’organigrama municipal identifica Emília Briones com a titular de Presidència i Seguretat."
+  },
+  "P-000015": {
+    "pregunta": "Qui exerceix la presidència encarregada de Veneçuela a 10 de desembre de 2026?",
+    "opciones": [
+      "Nicolás Maduro Moros",
+      "Delcy Rodríguez Gómez",
+      "María Corina Machado",
+      "Edmundo González Urrutia"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.reuters.com/world/americas/us-expects-new-supreme-justice-tribunal-venezuela-coming-months-rubio-says-2026-12-09/",
+    "explicacion": "Delcy Rodríguez exerceix la presidència encarregada des del gener de 2026. Machado i González són dirigents opositors; Maduro és l’anterior president."
+  },
+  "P-003946": {
+    "pregunta": "Qui exerceix la presidència encarregada de Veneçuela a 10 de desembre de 2026?",
+    "opciones": [
+      "Edmundo González Urrutia",
+      "Nicolás Maduro Moros",
+      "Delcy Rodríguez Gómez",
+      "María Corina Machado"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.reuters.com/world/americas/us-expects-new-supreme-justice-tribunal-venezuela-coming-months-rubio-says-2026-12-09/",
+    "explicacion": "Delcy Rodríguez exerceix la presidència encarregada des del gener de 2026. Machado i González són dirigents opositors; Maduro és l’anterior president."
+  },
+  "P-005639": {
+    "pregunta": "Qui exerceix la presidència encarregada de Veneçuela a 10 de desembre de 2026?",
+    "opciones": [
+      "Nicolás Maduro Moros",
+      "Delcy Rodríguez Gómez",
+      "María Corina Machado",
+      "Edmundo González Urrutia"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.reuters.com/world/americas/us-expects-new-supreme-justice-tribunal-venezuela-coming-months-rubio-says-2026-12-09/",
+    "explicacion": "Delcy Rodríguez exerceix la presidència encarregada des del gener de 2026. Machado i González són dirigents opositors; Maduro és l’anterior president."
+  },
+  "P-001042": {
+    "pregunta": "Qui és el màxim dirigent de Corea del Nord a 10 de desembre de 2026?",
+    "opciones": [
+      "Kim Jong-il",
+      "Kim Il-sung",
+      "Kim Jong-un",
+      "Kim Tok-hun"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.reuters.com/world/asia-pacific/north-korea-fires-suspected-ballistic-missile-japans-coast-guard-says-2026-12-10/",
+    "explicacion": "Kim Jong-un és el dirigent actual; Kim Jong-il i Kim Il-sung van dirigir el país anteriorment; Kim Tok-hun ha exercit com a primer ministre."
+  },
+  "P-005291": {
+    "pregunta": "Qui és el màxim dirigent de Corea del Nord a 10 de desembre de 2026?",
+    "opciones": [
+      "Kim Il-sung",
+      "Kim Jong-un",
+      "Kim Tok-hun",
+      "Kim Jong-il"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.reuters.com/world/asia-pacific/north-korea-fires-suspected-ballistic-missile-japans-coast-guard-says-2026-12-10/",
+    "explicacion": "Kim Jong-un és el dirigent actual; Kim Jong-il i Kim Il-sung van dirigir el país anteriorment; Kim Tok-hun ha exercit com a primer ministre."
+  },
+  "P-004658": {
+    "pregunta": "Qui és el màxim dirigent de Corea del Nord a 10 de desembre de 2026?",
+    "opciones": [
+      "Kim Jong-il",
+      "Kim Il-sung",
+      "Kim Jong-un",
+      "Kim Tok-hun"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.reuters.com/world/asia-pacific/north-korea-fires-suspected-ballistic-missile-japans-coast-guard-says-2026-12-10/",
+    "explicacion": "Kim Jong-un és el dirigent actual; Kim Jong-il i Kim Il-sung van dirigir el país anteriorment; Kim Tok-hun ha exercit com a primer ministre."
+  },
+  "P-005854": {
+    "pregunta": "Qui és el màxim dirigent de Corea del Nord a 10 de desembre de 2026?",
+    "opciones": [
+      "Kim Jong-il",
+      "Kim Il-sung",
+      "Kim Jong-un",
+      "Kim Tok-hun"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.reuters.com/world/asia-pacific/north-korea-fires-suspected-ballistic-missile-japans-coast-guard-says-2026-12-10/",
+    "explicacion": "Kim Jong-un és el dirigent actual; Kim Jong-il i Kim Il-sung van dirigir el país anteriorment; Kim Tok-hun ha exercit com a primer ministre."
+  },
+  "P-001259": {
+    "pregunta": "De quin estat és màxim dirigent Kim Jong-un a 10 de desembre de 2026?",
+    "opciones": [
+      "República Socialista del Vietnam",
+      "República Popular Democràtica de Corea",
+      "República de Corea",
+      "República Popular de la Xina"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.reuters.com/world/asia-pacific/north-korea-fires-suspected-ballistic-missile-japans-coast-guard-says-2026-12-10/",
+    "explicacion": "La República Popular Democràtica de Corea és Corea del Nord; la República de Corea és Corea del Sud."
+  },
+  "P-001463": {
+    "pregunta": "Qui ocupa el Ministeri d’Afers Exteriors de la Federació Russa a 10 de desembre de 2026?",
+    "opciones": [
+      "Serguei Xoigú",
+      "Serguei Lavrov",
+      "Dmitri Medvédev",
+      "Dmitri Peskov"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://apnews.com/article/8d2e98ce0ee59d42b0c0980eb3c37d0d",
+    "explicacion": "Lavrov és el ministre d’Exteriors; Peskov és portaveu del Kremlin i els altres dos són dirigents russos."
+  },
+  "P-004001": {
+    "pregunta": "Qui és el monarca del Marroc a 10 de desembre de 2026?",
+    "opciones": [
+      "Hassan II",
+      "Mohammed V",
+      "Moulay Hassan",
+      "Mohammed VI"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://maroc.ma/en/royal-speeches-and-messages/royal-speeches",
+    "explicacion": "Mohammed VI va accedir al tron el 1999. Hassan II i Mohammed V foren reis anteriors; Moulay Hassan és el príncep hereu."
+  },
+  "P-004344": {
+    "pregunta": "Qui és el monarca del Marroc a 10 de desembre de 2026?",
+    "opciones": [
+      "Mohammed VI",
+      "Hassan II",
+      "Mohammed V",
+      "Moulay Hassan"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://maroc.ma/en/royal-speeches-and-messages/royal-speeches",
+    "explicacion": "Mohammed VI va accedir al tron el 1999. Hassan II i Mohammed V foren reis anteriors; Moulay Hassan és el príncep hereu."
+  },
+  "P-004138": {
+    "pregunta": "Qui exerceix el càrrec de primer ministre d’Hongria a 10 de desembre de 2026?",
+    "opciones": [
+      "Gergely Karácsony",
+      "Tamás Sulyok",
+      "Péter Magyar",
+      "Viktor Orbán"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://abudhabi.mfa.gov.hu/en/articles/peter-magyar-is-the-prime-minister-of-hungary-anita-orban-is-the-new-foreign-minister",
+    "explicacion": "Péter Magyar va assumir el càrrec el maig de 2026, rellevant Orbán. Karácsony i Sulyok són altres figures polítiques hongareses."
+  },
+  "P-005980": {
+    "pregunta": "Qui exerceix el càrrec de primer ministre d’Hongria a 10 de desembre de 2026?",
+    "opciones": [
+      "Péter Magyar",
+      "Viktor Orbán",
+      "Gergely Karácsony",
+      "Tamás Sulyok"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://abudhabi.mfa.gov.hu/en/articles/peter-magyar-is-the-prime-minister-of-hungary-anita-orban-is-the-new-foreign-minister",
+    "explicacion": "Péter Magyar va assumir el càrrec el maig de 2026, rellevant Orbán. Karácsony i Sulyok són altres figures polítiques hongareses."
+  },
+  "P-005295": {
+    "pregunta": "Qui exerceix la presidència del Consell de Ministres d’Itàlia a 10 de desembre de 2026?",
+    "opciones": [
+      "Mario Draghi",
+      "Giorgia Meloni",
+      "Matteo Salvini",
+      "Antonio Tajani"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://governo.it/il-presidente",
+    "explicacion": "Meloni és la cap de govern des de l’octubre de 2022; Salvini i Tajani són vicepresidents del Consell i Draghi va ser primer ministre."
+  },
+  "P-005372": {
+    "pregunta": "Qui ocupa el càrrec de secretari d’Estat dels Estats Units a 10 de desembre de 2026?",
+    "opciones": [
+      "Marco Rubio",
+      "Antony Blinken",
+      "Mike Pompeo",
+      "JD Vance"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://history.state.gov/departmenthistory/people/rubio-marco",
+    "explicacion": "Rubio ocupa la Secretaria d’Estat; Blinken i Pompeo són antics titulars i Vance és vicepresident."
+  },
+  "P-005844": {
+    "pregunta": "Qui exerceix la presidència del Salvador a 10 de desembre de 2026?",
+    "opciones": [
+      "Nayib Bukele",
+      "Félix Ulloa",
+      "Salvador Sánchez Cerén",
+      "Mauricio Funes"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://efe.com/mundo/tribunal-electoral-el-salvador-oficializa-candidatura-presidencial-nayib-bukele/",
+    "explicacion": "Bukele és president i Ulloa és vicepresident. Sánchez Cerén i Funes van ocupar la presidència anteriorment."
+  },
+  "P-003934": {
+    "pregunta": "Qui ocupa la Secretaria General de Comissions Obreres de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Joan Carles Gallego Herrera",
+      "Unai Sordo Calvo",
+      "Belén López Sánchez",
+      "Javier Pacheco Serradilla"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.ccoo.cat/noticies/belen-lopez-primera-secretaria-general-de-ccoo-de-catalunya/",
+    "explicacion": "Belén López va ser escollida l’abril de 2025; Pacheco i Gallego són anteriors secretaris generals de CCOO de Catalunya."
   }
 }
