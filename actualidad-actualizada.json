@@ -518,5 +518,1032 @@
     "fecha": "2026-12-10",
     "fuente": "https://www.premiosgoya.com/los-goya/goyas-internacionales/",
     "explicacion": "Susan Sarandon va rebre el Goya Internacional 2026. Weaver, Blanchett i Binoche el van rebre el 2024, 2022 i 2023, respectivament."
+  },
+  "P-000310": {
+    "pregunta": "Qui ocupa la titularitat del Departament de la Presidència de la Generalitat de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Miquel Sàmper i Rodríguez",
+      "Jaume Duch Guillot",
+      "Albert Dalmau Miranda",
+      "Ramon Espadaler Parcerisas"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://web.gencat.cat/ca/generalitat/qui-som/institucions-generalitat/govern",
+    "explicacion": "Dalmau dirigeix Presidència; Espadaler, Justícia; Sàmper, Empresa i Treball; Duch, Unió Europea i Acció Exterior."
+  },
+  "P-004339": {
+    "pregunta": "Qui ocupa la titularitat del Departament de Salut de la Generalitat de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Eva Menor Cantador",
+      "Olga Pané Mena",
+      "Esther Niubó Cidoncha",
+      "Núria Montserrat Pulido"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://web.gencat.cat/ca/generalitat/qui-som/institucions-generalitat/govern",
+    "explicacion": "Pané és titular de Salut; Niubó, d’Educació; Montserrat, de Recerca; Menor, d’Igualtat."
+  },
+  "P-005975": {
+    "pregunta": "Qui ocupa la titularitat del Departament de Salut de la Generalitat de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Eva Menor Cantador",
+      "Olga Pané Mena",
+      "Esther Niubó Cidoncha",
+      "Núria Montserrat Pulido"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://web.gencat.cat/ca/generalitat/qui-som/institucions-generalitat/govern",
+    "explicacion": "Pané és titular de Salut; Niubó, d’Educació; Montserrat, de Recerca; Menor, d’Igualtat."
+  },
+  "P-005647": {
+    "pregunta": "Qui ocupa la titularitat del Departament de Recerca i Universitats de la Generalitat de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Alícia Romero Llano",
+      "Núria Montserrat Pulido",
+      "Olga Pané Mena",
+      "Esther Niubó Cidoncha"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://web.gencat.cat/ca/generalitat/qui-som/institucions-generalitat/govern",
+    "explicacion": "Montserrat és titular de Recerca i Universitats; Pané, de Salut; Niubó, d’Educació; Romero, d’Economia."
+  },
+  "P-002313": {
+    "pregunta": "Qui exerceix la presidència de la Generalitat de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Pere Aragonès i Garcia",
+      "Josep Rull i Andreu",
+      "Albert Dalmau Miranda",
+      "Salvador Illa i Roca"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://web.gencat.cat/ca/generalitat/qui-som/institucions-generalitat/govern",
+    "explicacion": "Illa és el 133è president; Aragonès és el seu predecessor, Rull presideix el Parlament i Dalmau és conseller de Presidència."
+  },
+  "P-001785": {
+    "pregunta": "¿Quién ejerce la presidencia de la Generalitat de Catalunya a 10 de diciembre de 2026?",
+    "opciones": [
+      "Pere Aragonès i Garcia",
+      "Josep Rull i Andreu",
+      "Albert Dalmau Miranda",
+      "Salvador Illa i Roca"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://web.gencat.cat/ca/generalitat/qui-som/institucions-generalitat/govern",
+    "explicacion": "Illa es el 133.º presidente; Aragonès es su predecesor, Rull preside el Parlament y Dalmau es conseller de Presidencia."
+  },
+  "P-001175": {
+    "pregunta": "Quin número ocupa Salvador Illa en la llista de presidents de la Generalitat de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "134è",
+      "133è",
+      "132è",
+      "131è"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://web.gencat.cat/ca/generalitat/qui-som/institucions-generalitat/govern",
+    "explicacion": "Salvador Illa és el 133è president de la Generalitat."
+  },
+  "P-000365": {
+    "pregunta": "Qui exerceix la presidència del Parlament de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Salvador Illa i Roca",
+      "Roger Torrent i Ramió",
+      "Anna Erra i Solà",
+      "Josep Rull i Andreu"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.parlament.cat/web/actualitat/agenda-presidencia/index.html?p_categoria=&p_data=01122026&p_hr=AGENDA_PRESIDENCIA&p_mode=S&p_organ=",
+    "explicacion": "Rull presideix el Parlament; Illa presideix la Generalitat. Torrent i Erra van presidir el Parlament anteriorment."
+  },
+  "P-001046": {
+    "pregunta": "Qui exerceix la presidència del Parlament de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Roger Torrent i Ramió",
+      "Anna Erra i Solà",
+      "Josep Rull i Andreu",
+      "Salvador Illa i Roca"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.parlament.cat/web/actualitat/agenda-presidencia/index.html?p_categoria=&p_data=01122026&p_hr=AGENDA_PRESIDENCIA&p_mode=S&p_organ=",
+    "explicacion": "Rull presideix el Parlament; Illa presideix la Generalitat. Torrent i Erra van presidir el Parlament anteriorment."
+  },
+  "P-002113": {
+    "pregunta": "Qui exerceix la presidència del Parlament de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Salvador Illa i Roca",
+      "Roger Torrent i Ramió",
+      "Anna Erra i Solà",
+      "Josep Rull i Andreu"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.parlament.cat/web/actualitat/agenda-presidencia/index.html?p_categoria=&p_data=01122026&p_hr=AGENDA_PRESIDENCIA&p_mode=S&p_organ=",
+    "explicacion": "Rull presideix el Parlament; Illa presideix la Generalitat. Torrent i Erra van presidir el Parlament anteriorment."
+  },
+  "P-006226": {
+    "pregunta": "Qui exerceix la presidència del Parlament de Catalunya a 10 de desembre de 2026?",
+    "opciones": [
+      "Roger Torrent i Ramió",
+      "Anna Erra i Solà",
+      "Josep Rull i Andreu",
+      "Salvador Illa i Roca"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.parlament.cat/web/actualitat/agenda-presidencia/index.html?p_categoria=&p_data=01122026&p_hr=AGENDA_PRESIDENCIA&p_mode=S&p_organ=",
+    "explicacion": "Rull presideix el Parlament; Illa presideix la Generalitat. Torrent i Erra van presidir el Parlament anteriorment."
+  },
+  "P-002154": {
+    "pregunta": "Qui exerceix la presidència de la Diputació de Barcelona a 10 de desembre de 2026?",
+    "opciones": [
+      "Alba Vergés i Bosch",
+      "Jaume Collboni Cuadrado",
+      "Lluïsa Moret Sabidó",
+      "Núria Marín Martínez"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.diba.cat/es/web/agenda/lluisa-moret",
+    "explicacion": "Moret presideix la Diputació; Marín n’és l’anterior presidenta, Vergés ha estat vicepresidenta del Parlament i Collboni és alcalde de Barcelona."
+  },
+  "P-003964": {
+    "pregunta": "Qui exerceix la presidència de la Diputació de Barcelona a 10 de desembre de 2026?",
+    "opciones": [
+      "Lluïsa Moret Sabidó",
+      "Núria Marín Martínez",
+      "Alba Vergés i Bosch",
+      "Jaume Collboni Cuadrado"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.diba.cat/es/web/agenda/lluisa-moret",
+    "explicacion": "Moret presideix la Diputació; Marín n’és l’anterior presidenta, Vergés ha estat vicepresidenta del Parlament i Collboni és alcalde de Barcelona."
+  },
+  "P-006289": {
+    "pregunta": "Qui exerceix la presidència de la Diputació de Barcelona a 10 de desembre de 2026?",
+    "opciones": [
+      "Núria Marín Martínez",
+      "Alba Vergés i Bosch",
+      "Jaume Collboni Cuadrado",
+      "Lluïsa Moret Sabidó"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.diba.cat/es/web/agenda/lluisa-moret",
+    "explicacion": "Moret presideix la Diputació; Marín n’és l’anterior presidenta, Vergés ha estat vicepresidenta del Parlament i Collboni és alcalde de Barcelona."
+  },
+  "P-000116": {
+    "pregunta": "Qui exerceix la presidència de la Diputació de Girona a 10 de desembre de 2026?",
+    "opciones": [
+      "Miquel Noguer i Planas",
+      "Pau Presas i Bertran",
+      "Maria Puig i Pagès",
+      "Pere Vila i Fulcarà"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.ddgi.cat/web/noticia/15673/la-diputacio-de-girona-presenta-als-ajuntaments-el-nou-fons-extraordinari-de-10-milions-d-euros-per-al-2027",
+    "explicacion": "Noguer és president; Presas és vicepresident primer i Puig, vicepresidenta tercera. Vila va presidir anteriorment la Diputació."
+  },
+  "P-004409": {
+    "pregunta": "Qui exerceix la presidència de la Diputació de Girona a 10 de desembre de 2026?",
+    "opciones": [
+      "Pau Presas i Bertran",
+      "Maria Puig i Pagès",
+      "Pere Vila i Fulcarà",
+      "Miquel Noguer i Planas"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.ddgi.cat/web/noticia/15673/la-diputacio-de-girona-presenta-als-ajuntaments-el-nou-fons-extraordinari-de-10-milions-d-euros-per-al-2027",
+    "explicacion": "Noguer és president; Presas és vicepresident primer i Puig, vicepresidenta tercera. Vila va presidir anteriorment la Diputació."
+  },
+  "P-005260": {
+    "pregunta": "Qui exerceix la presidència de la Diputació de Girona a 10 de desembre de 2026?",
+    "opciones": [
+      "Miquel Noguer i Planas",
+      "Pau Presas i Bertran",
+      "Maria Puig i Pagès",
+      "Pere Vila i Fulcarà"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.ddgi.cat/web/noticia/15673/la-diputacio-de-girona-presenta-als-ajuntaments-el-nou-fons-extraordinari-de-10-milions-d-euros-per-al-2027",
+    "explicacion": "Noguer és president; Presas és vicepresident primer i Puig, vicepresidenta tercera. Vila va presidir anteriorment la Diputació."
+  },
+  "P-002312": {
+    "pregunta": "Qui exerceix la presidència del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Pedro Sánchez Pérez-Castejón",
+      "Alberto Núñez Feijóo",
+      "Carlos Cuerpo Caballero",
+      "Félix Bolaños García"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.lamoncloa.gob.es/gobierno/agenda/paginas/agenda.aspx?d=20261209",
+    "explicacion": "Pedro Sánchez continua en funcions fins a la presa de possessió del nou Govern; no s’ha de confondre amb un candidat a la investidura."
+  },
+  "P-000366": {
+    "pregunta": "Qui exerceix la vicepresidència primera del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Sara Aagesen Muñoz",
+      "Félix Bolaños García",
+      "Carlos Cuerpo Caballero",
+      "Yolanda Díaz Pérez"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Cuerpo és vicepresident primer; Díaz, segona; Aagesen, tercera. Bolaños ocupa Presidència, Justícia i Relacions amb les Corts."
+  },
+  "P-000311": {
+    "pregunta": "Qui exerceix la vicepresidència tercera i la titularitat de Transició Ecològica i Repte Demogràfic en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Elma Saiz Delgado",
+      "Sara Aagesen Muñoz",
+      "Yolanda Díaz Pérez",
+      "Diana Morant Ripoll"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Aagesen ocupa la vicepresidència tercera; Díaz, la segona; Morant, Ciència; Saiz, Inclusió."
+  },
+  "P-001203": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri de Sanitat del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Elma Saiz Delgado",
+      "Mónica García Gómez",
+      "Ana Redondo García",
+      "Diana Morant Ripoll"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "García ocupa Sanitat; Redondo, Igualtat; Morant, Ciència; Saiz, Inclusió."
+  },
+  "P-004706": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri de Sanitat del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Diana Morant Ripoll",
+      "Elma Saiz Delgado",
+      "Mónica García Gómez",
+      "Ana Redondo García"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "García ocupa Sanitat; Redondo, Igualtat; Morant, Ciència; Saiz, Inclusió."
+  },
+  "P-001350": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri de la Presidència, Justícia i Relacions amb les Corts en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "José Manuel Albares Bueno",
+      "Ángel Víctor Torres Pérez",
+      "Félix Bolaños García",
+      "Fernando Grande-Marlaska Gómez"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Bolaños ocupa aquesta cartera; Grande-Marlaska, Interior; Albares, Exteriors; Torres, Política Territorial."
+  },
+  "P-001496": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri de la Presidència, Justícia i Relacions amb les Corts en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Félix Bolaños García",
+      "Fernando Grande-Marlaska Gómez",
+      "José Manuel Albares Bueno",
+      "Ángel Víctor Torres Pérez"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Bolaños ocupa aquesta cartera; Grande-Marlaska, Interior; Albares, Exteriors; Torres, Política Territorial."
+  },
+  "P-004331": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri de la Presidència, Justícia i Relacions amb les Corts en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Ángel Víctor Torres Pérez",
+      "Félix Bolaños García",
+      "Fernando Grande-Marlaska Gómez",
+      "José Manuel Albares Bueno"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Bolaños ocupa aquesta cartera; Grande-Marlaska, Interior; Albares, Exteriors; Torres, Política Territorial."
+  },
+  "P-001680": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri de l’Interior del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Fernando Grande-Marlaska Gómez",
+      "Félix Bolaños García",
+      "José Manuel Albares Bueno",
+      "Óscar López Águeda"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Grande-Marlaska ocupa Interior; Bolaños, Justícia; Albares, Exteriors; López, Transformació Digital i Funció Pública."
+  },
+  "P-002885": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri de l’Interior del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Félix Bolaños García",
+      "José Manuel Albares Bueno",
+      "Óscar López Águeda",
+      "Fernando Grande-Marlaska Gómez"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Grande-Marlaska ocupa Interior; Bolaños, Justícia; Albares, Exteriors; López, Transformació Digital i Funció Pública."
+  },
+  "P-003099": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri de l’Interior del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Óscar López Águeda",
+      "Fernando Grande-Marlaska Gómez",
+      "Félix Bolaños García",
+      "José Manuel Albares Bueno"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Grande-Marlaska ocupa Interior; Bolaños, Justícia; Albares, Exteriors; López, Transformació Digital i Funció Pública."
+  },
+  "P-005252": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri de l’Interior del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Fernando Grande-Marlaska Gómez",
+      "Félix Bolaños García",
+      "José Manuel Albares Bueno",
+      "Óscar López Águeda"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Grande-Marlaska ocupa Interior; Bolaños, Justícia; Albares, Exteriors; López, Transformació Digital i Funció Pública."
+  },
+  "P-001312": {
+    "pregunta": "Quina cartera ministerial ocupa José Manuel Albares Bueno en el Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Afers Exteriors, Unió Europea i Cooperació",
+      "Presidència, Justícia i Relacions amb les Corts",
+      "Política Territorial i Memòria Democràtica",
+      "Economia, Comerç i Empresa"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Albares ocupa Exteriors; les altres carteres corresponen a Bolaños, Torres i Cuerpo."
+  },
+  "P-001907": {
+    "pregunta": "Quina cartera ministerial ocupa Jordi Hereu Boher en el Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Política Territorial i Memòria Democràtica",
+      "Indústria i Turisme",
+      "Economia, Comerç i Empresa",
+      "Agricultura, Pesca i Alimentació"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Hereu ocupa Indústria i Turisme; les altres carteres corresponen a Cuerpo, Planas i Torres."
+  },
+  "P-005253": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri per a la Transformació Digital i de la Funció Pública en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Ángel Víctor Torres Pérez",
+      "Carlos Cuerpo Caballero",
+      "Jordi Hereu Boher",
+      "Óscar López Águeda"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Funció Pública forma part de la cartera d’Óscar López; Política Territorial és una cartera separada, dirigida per Torres."
+  },
+  "P-005371": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri d’Igualtat del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Diana Morant Ripoll",
+      "Ana Redondo García",
+      "Elma Saiz Delgado",
+      "Mónica García Gómez"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Redondo ocupa Igualtat; Saiz, Inclusió; García, Sanitat; Morant, Ciència."
+  },
+  "P-005624": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri de Cultura del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "Ernest Urtasun Domènech",
+      "Jordi Hereu Boher",
+      "Ángel Víctor Torres Pérez",
+      "Pablo Bustinduy Amador"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Urtasun ocupa Cultura. Esports forma part del Ministeri d’Educació, Formació Professional i Esports, no de Cultura."
+  },
+  "P-006223": {
+    "pregunta": "Qui ocupa la titularitat del Ministeri d’Hisenda del Govern espanyol en funcions a 10 de desembre de 2026?",
+    "opciones": [
+      "María Jesús Montero Cuadrado",
+      "Arcadi España García",
+      "Carlos Cuerpo Caballero",
+      "José Luis Escrivá Belmonte"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
+    "explicacion": "Arcadi España ocupa Hisenda; Cuerpo és titular d’Economia i Montero va ser titular d’Hisenda."
+  },
+  "P-000516": {
+    "pregunta": "Qui exerceix la presidència del Parlament Europeu a 10 de desembre de 2026?",
+    "opciones": [
+      "Roberta Metsola",
+      "Ursula von der Leyen",
+      "Kaja Kallas",
+      "Valérie Hayer"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://european-union.europa.eu/institutions-law-budget/leadership/presidents_en",
+    "explicacion": "Metsola presideix el Parlament; Von der Leyen, la Comissió; Kallas és l’alta representant i Hayer ha presidit Renew Europe."
+  },
+  "P-001309": {
+    "pregunta": "Qui exerceix la presidència del Parlament Europeu a 10 de desembre de 2026?",
+    "opciones": [
+      "Ursula von der Leyen",
+      "Kaja Kallas",
+      "Valérie Hayer",
+      "Roberta Metsola"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://european-union.europa.eu/institutions-law-budget/leadership/presidents_en",
+    "explicacion": "Metsola presideix el Parlament; Von der Leyen, la Comissió; Kallas és l’alta representant i Hayer ha presidit Renew Europe."
+  },
+  "P-002317": {
+    "pregunta": "Qui exerceix la presidència del Parlament Europeu a 10 de desembre de 2026?",
+    "opciones": [
+      "Ursula von der Leyen",
+      "Kaja Kallas",
+      "Valérie Hayer",
+      "Roberta Metsola"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://european-union.europa.eu/institutions-law-budget/leadership/presidents_en",
+    "explicacion": "Metsola presideix el Parlament; Von der Leyen, la Comissió; Kallas és l’alta representant i Hayer ha presidit Renew Europe."
+  },
+  "P-003994": {
+    "pregunta": "Qui exerceix la presidència del Parlament Europeu a 10 de desembre de 2026?",
+    "opciones": [
+      "Kaja Kallas",
+      "Valérie Hayer",
+      "Roberta Metsola",
+      "Ursula von der Leyen"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://european-union.europa.eu/institutions-law-budget/leadership/presidents_en",
+    "explicacion": "Metsola presideix el Parlament; Von der Leyen, la Comissió; Kallas és l’alta representant i Hayer ha presidit Renew Europe."
+  },
+  "P-002951": {
+    "pregunta": "Qui exerceix la presidència de la Comissió Europea a 10 de desembre de 2026?",
+    "opciones": [
+      "Teresa Ribera",
+      "Ursula von der Leyen",
+      "Roberta Metsola",
+      "Kaja Kallas"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://european-union.europa.eu/institutions-law-budget/leadership/presidents_en",
+    "explicacion": "Von der Leyen presideix la Comissió; Metsola, el Parlament; Kallas és l’alta representant i Ribera és vicepresidenta de la Comissió."
+  },
+  "P-004529": {
+    "pregunta": "Qui exerceix la presidència de la Comissió Europea a 10 de desembre de 2026?",
+    "opciones": [
+      "Roberta Metsola",
+      "Kaja Kallas",
+      "Teresa Ribera",
+      "Ursula von der Leyen"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://european-union.europa.eu/institutions-law-budget/leadership/presidents_en",
+    "explicacion": "Von der Leyen presideix la Comissió; Metsola, el Parlament; Kallas és l’alta representant i Ribera és vicepresidenta de la Comissió."
+  },
+  "P-006144": {
+    "pregunta": "Qui exerceix la presidència de la Comissió Europea a 10 de desembre de 2026?",
+    "opciones": [
+      "Ursula von der Leyen",
+      "Roberta Metsola",
+      "Kaja Kallas",
+      "Teresa Ribera"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://european-union.europa.eu/institutions-law-budget/leadership/presidents_en",
+    "explicacion": "Von der Leyen presideix la Comissió; Metsola, el Parlament; Kallas és l’alta representant i Ribera és vicepresidenta de la Comissió."
+  },
+  "P-006344": {
+    "pregunta": "Qui exerceix la presidència de la Comissió Europea a 10 de desembre de 2026?",
+    "opciones": [
+      "Ursula von der Leyen",
+      "Roberta Metsola",
+      "Kaja Kallas",
+      "Teresa Ribera"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://european-union.europa.eu/institutions-law-budget/leadership/presidents_en",
+    "explicacion": "Von der Leyen presideix la Comissió; Metsola, el Parlament; Kallas és l’alta representant i Ribera és vicepresidenta de la Comissió."
+  },
+  "P-001707": {
+    "pregunta": "Qui exerceix el càrrec d’alt representant de la Unió Europea per a Afers Exteriors i Política de Seguretat a 10 de desembre de 2026?",
+    "opciones": [
+      "Roberta Metsola",
+      "Kaja Kallas",
+      "Josep Borrell",
+      "Ursula von der Leyen"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.eeas.europa.eu/eeas/opening-statement-33rd-ministerial-council-meeting-osce-high-representativevice-president-kaja_en",
+    "explicacion": "Kallas és l’alta representant; Borrell va ocupar el càrrec anteriorment. Von der Leyen i Metsola presideixen la Comissió i el Parlament."
+  },
+  "P-001503": {
+    "pregunta": "Qui exerceix la presidència del Banc Europeu d’Inversions (BEI) a 10 de desembre de 2026?",
+    "opciones": [
+      "Ursula von der Leyen",
+      "Nadia Calviño",
+      "Christine Lagarde",
+      "Kristalina Georgieva"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.eib.org/en/about/governance-and-structure/statutory-bodies/management-committee/members/nadia-calvino.htm",
+    "explicacion": "Calviño presideix el BEI des de gener de 2024; Lagarde, el BCE; Georgieva dirigeix l’FMI i Von der Leyen presideix la Comissió."
+  },
+  "P-000305": {
+    "pregunta": "Qui exerceix la presidència dels Estats Units d’Amèrica a 10 de desembre de 2026?",
+    "opciones": [
+      "Joe Biden",
+      "JD Vance",
+      "Marco Rubio",
+      "Donald Trump"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.whitehouse.gov/administration/",
+    "explicacion": "Trump és president; Biden és el seu predecessor; Vance és vicepresident i Rubio forma part de l’administració."
+  },
+  "P-003744": {
+    "pregunta": "Qui exerceix la presidència dels Estats Units d’Amèrica a 10 de desembre de 2026?",
+    "opciones": [
+      "Donald Trump",
+      "Joe Biden",
+      "JD Vance",
+      "Marco Rubio"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.whitehouse.gov/administration/",
+    "explicacion": "Trump és president; Biden és el seu predecessor; Vance és vicepresident i Rubio forma part de l’administració."
+  },
+  "P-000551": {
+    "pregunta": "Qui exerceix la vicepresidència dels Estats Units d’Amèrica a 10 de desembre de 2026?",
+    "opciones": [
+      "Kamala Harris",
+      "JD Vance",
+      "Marco Rubio",
+      "Mike Pence"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.whitehouse.gov/administration/",
+    "explicacion": "Vance és vicepresident; Pence i Harris van ocupar el càrrec en mandats anteriors."
+  },
+  "P-000973": {
+    "pregunta": "Qui exerceix la vicepresidència dels Estats Units d’Amèrica a 10 de desembre de 2026?",
+    "opciones": [
+      "Marco Rubio",
+      "Mike Pence",
+      "Kamala Harris",
+      "JD Vance"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.whitehouse.gov/administration/",
+    "explicacion": "Vance és vicepresident; Pence i Harris van ocupar el càrrec en mandats anteriors."
+  },
+  "P-001220": {
+    "pregunta": "Qui exerceix la vicepresidència dels Estats Units d’Amèrica a 10 de desembre de 2026?",
+    "opciones": [
+      "JD Vance",
+      "Marco Rubio",
+      "Mike Pence",
+      "Kamala Harris"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.whitehouse.gov/administration/",
+    "explicacion": "Vance és vicepresident; Pence i Harris van ocupar el càrrec en mandats anteriors."
+  },
+  "P-000309": {
+    "pregunta": "Qui exerceix la presidència d’Ucraïna a 10 de desembre de 2026?",
+    "opciones": [
+      "Petrò Poroixenko",
+      "Denís Xmihal",
+      "Vitali Klitxkó",
+      "Volodímir Zelenski"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://president.gov.ua/en",
+    "explicacion": "Zelenski és president; Poroixenko el va precedir. Xmihal ha estat primer ministre i Klitxkó alcalde de Kíiv."
+  },
+  "P-003635": {
+    "pregunta": "Qui exerceix la presidència d’Ucraïna a 10 de desembre de 2026?",
+    "opciones": [
+      "Vitali Klitxkó",
+      "Volodímir Zelenski",
+      "Petrò Poroixenko",
+      "Denís Xmihal"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://president.gov.ua/en",
+    "explicacion": "Zelenski és president; Poroixenko el va precedir. Xmihal ha estat primer ministre i Klitxkó alcalde de Kíiv."
+  },
+  "P-003742": {
+    "pregunta": "Qui exerceix la presidència d’Ucraïna a 10 de desembre de 2026?",
+    "opciones": [
+      "Denís Xmihal",
+      "Vitali Klitxkó",
+      "Volodímir Zelenski",
+      "Petrò Poroixenko"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://president.gov.ua/en",
+    "explicacion": "Zelenski és president; Poroixenko el va precedir. Xmihal ha estat primer ministre i Klitxkó alcalde de Kíiv."
+  },
+  "P-002765": {
+    "pregunta": "Qui exerceix el càrrec de primer ministre del Regne Unit a 10 de desembre de 2026?",
+    "opciones": [
+      "Keir Starmer",
+      "Rishi Sunak",
+      "Kemi Badenoch",
+      "Andy Burnham"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.gov.uk/government/ministers/prime-minister",
+    "explicacion": "Burnham va assumir el càrrec el 20 de juliol de 2026; Starmer i Sunak són predecessors. El cap de govern no és el monarca."
+  },
+  "P-003512": {
+    "pregunta": "Qui exerceix el càrrec de primer ministre del Regne Unit a 10 de desembre de 2026?",
+    "opciones": [
+      "Andy Burnham",
+      "Keir Starmer",
+      "Rishi Sunak",
+      "Kemi Badenoch"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.gov.uk/government/ministers/prime-minister",
+    "explicacion": "Burnham va assumir el càrrec el 20 de juliol de 2026; Starmer i Sunak són predecessors. El cap de govern no és el monarca."
+  },
+  "P-003748": {
+    "pregunta": "Qui exerceix el càrrec de primer ministre del Regne Unit a 10 de desembre de 2026?",
+    "opciones": [
+      "Andy Burnham",
+      "Keir Starmer",
+      "Rishi Sunak",
+      "Kemi Badenoch"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.gov.uk/government/ministers/prime-minister",
+    "explicacion": "Burnham va assumir el càrrec el 20 de juliol de 2026; Starmer i Sunak són predecessors. El cap de govern no és el monarca."
+  },
+  "P-003817": {
+    "pregunta": "Qui exerceix el càrrec de primer ministre del Regne Unit a 10 de desembre de 2026?",
+    "opciones": [
+      "Keir Starmer",
+      "Rishi Sunak",
+      "Kemi Badenoch",
+      "Andy Burnham"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.gov.uk/government/ministers/prime-minister",
+    "explicacion": "Burnham va assumir el càrrec el 20 de juliol de 2026; Starmer i Sunak són predecessors. El cap de govern no és el monarca."
+  },
+  "P-005255": {
+    "pregunta": "Qui exerceix el càrrec de primer ministre del Regne Unit a 10 de desembre de 2026?",
+    "opciones": [
+      "Kemi Badenoch",
+      "Andy Burnham",
+      "Keir Starmer",
+      "Rishi Sunak"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.gov.uk/government/ministers/prime-minister",
+    "explicacion": "Burnham va assumir el càrrec el 20 de juliol de 2026; Starmer i Sunak són predecessors. El cap de govern no és el monarca."
+  },
+  "P-000502": {
+    "pregunta": "Qui exerceix la presidència de la República Francesa a 10 de desembre de 2026?",
+    "opciones": [
+      "François Bayrou",
+      "Édouard Philippe",
+      "Emmanuel Macron",
+      "Sébastien Lecornu"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.elysee.fr/emmanuel-macron",
+    "explicacion": "Macron és president; Lecornu és primer ministre. Bayrou i Philippe han ocupat el càrrec de primer ministre."
+  },
+  "P-001909": {
+    "pregunta": "Qui exerceix el càrrec de primer ministre de França a 10 de desembre de 2026?",
+    "opciones": [
+      "François Bayrou",
+      "Gabriel Attal",
+      "Élisabeth Borne",
+      "Sébastien Lecornu"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.info.gouv.fr/agenda/sebastien-lecornu",
+    "explicacion": "Lecornu figura com a primer ministre a l’agenda oficial de desembre de 2026; els altres han exercit el càrrec anteriorment."
+  },
+  "P-003993": {
+    "pregunta": "Qui exerceix el càrrec de primer ministre de França a 10 de desembre de 2026?",
+    "opciones": [
+      "François Bayrou",
+      "Gabriel Attal",
+      "Élisabeth Borne",
+      "Sébastien Lecornu"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.info.gouv.fr/agenda/sebastien-lecornu",
+    "explicacion": "Lecornu figura com a primer ministre a l’agenda oficial de desembre de 2026; els altres han exercit el càrrec anteriorment."
+  },
+  "P-006540": {
+    "pregunta": "Qui exerceix el càrrec de primer ministre de França a 10 de desembre de 2026?",
+    "opciones": [
+      "Sébastien Lecornu",
+      "François Bayrou",
+      "Gabriel Attal",
+      "Élisabeth Borne"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.info.gouv.fr/agenda/sebastien-lecornu",
+    "explicacion": "Lecornu figura com a primer ministre a l’agenda oficial de desembre de 2026; els altres han exercit el càrrec anteriorment."
+  },
+  "P-001403": {
+    "pregunta": "Qui és el monarca del Regne Unit a 10 de desembre de 2026?",
+    "opciones": [
+      "Jordi VII",
+      "Carles III",
+      "Guillem V",
+      "Carles IV"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.royal.uk/the-king?trk=public_post_main-feed-card-text",
+    "explicacion": "Carles III va accedir al tron el 8 de setembre de 2022, després de la mort d’Elisabet II."
+  },
+  "P-002952": {
+    "pregunta": "Qui és el monarca del Regne Unit a 10 de desembre de 2026?",
+    "opciones": [
+      "Carles III",
+      "Guillem V",
+      "Carles IV",
+      "Jordi VII"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.royal.uk/the-king?trk=public_post_main-feed-card-text",
+    "explicacion": "Carles III va accedir al tron el 8 de setembre de 2022, després de la mort d’Elisabet II."
+  },
+  "P-005370": {
+    "pregunta": "Qui exerceix la presidència de Mèxic a 10 de desembre de 2026?",
+    "opciones": [
+      "Marcelo Ebrard Casaubón",
+      "Andrés Manuel López Obrador",
+      "Claudia Sheinbaum Pardo",
+      "Xóchitl Gálvez Ruiz"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-01-de-diciembre-de-2026",
+    "explicacion": "Sheinbaum és presidenta; López Obrador és el seu predecessor. Gálvez va ser candidata presidencial el 2024 i Ebrard és un polític mexicà."
+  },
+  "P-006131": {
+    "pregunta": "Qui exerceix la presidència de Mèxic a 10 de desembre de 2026?",
+    "opciones": [
+      "Andrés Manuel López Obrador",
+      "Claudia Sheinbaum Pardo",
+      "Xóchitl Gálvez Ruiz",
+      "Marcelo Ebrard Casaubón"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-01-de-diciembre-de-2026",
+    "explicacion": "Sheinbaum és presidenta; López Obrador és el seu predecessor. Gálvez va ser candidata presidencial el 2024 i Ebrard és un polític mexicà."
+  },
+  "P-006311": {
+    "pregunta": "Qui exerceix la presidència de Mèxic a 10 de desembre de 2026?",
+    "opciones": [
+      "Andrés Manuel López Obrador",
+      "Claudia Sheinbaum Pardo",
+      "Xóchitl Gálvez Ruiz",
+      "Marcelo Ebrard Casaubón"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.gob.mx/presidencia/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-01-de-diciembre-de-2026",
+    "explicacion": "Sheinbaum és presidenta; López Obrador és el seu predecessor. Gálvez va ser candidata presidencial el 2024 i Ebrard és un polític mexicà."
+  },
+  "P-005992": {
+    "pregunta": "Qui exerceix la presidència de la República Popular de la Xina a 10 de desembre de 2026?",
+    "opciones": [
+      "Xi Jinping",
+      "Li Qiang",
+      "Wang Yi",
+      "Hu Jintao"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.fmprc.gov.cn/eng/xw/zyxw/",
+    "explicacion": "Xi Jinping és president; Li Qiang és primer ministre, Wang Yi és una figura de la diplomàcia xinesa i Hu Jintao és expresident."
+  },
+  "P-006280": {
+    "pregunta": "Qui exerceix la presidència de la República Popular de la Xina a 10 de desembre de 2026?",
+    "opciones": [
+      "Xi Jinping",
+      "Li Qiang",
+      "Wang Yi",
+      "Hu Jintao"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.fmprc.gov.cn/eng/xw/zyxw/",
+    "explicacion": "Xi Jinping és president; Li Qiang és primer ministre, Wang Yi és una figura de la diplomàcia xinesa i Hu Jintao és expresident."
+  },
+  "P-002706": {
+    "pregunta": "Qui exerceix la Secretaria General de l’Organització de les Nacions Unides (ONU) a 10 de desembre de 2026?",
+    "opciones": [
+      "António Costa",
+      "Tedros Adhanom Ghebreyesus",
+      "António Guterres",
+      "Ban Ki-moon"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.un.org/pga/80/sg-selection/",
+    "explicacion": "Guterres exerceix el segon mandat fins al 31 de desembre de 2026. Ban Ki-moon és el predecessor; Costa presideix el Consell Europeu i Tedros dirigeix l’OMS."
+  },
+  "P-006375": {
+    "pregunta": "Qui exerceix la Secretaria General de l’Organització de les Nacions Unides (ONU) a 10 de desembre de 2026?",
+    "opciones": [
+      "Tedros Adhanom Ghebreyesus",
+      "António Guterres",
+      "Ban Ki-moon",
+      "António Costa"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.un.org/pga/80/sg-selection/",
+    "explicacion": "Guterres exerceix el segon mandat fins al 31 de desembre de 2026. Ban Ki-moon és el predecessor; Costa presideix el Consell Europeu i Tedros dirigeix l’OMS."
+  },
+  "P-004327": {
+    "pregunta": "Qui ocupa la Direcció Gerència del Fons Monetari Internacional (FMI) a 10 de desembre de 2026?",
+    "opciones": [
+      "Ajay Banga",
+      "Kristalina Georgieva",
+      "Christine Lagarde",
+      "Nadia Calviño"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.imf.org/en/about/senior-officials/bios/kristalina-georgieva",
+    "explicacion": "Georgieva va iniciar el segon mandat l’1 d’octubre de 2024; Lagarde és la predecessora, Calviño presideix el BEI i Banga està vinculat al Banc Mundial."
+  },
+  "P-006004": {
+    "pregunta": "Qui ocupa la Direcció Gerència del Fons Monetari Internacional (FMI) a 10 de desembre de 2026?",
+    "opciones": [
+      "Kristalina Georgieva",
+      "Christine Lagarde",
+      "Nadia Calviño",
+      "Ajay Banga"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.imf.org/en/about/senior-officials/bios/kristalina-georgieva",
+    "explicacion": "Georgieva va iniciar el segon mandat l’1 d’octubre de 2024; Lagarde és la predecessora, Calviño presideix el BEI i Banga està vinculat al Banc Mundial."
+  },
+  "P-006536": {
+    "pregunta": "Qui ocupa la Direcció Gerència del Fons Monetari Internacional (FMI) a 10 de desembre de 2026?",
+    "opciones": [
+      "Kristalina Georgieva",
+      "Christine Lagarde",
+      "Nadia Calviño",
+      "Ajay Banga"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.imf.org/en/about/senior-officials/bios/kristalina-georgieva",
+    "explicacion": "Georgieva va iniciar el segon mandat l’1 d’octubre de 2024; Lagarde és la predecessora, Calviño presideix el BEI i Banga està vinculat al Banc Mundial."
+  },
+  "P-005306": {
+    "pregunta": "Qui exerceix la Direcció General de l’Organització Mundial de la Salut (OMS) a 10 de desembre de 2026?",
+    "opciones": [
+      "Michael Ryan",
+      "Margaret Chan",
+      "Tedros Adhanom Ghebreyesus",
+      "António Guterres"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-10",
+    "fuente": "https://www.who.int/about/governance/election-of-the-who-director-general",
+    "explicacion": "Tedros exerceix el segon mandat. Chan és una antiga directora general i Guterres és secretari general de l’ONU."
+  },
+  "P-005868": {
+    "pregunta": "Quin nom pontifici ha adoptat el papa que exerceix el pontificat actual a 10 de desembre de 2026?",
+    "opciones": [
+      "Lleó XIV",
+      "Lleó XIII",
+      "Joan Pau III",
+      "Benet XVII"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://press.vatican.va/content/leo-xiv/en/angelus/2026/documents/20261206-angelus.html",
+    "explicacion": "El pontífex actual és Lleó XIV, successor de Francesc."
+  },
+  "P-006272": {
+    "pregunta": "Quin nom pontifici ha adoptat el papa que exerceix el pontificat actual a 10 de desembre de 2026?",
+    "opciones": [
+      "Lleó XIV",
+      "Lleó XIII",
+      "Joan Pau III",
+      "Benet XVII"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-10",
+    "fuente": "https://press.vatican.va/content/leo-xiv/en/angelus/2026/documents/20261206-angelus.html",
+    "explicacion": "El pontífex actual és Lleó XIV, successor de Francesc."
+  },
+  "P-006369": {
+    "pregunta": "Quin nom pontifici ha adoptat el papa que exerceix el pontificat actual a 10 de desembre de 2026?",
+    "opciones": [
+      "Lleó XIII",
+      "Joan Pau III",
+      "Benet XVII",
+      "Lleó XIV"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://press.vatican.va/content/leo-xiv/en/angelus/2026/documents/20261206-angelus.html",
+    "explicacion": "El pontífex actual és Lleó XIV, successor de Francesc."
+  },
+  "P-002569": {
+    "pregunta": "¿Cuál es el nombre pontificio del actual papa a 10 de diciembre de 2026?",
+    "opciones": [
+      "León XIII",
+      "Juan Pablo III",
+      "Benedicto XVII",
+      "León XIV"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-10",
+    "fuente": "https://press.vatican.va/content/leo-xiv/en/angelus/2026/documents/20261206-angelus.html",
+    "explicacion": "El pontífice actual es León XIV, sucesor de Francisco."
   }
 }
