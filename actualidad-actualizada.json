@@ -3092,5 +3092,863 @@
     "fecha": "2026-12-11",
     "fuente": "https://icj-web.leman.un-icc.cloud/case/194",
     "explicacion": "Mèxic va iniciar el procediment davant el Tribunal Internacional de Justícia l’11 d’abril de 2024; el cas figura al registre del tribunal."
+  },
+  "P-000124": {
+    "pregunta": "Quin país va guanyar la Copa Davis de 2026, disputada a Bolonya?",
+    "opciones": [
+      "Itàlia",
+      "Espanya",
+      "Alemanya",
+      "Gran Bretanya"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.daviscup.com/es/noticias/italia-gana-la-copa-davis-por-cuarta-vez-consecutiva",
+    "explicacion": "Itàlia va derrotar Espanya per 2-1 i va aconseguir el quart títol consecutiu."
+  },
+  "P-000439": {
+    "pregunta": "Quins equips van disputar la final masculina de la UEFA Champions League 2025/26?",
+    "opciones": [
+      "Real Madrid i Borussia Dortmund",
+      "Paris Saint-Germain i Arsenal",
+      "Paris Saint-Germain i Inter de Milà",
+      "Arsenal i Bayern de Munic"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/uefachampionsleague/history/seasons/2026/",
+    "explicacion": "La final del 30 de maig de 2026 a Budapest va enfrontar el PSG i l’Arsenal; el PSG va guanyar als penals."
+  },
+  "P-001454": {
+    "pregunta": "Quins equips van disputar la final masculina de la UEFA Champions League 2025/26?",
+    "opciones": [
+      "Arsenal i Bayern de Munic",
+      "Real Madrid i Borussia Dortmund",
+      "Paris Saint-Germain i Arsenal",
+      "Paris Saint-Germain i Inter de Milà"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/uefachampionsleague/history/seasons/2026/",
+    "explicacion": "La final del 30 de maig de 2026 a Budapest va enfrontar el PSG i l’Arsenal; el PSG va guanyar als penals."
+  },
+  "P-003999": {
+    "pregunta": "Quin club va guanyar la UEFA Champions League masculina 2025/26?",
+    "opciones": [
+      "Real Madrid",
+      "Paris Saint-Germain",
+      "Arsenal",
+      "Inter de Milà"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/uefachampionsleague/history/seasons/2026/",
+    "explicacion": "El PSG va revalidar el títol europeu davant l’Arsenal a Budapest."
+  },
+  "P-001689": {
+    "pregunta": "Quin club va guanyar la UEFA Women’s Champions League 2025/26?",
+    "opciones": [
+      "OL Lyonnes",
+      "Arsenal",
+      "Chelsea",
+      "FC Barcelona"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://es.uefa.com/womenschampionsleague/news/02a5-20b202c0132e-b693aa2b4242-1000--cronica-y-video-del-barcelona-ol-lyonnes-4-0-de-la-final-d/",
+    "explicacion": "El Barça va superar l’OL Lyonnes per 4-0 a Oslo el 23 de maig de 2026."
+  },
+  "P-002002": {
+    "pregunta": "Quin club va guanyar la UEFA Women’s Champions League 2025/26?",
+    "opciones": [
+      "Arsenal",
+      "Chelsea",
+      "FC Barcelona",
+      "OL Lyonnes"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://es.uefa.com/womenschampionsleague/news/02a5-20b202c0132e-b693aa2b4242-1000--cronica-y-video-del-barcelona-ol-lyonnes-4-0-de-la-final-d/",
+    "explicacion": "El Barça va superar l’OL Lyonnes per 4-0 a Oslo el 23 de maig de 2026."
+  },
+  "P-001363": {
+    "pregunta": "Quin club va guanyar la Copa del Rei masculina de futbol 2025/26?",
+    "opciones": [
+      "Athletic Club",
+      "Real Sociedad",
+      "Atlético de Madrid",
+      "FC Barcelona"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://rfef.es/es/noticias/los-penaltis-coronan-la-real-sociedad-en-una-final-trepidante-2-2",
+    "explicacion": "La Real Sociedad va derrotar l’Atlético de Madrid a la tanda de penals després d’un empat 2-2."
+  },
+  "P-001747": {
+    "pregunta": "Quin club va guanyar la Copa del Rei masculina de futbol 2025/26?",
+    "opciones": [
+      "Athletic Club",
+      "Real Sociedad",
+      "Atlético de Madrid",
+      "FC Barcelona"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://rfef.es/es/noticias/los-penaltis-coronan-la-real-sociedad-en-una-final-trepidante-2-2",
+    "explicacion": "La Real Sociedad va derrotar l’Atlético de Madrid a la tanda de penals després d’un empat 2-2."
+  },
+  "P-001749": {
+    "pregunta": "En quin estadi es va disputar la final de la Copa del Rei masculina de 2026?",
+    "opciones": [
+      "Estadi Benito Villamarín",
+      "Estadi Ramón Sánchez-Pizjuán",
+      "Estadi Metropolitano",
+      "Estadi La Cartuja"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://rfef.es/es/noticias/los-penaltis-coronan-la-real-sociedad-en-una-final-trepidante-2-2",
+    "explicacion": "La final de 2026 es va disputar a La Cartuja, a Sevilla."
+  },
+  "P-003743": {
+    "pregunta": "Quina selecció va guanyar el Mundial masculí de futbol de la FIFA de 2026?",
+    "opciones": [
+      "Anglaterra",
+      "Espanya",
+      "Argentina",
+      "França"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fifa.com/en/articles/final-tournament-standings",
+    "explicacion": "Espanya va derrotar Argentina 1-0 a la pròrroga i va sumar el seu segon títol mundial."
+  },
+  "P-002318": {
+    "pregunta": "Quins tres països van organitzar conjuntament el Mundial masculí de futbol de 2026?",
+    "opciones": [
+      "Argentina, Uruguai i Paraguai",
+      "Alemanya, França i Itàlia",
+      "Canadà, Mèxic i Estats Units",
+      "Espanya, Portugal i Marroc"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fifa.com/en/articles/final-tournament-standings",
+    "explicacion": "El Mundial de 2026 es va disputar al Canadà, Mèxic i Estats Units. Espanya, Portugal i Marroc corresponen al Mundial de 2030."
+  },
+  "P-006239": {
+    "pregunta": "Quins tres països van organitzar conjuntament el Mundial masculí de futbol de 2026?",
+    "opciones": [
+      "Alemanya, França i Itàlia",
+      "Canadà, Mèxic i Estats Units",
+      "Espanya, Portugal i Marroc",
+      "Argentina, Uruguai i Paraguai"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fifa.com/en/articles/final-tournament-standings",
+    "explicacion": "El Mundial de 2026 es va disputar al Canadà, Mèxic i Estats Units. Espanya, Portugal i Marroc corresponen al Mundial de 2030."
+  },
+  "P-002319": {
+    "pregunta": "Quantes seleccions van disputar la fase final del Mundial masculí de futbol de 2026?",
+    "opciones": [
+      "64",
+      "48",
+      "32",
+      "40"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey?entryId=&requester=MediaHub",
+    "explicacion": "El Mundial 2026 va ser el primer amb 48 seleccions i 104 partits."
+  },
+  "P-003365": {
+    "pregunta": "Contra quina selecció va guanyar Espanya per 1-0 als vuitens de final del Mundial masculí de 2026?",
+    "opciones": [
+      "Croàcia",
+      "França",
+      "Marroc",
+      "Portugal"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/european-qualifiers/news/02a6-20d159556fdf-60d8385f463f-1000--spain-at-the-world-cup-2026-squad-fixtures-group-and-history/",
+    "explicacion": "Espanya va superar Portugal per 1-0 a Dallas el 6 de juliol de 2026."
+  },
+  "P-003513": {
+    "pregunta": "En quin estadi es va disputar la final del Mundial masculí de futbol de 2026?",
+    "opciones": [
+      "Dallas Stadium (AT&T Stadium)",
+      "Los Angeles Stadium (SoFi Stadium)",
+      "Miami Stadium (Hard Rock Stadium)",
+      "New York New Jersey Stadium (MetLife Stadium)"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fifa.com/en/articles/final-tournament-standings",
+    "explicacion": "La final es va jugar al New York New Jersey Stadium, també conegut com a MetLife Stadium."
+  },
+  "P-004108": {
+    "pregunta": "En quina data es va disputar la final del Mundial masculí de futbol de 2026?",
+    "opciones": [
+      "19 de juliol de 2026",
+      "12 de juliol de 2026",
+      "18 de juliol de 2026",
+      "26 de juliol de 2026"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fifa.com/en/articles/match-schedule-fixtures-results-teams-stadiums",
+    "explicacion": "La final Espanya-Argentina es va disputar el 19 de juliol de 2026."
+  },
+  "P-000683": {
+    "pregunta": "Qui ocupa el càrrec de seleccionador/a de la selecció espanyola absoluta femenina de futbol a 11 de desembre de 2026?",
+    "opciones": [
+      "Jonatan Giráldez",
+      "Sonia Bermúdez",
+      "Montse Tomé",
+      "Jorge Vilda"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://rfef.es/en/noticias/A-Spain-side-built-for-today-and-tomorrow",
+    "explicacion": "Sonia Bermúdez dirigeix la selecció femenina; Tomé i Vilda van ocupar el càrrec anteriorment."
+  },
+  "P-004525": {
+    "pregunta": "Quin país va guanyar l’Eurocopa femenina de futbol disputada a Suïssa el juliol de 2025?",
+    "opciones": [
+      "Espanya",
+      "Alemanya",
+      "Itàlia",
+      "Anglaterra"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/womenseuro/history/seasons/2025/",
+    "explicacion": "Anglaterra va revalidar el títol en derrotar Espanya als penals."
+  },
+  "P-003357": {
+    "pregunta": "Quina futbolista va guanyar la Pilota d’Or femenina de 2026?",
+    "opciones": [
+      "Aitana Bonmatí",
+      "Ewa Pajor",
+      "Salma Paralluelo",
+      "Alexia Putellas"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/womenschampionsleague/news/02aa-21ec463bf005-96f0689e3106-1000--alexia-putellas-wins-2026-women-s-ballon-d-or/",
+    "explicacion": "Alexia Putellas va rebre el guardó a Londres el 26 d’octubre de 2026."
+  },
+  "P-003754": {
+    "pregunta": "Quina futbolista va guanyar la Pilota d’Or femenina de 2026?",
+    "opciones": [
+      "Ewa Pajor",
+      "Salma Paralluelo",
+      "Alexia Putellas",
+      "Aitana Bonmatí"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/womenschampionsleague/news/02aa-21ec463bf005-96f0689e3106-1000--alexia-putellas-wins-2026-women-s-ballon-d-or/",
+    "explicacion": "Alexia Putellas va rebre el guardó a Londres el 26 d’octubre de 2026."
+  },
+  "P-004954": {
+    "pregunta": "Quina futbolista va guanyar la Pilota d’Or femenina de 2026?",
+    "opciones": [
+      "Ewa Pajor",
+      "Salma Paralluelo",
+      "Alexia Putellas",
+      "Aitana Bonmatí"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/womenschampionsleague/news/02aa-21ec463bf005-96f0689e3106-1000--alexia-putellas-wins-2026-women-s-ballon-d-or/",
+    "explicacion": "Alexia Putellas va rebre el guardó a Londres el 26 d’octubre de 2026."
+  },
+  "P-005663": {
+    "pregunta": "Quina futbolista va guanyar la Pilota d’Or femenina de 2026?",
+    "opciones": [
+      "Salma Paralluelo",
+      "Alexia Putellas",
+      "Aitana Bonmatí",
+      "Ewa Pajor"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/womenschampionsleague/news/02aa-21ec463bf005-96f0689e3106-1000--alexia-putellas-wins-2026-women-s-ballon-d-or/",
+    "explicacion": "Alexia Putellas va rebre el guardó a Londres el 26 d’octubre de 2026."
+  },
+  "P-000825": {
+    "pregunta": "Qui va guanyar la classificació general del Tour de França de 2026?",
+    "opciones": [
+      "Jonas Vingegaard",
+      "Isaac del Toro",
+      "Remco Evenepoel",
+      "Tadej Pogačar"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643",
+    "explicacion": "Tadej Pogačar va guanyar la classificació general de l’edició de 2026."
+  },
+  "P-002892": {
+    "pregunta": "Qui va guanyar la classificació general del Tour de França de 2026?",
+    "opciones": [
+      "Tadej Pogačar",
+      "Jonas Vingegaard",
+      "Isaac del Toro",
+      "Remco Evenepoel"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643",
+    "explicacion": "Tadej Pogačar va guanyar la classificació general de l’edició de 2026."
+  },
+  "P-003404": {
+    "pregunta": "Qui va guanyar la classificació general del Tour de França de 2026?",
+    "opciones": [
+      "Tadej Pogačar",
+      "Jonas Vingegaard",
+      "Isaac del Toro",
+      "Remco Evenepoel"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.letour.fr/en/news/2026/van-der-poel-and-pogacar-illuminate-paris/1356643",
+    "explicacion": "Tadej Pogačar va guanyar la classificació general de l’edició de 2026."
+  },
+  "P-002061": {
+    "pregunta": "Quina ciutat va acollir el Grand Départ del Tour de França de 2026?",
+    "opciones": [
+      "Bilbao",
+      "Florència",
+      "Copenhaguen",
+      "Barcelona"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2026",
+    "explicacion": "Barcelona va acollir la sortida del Tour 2026. Bilbao, Florència i Copenhaguen van acollir les sortides de 2023, 2024 i 2022."
+  },
+  "P-002327": {
+    "pregunta": "Quina ciutat va acollir el Grand Départ del Tour de França de 2026?",
+    "opciones": [
+      "Copenhaguen",
+      "Barcelona",
+      "Bilbao",
+      "Florència"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2026",
+    "explicacion": "Barcelona va acollir la sortida del Tour 2026. Bilbao, Florència i Copenhaguen van acollir les sortides de 2023, 2024 i 2022."
+  },
+  "P-003383": {
+    "pregunta": "Quina ciutat va acollir el Grand Départ del Tour de França de 2026?",
+    "opciones": [
+      "Copenhaguen",
+      "Barcelona",
+      "Bilbao",
+      "Florència"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2026",
+    "explicacion": "Barcelona va acollir la sortida del Tour 2026. Bilbao, Florència i Copenhaguen van acollir les sortides de 2023, 2024 i 2022."
+  },
+  "P-004206": {
+    "pregunta": "Quina ciutat va acollir el Grand Départ del Tour de França de 2026?",
+    "opciones": [
+      "Florència",
+      "Copenhaguen",
+      "Barcelona",
+      "Bilbao"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2026",
+    "explicacion": "Barcelona va acollir la sortida del Tour 2026. Bilbao, Florència i Copenhaguen van acollir les sortides de 2023, 2024 i 2022."
+  },
+  "P-005298": {
+    "pregunta": "Quina ciutat va acollir el Grand Départ del Tour de França de 2026?",
+    "opciones": [
+      "Florència",
+      "Copenhaguen",
+      "Barcelona",
+      "Bilbao"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2026",
+    "explicacion": "Barcelona va acollir la sortida del Tour 2026. Bilbao, Florència i Copenhaguen van acollir les sortides de 2023, 2024 i 2022."
+  },
+  "P-002076": {
+    "pregunta": "Quin ciclista va vestir el primer mallot groc del Tour de França de 2026 després de la contrarellotge per equips de Barcelona?",
+    "opciones": [
+      "Jonas Vingegaard",
+      "Tadej Pogačar",
+      "Egan Bernal",
+      "Isaac del Toro"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.letour.fr/en/news/2026/stage-1/montjuics-magic-smiles-on-vingegaard/1333818",
+    "explicacion": "Jonas Vingegaard va liderar la general després de la victòria del seu equip Visma-Lease a Bike."
+  },
+  "P-002278": {
+    "pregunta": "Quin format va tenir la primera etapa del Tour de França de 2026, disputada a Barcelona el 4 de juliol?",
+    "opciones": [
+      "Etapa en línia de mitja muntanya",
+      "Pròleg individual",
+      "Contrarellotge per equips",
+      "Contrarellotge individual"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.letour.fr/en/news/2026/stage-1/montjuics-magic-smiles-on-vingegaard/1333818",
+    "explicacion": "La primera etapa va ser una contrarellotge per equips de 19,6 km."
+  },
+  "P-003532": {
+    "pregunta": "Qui va guanyar la classificació general del Giro d’Itàlia de 2026?",
+    "opciones": [
+      "Jonas Vingegaard",
+      "Tadej Pogačar",
+      "Primož Roglič",
+      "Richard Carapaz"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.giroditalia.it/es/news/milan-vence-en-roma-jonas-vingegaard-gana-el-giro-ditalia-2026/",
+    "explicacion": "Jonas Vingegaard va guanyar la maglia rosa del Giro de 2026."
+  },
+  "P-003953": {
+    "pregunta": "Qui va guanyar la classificació general del Giro d’Itàlia de 2026?",
+    "opciones": [
+      "Tadej Pogačar",
+      "Primož Roglič",
+      "Richard Carapaz",
+      "Jonas Vingegaard"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.giroditalia.it/es/news/milan-vence-en-roma-jonas-vingegaard-gana-el-giro-ditalia-2026/",
+    "explicacion": "Jonas Vingegaard va guanyar la maglia rosa del Giro de 2026."
+  },
+  "P-004004": {
+    "pregunta": "Qui va guanyar la classificació general del Giro d’Itàlia de 2026?",
+    "opciones": [
+      "Jonas Vingegaard",
+      "Tadej Pogačar",
+      "Primož Roglič",
+      "Richard Carapaz"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.giroditalia.it/es/news/milan-vence-en-roma-jonas-vingegaard-gana-el-giro-ditalia-2026/",
+    "explicacion": "Jonas Vingegaard va guanyar la maglia rosa del Giro de 2026."
+  },
+  "P-001072": {
+    "pregunta": "Qui va guanyar el torneig individual masculí de Roland Garros de 2026?",
+    "opciones": [
+      "Alexander Zverev",
+      "Carlos Alcaraz",
+      "Jannik Sinner",
+      "Novak Djokovic"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.atptour.com/en/news/grand-slams-tournaments-records-stats",
+    "explicacion": "Alexander Zverev va conquerir a París el seu primer Grand Slam."
+  },
+  "P-002090": {
+    "pregunta": "Qui va guanyar el torneig individual masculí de Roland Garros de 2026?",
+    "opciones": [
+      "Jannik Sinner",
+      "Novak Djokovic",
+      "Alexander Zverev",
+      "Carlos Alcaraz"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.atptour.com/en/news/grand-slams-tournaments-records-stats",
+    "explicacion": "Alexander Zverev va conquerir a París el seu primer Grand Slam."
+  },
+  "P-002707": {
+    "pregunta": "Qui va guanyar el torneig individual masculí de Roland Garros de 2026?",
+    "opciones": [
+      "Novak Djokovic",
+      "Alexander Zverev",
+      "Carlos Alcaraz",
+      "Jannik Sinner"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.atptour.com/en/news/grand-slams-tournaments-records-stats",
+    "explicacion": "Alexander Zverev va conquerir a París el seu primer Grand Slam."
+  },
+  "P-003517": {
+    "pregunta": "Qui va guanyar el torneig individual masculí de Roland Garros de 2026?",
+    "opciones": [
+      "Carlos Alcaraz",
+      "Jannik Sinner",
+      "Novak Djokovic",
+      "Alexander Zverev"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.atptour.com/en/news/grand-slams-tournaments-records-stats",
+    "explicacion": "Alexander Zverev va conquerir a París el seu primer Grand Slam."
+  },
+  "P-005230": {
+    "pregunta": "Qui va guanyar el torneig individual masculí de Roland Garros de 2026?",
+    "opciones": [
+      "Jannik Sinner",
+      "Novak Djokovic",
+      "Alexander Zverev",
+      "Carlos Alcaraz"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.atptour.com/en/news/grand-slams-tournaments-records-stats",
+    "explicacion": "Alexander Zverev va conquerir a París el seu primer Grand Slam."
+  },
+  "P-004014": {
+    "pregunta": "Quin tenista va guanyar la final individual masculina de Wimbledon de 2026 contra Alexander Zverev?",
+    "opciones": [
+      "Novak Djokovic",
+      "Taylor Fritz",
+      "Jannik Sinner",
+      "Carlos Alcaraz"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.atptour.com/en/news/sinner-zverev-wimbledon-2026-final",
+    "explicacion": "Jannik Sinner va superar Alexander Zverev en quatre sets."
+  },
+  "P-004523": {
+    "pregunta": "Qui va guanyar el torneig individual masculí de Wimbledon de 2026?",
+    "opciones": [
+      "Taylor Fritz",
+      "Jannik Sinner",
+      "Alexander Zverev",
+      "Carlos Alcaraz"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.atptour.com/en/news/sinner-zverev-wimbledon-2026-final",
+    "explicacion": "Sinner va defensar el seu títol de Wimbledon i va sumar el cinquè Grand Slam."
+  },
+  "P-000479": {
+    "pregunta": "Qui va guanyar el torneig individual femení de Wimbledon de 2026?",
+    "opciones": [
+      "Elena Rybakina",
+      "Linda Nosková",
+      "Karolína Muchová",
+      "Mirra Andreeva"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.wimbledon.com/en_GB/news/wimbledon_2026_final_muchova_noskova",
+    "explicacion": "Linda Nosková va derrotar Karolína Muchová a la final entre jugadores txeques."
+  },
+  "P-004662": {
+    "pregunta": "Qui va guanyar el torneig individual femení de Roland Garros de 2026?",
+    "opciones": [
+      "Aryna Sabalenka",
+      "Elena Rybakina",
+      "Mirra Andreeva",
+      "Maja Chwalińska"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.usopen.org/en_US/news/articles/2026-08-26/by_the_numbers_facts_and_figures_from_the_2026_grand_slam_season_so_far.html",
+    "explicacion": "Andreeva va guanyar a París davant Chwalińska."
+  },
+  "P-001406": {
+    "pregunta": "Quin tenista va acabar la temporada ATP 2026 en la primera posició del rànquing individual masculí?",
+    "opciones": [
+      "Carlos Alcaraz",
+      "Novak Djokovic",
+      "Alexander Zverev",
+      "Jannik Sinner"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.usopen.org/en_US/news/articles/2026-10-15/alexander_zverev_clinches_year-end_no_1_ranking.html",
+    "explicacion": "Alexander Zverev va assegurar el número 1 de final de temporada després de guanyar els seus primers dos Grand Slams el 2026."
+  },
+  "P-001507": {
+    "pregunta": "Qui ocupava la segona posició del rànquing ATP individual masculí publicat el 7 de desembre de 2026?",
+    "opciones": [
+      "Novak Djokovic",
+      "Jannik Sinner",
+      "Alexander Zverev",
+      "Carlos Alcaraz"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://livetennis.io/rankings/atp-rankings/",
+    "explicacion": "Zverev era primer amb 10.350 punts i Sinner segon amb 7.950. El rànquing està referit a una data concreta."
+  },
+  "P-000355": {
+    "pregunta": "Quin equip va guanyar el campionat de l’NBA de la temporada 2025/26?",
+    "opciones": [
+      "Indiana Pacers",
+      "New York Knicks",
+      "San Antonio Spurs",
+      "Oklahoma City Thunder"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nba.com/news/live-updates-2026-nba-finals-game-5-knicks-seek-first-title-since-1973",
+    "explicacion": "Els Knicks van derrotar els Spurs en cinc partits; Thunder i Pacers havien disputat la final de 2025."
+  },
+  "P-003276": {
+    "pregunta": "Quin equip va guanyar el campionat de l’NBA de la temporada 2025/26?",
+    "opciones": [
+      "New York Knicks",
+      "San Antonio Spurs",
+      "Oklahoma City Thunder",
+      "Indiana Pacers"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nba.com/news/live-updates-2026-nba-finals-game-5-knicks-seek-first-title-since-1973",
+    "explicacion": "Els Knicks van derrotar els Spurs en cinc partits; Thunder i Pacers havien disputat la final de 2025."
+  },
+  "P-004647": {
+    "pregunta": "Quin equip va guanyar el campionat de l’NBA de la temporada 2025/26?",
+    "opciones": [
+      "Indiana Pacers",
+      "New York Knicks",
+      "San Antonio Spurs",
+      "Oklahoma City Thunder"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nba.com/news/live-updates-2026-nba-finals-game-5-knicks-seek-first-title-since-1973",
+    "explicacion": "Els Knicks van derrotar els Spurs en cinc partits; Thunder i Pacers havien disputat la final de 2025."
+  },
+  "P-003221": {
+    "pregunta": "Quins equips van disputar la final de l’NBA de la temporada 2025/26?",
+    "opciones": [
+      "Oklahoma City Thunder i Indiana Pacers",
+      "Boston Celtics i Dallas Mavericks",
+      "New York Knicks i Denver Nuggets",
+      "New York Knicks i San Antonio Spurs"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nba.com/playoffs/2026/nba-finals",
+    "explicacion": "Els Knicks van derrotar San Antonio en la sèrie final de 2026."
+  },
+  "P-002715": {
+    "pregunta": "Quin pilot va guanyar el Campionat del Món de MotoGP de 2026?",
+    "opciones": [
+      "Francesco Bagnaia",
+      "Marc Márquez",
+      "Álex Márquez",
+      "Pedro Acosta"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.motogp.com/en/news/2026/07/23/marc-marquez-stats-from-a-history-making-2026-season/1184719",
+    "explicacion": "Marc Márquez es va proclamar campió de MotoGP de 2026."
+  },
+  "P-005459": {
+    "pregunta": "Quin pilot va guanyar el Campionat del Món de MotoGP de 2026?",
+    "opciones": [
+      "Francesco Bagnaia",
+      "Marc Márquez",
+      "Álex Márquez",
+      "Pedro Acosta"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.motogp.com/en/news/2026/07/23/marc-marquez-stats-from-a-history-making-2026-season/1184719",
+    "explicacion": "Marc Márquez es va proclamar campió de MotoGP de 2026."
+  },
+  "P-004110": {
+    "pregunta": "Quin pilot va guanyar el Campionat del Món de Moto2 de 2026?",
+    "opciones": [
+      "Celestino Vietti",
+      "Senna Agius",
+      "Manuel González",
+      "Izan Guevara"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.motogp.com/en/news/2026/11/16/1269079",
+    "explicacion": "Manuel González es va proclamar campió després de la prova final de València."
+  },
+  "P-001310": {
+    "pregunta": "Quina ciutat acollirà els pròxims Jocs Olímpics d’estiu de 2028?",
+    "opciones": [
+      "París",
+      "Salt Lake City",
+      "Los Angeles",
+      "Brisbane"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/faq/sports-programme-and-results/where-will-the-next-olympic-games-be-held",
+    "explicacion": "Los Angeles acollirà els Jocs d’estiu de 2028; Brisbane els de 2032 i Salt Lake City els d’hivern de 2034."
+  },
+  "P-003009": {
+    "pregunta": "Quina ciutat acollirà els pròxims Jocs Olímpics d’estiu de 2028?",
+    "opciones": [
+      "Brisbane",
+      "París",
+      "Salt Lake City",
+      "Los Angeles"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/faq/sports-programme-and-results/where-will-the-next-olympic-games-be-held",
+    "explicacion": "Los Angeles acollirà els Jocs d’estiu de 2028; Brisbane els de 2032 i Salt Lake City els d’hivern de 2034."
+  },
+  "P-003048": {
+    "pregunta": "Quina ciutat acollirà els pròxims Jocs Olímpics d’estiu de 2028?",
+    "opciones": [
+      "Los Angeles",
+      "Brisbane",
+      "París",
+      "Salt Lake City"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/faq/sports-programme-and-results/where-will-the-next-olympic-games-be-held",
+    "explicacion": "Los Angeles acollirà els Jocs d’estiu de 2028; Brisbane els de 2032 i Salt Lake City els d’hivern de 2034."
+  },
+  "P-003745": {
+    "pregunta": "Quina ciutat acollirà els pròxims Jocs Olímpics d’estiu de 2028?",
+    "opciones": [
+      "Brisbane",
+      "París",
+      "Salt Lake City",
+      "Los Angeles"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/faq/sports-programme-and-results/where-will-the-next-olympic-games-be-held",
+    "explicacion": "Los Angeles acollirà els Jocs d’estiu de 2028; Brisbane els de 2032 i Salt Lake City els d’hivern de 2034."
+  },
+  "P-004999": {
+    "pregunta": "Quina ciutat acollirà els pròxims Jocs Olímpics d’estiu de 2028?",
+    "opciones": [
+      "Salt Lake City",
+      "Los Angeles",
+      "Brisbane",
+      "París"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/faq/sports-programme-and-results/where-will-the-next-olympic-games-be-held",
+    "explicacion": "Los Angeles acollirà els Jocs d’estiu de 2028; Brisbane els de 2032 i Salt Lake City els d’hivern de 2034."
+  },
+  "P-005317": {
+    "pregunta": "Quina ciutat acollirà els pròxims Jocs Olímpics d’estiu de 2028?",
+    "opciones": [
+      "Brisbane",
+      "París",
+      "Salt Lake City",
+      "Los Angeles"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/faq/sports-programme-and-results/where-will-the-next-olympic-games-be-held",
+    "explicacion": "Los Angeles acollirà els Jocs d’estiu de 2028; Brisbane els de 2032 i Salt Lake City els d’hivern de 2034."
+  },
+  "P-002320": {
+    "pregunta": "Quines localitats van donar nom als Jocs Olímpics d’Hivern de 2026?",
+    "opciones": [
+      "Milà i Cortina d’Ampezzo",
+      "Torí i Sestriere",
+      "Innsbruck i Salzburg",
+      "Oslo i Lillehammer"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/olympic-volunteers/paris-2024-olympic-volunteers-virtual-community-newsletter",
+    "explicacion": "L’edició de 2026 es va celebrar a Itàlia sota el nom Milano Cortina."
+  },
+  "P-002421": {
+    "pregunta": "Quina localitat italiana va donar nom, juntament amb Milà, als Jocs Olímpics d’Hivern de 2026?",
+    "opciones": [
+      "Bormio",
+      "Livigno",
+      "Madonna di Campiglio",
+      "Cortina d’Ampezzo"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/olympic-volunteers/paris-2024-olympic-volunteers-virtual-community-newsletter",
+    "explicacion": "La denominació oficial és Milano Cortina 2026."
+  },
+  "P-003521": {
+    "pregunta": "Quin país va acollir els Jocs Olímpics d’Hivern de 2026?",
+    "opciones": [
+      "França",
+      "Àustria",
+      "Suïssa",
+      "Itàlia"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/olympic-volunteers/paris-2024-olympic-volunteers-virtual-community-newsletter",
+    "explicacion": "Itàlia va acollir Milano Cortina 2026; França acollirà els Jocs d’Hivern de 2030."
+  },
+  "P-003374": {
+    "pregunta": "Quin país acollirà els Jocs Olímpics d’Hivern de 2030, segons el COI?",
+    "opciones": [
+      "Suècia",
+      "Estats Units",
+      "França",
+      "Suïssa"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/faq/sports-programme-and-results/where-will-the-next-olympic-games-be-held",
+    "explicacion": "Els Alps francesos acolliran els Jocs de 2030; Utah acollirà els de 2034."
+  },
+  "P-005163": {
+    "pregunta": "Quin país acollirà els Jocs Olímpics d’Hivern de 2030, segons el COI?",
+    "opciones": [
+      "Estats Units",
+      "França",
+      "Suïssa",
+      "Suècia"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/faq/sports-programme-and-results/where-will-the-next-olympic-games-be-held",
+    "explicacion": "Els Alps francesos acolliran els Jocs de 2030; Utah acollirà els de 2034."
+  },
+  "P-005228": {
+    "pregunta": "Quins esportistes van portar la bandera d’Espanya a la cerimònia inaugural dels Jocs Olímpics d’Hivern de Milano Cortina 2026?",
+    "opciones": [
+      "Ana Alonso i Oriol Cardona",
+      "Queralt Castellet i Lucas Eguibar",
+      "Mireia Belmonte i Saúl Craviotto",
+      "Laura Orgué i Ander Mirambell"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.coe.es/noticias/detalle-noticia/NEW-c1dcbae5-dd56-40a0-8ff6-0f6461b95d5b/ana-alonso-y-oriol-cardona-portan-la-bandera-y-el-orgullo-de-una-espana-historica-en-los-jjoo-de-milano-cortina-2026/",
+    "explicacion": "Ana Alonso i Oriol Cardona van ser els abanderats espanyols a Milano Cortina 2026."
+  },
+  "P-003508": {
+    "pregunta": "Quin atleta es va convertir en el primer corredor a baixar oficialment de dues hores en una marató homologada, a Londres l’abril de 2026?",
+    "opciones": [
+      "Sabastian Sawe",
+      "Eliud Kipchoge",
+      "Jacob Kiplimo",
+      "Yomif Kejelcha"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://worldathletics.org/news/press-releases/ratified-world-records-sawe-ehammer-charlton-mcrae-yan-duplantis-assefa",
+    "explicacion": "Sawe va córrer en 1:59:30. El rècord va ser ratificat per World Athletics; el repte de Kipchoge de 2019 no era homologable."
   }
 }
