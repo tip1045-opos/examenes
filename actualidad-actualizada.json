@@ -10112,5 +10112,200 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.santacolomadecervello.cat/ajuntament/govern/arees-de-govern/departament-de-convivencia-i-seguretat-ciutadana.html",
     "explicacion": "La pàgina del departament identifica David Quilabert Aguilà com a regidor."
+  },
+  "P-001176": {
+    "pregunta": "Quantes línies de bus urbà de Castelló d’Empúries anuncia l’operador TEISA al seu web consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.teisa-bus.com/es/bus-urbano-castello-empuries",
+    "explicacion": "El web de TEISA enumera les línies groga, verda i vermella."
+  },
+  "P-001221": {
+    "pregunta": "Quina alcaldessa de Castelló d’Empúries va destacar la seguretat ciutadana com a prioritat en el comunicat municipal del 8 de setembre de 2026?",
+    "opciones": [
+      "Esther Piris",
+      "Anna Massot Font",
+      "Cristina Bech Paola",
+      "Elena Solana Cazorla"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/la-policia-local-reforca-la-pressio-policial-davant-la-multireincidencia-i-els-delictes-contra-el-patrimoni/",
+    "explicacion": "El comunicat identifica Anna Massot com a alcaldessa. Es reformula el càrrec original perquè no s’ha pogut confirmar una delegació separada de governació."
+  },
+  "P-001250": {
+    "pregunta": "Quina societat municipal de Castelló d’Empúries té entre les seves tasques la senyalització viària horitzontal i vertical segons el directori municipal?",
+    "opciones": [
+      "Cenet",
+      "TEVECA",
+      "Castelló 2000",
+      "Aqualia"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/empreses-municipals/",
+    "explicacion": "El directori municipal inclou la senyalització viària entre les activitats de Castelló 2000."
+  },
+  "P-001267": {
+    "pregunta": "Quin organisme professional ofereix el directori oficial de farmàcies i els torns de guàrdia de la demarcació de Girona, inclòs Castelló d’Empúries?",
+    "opciones": [
+      "Col·legi de Metges de Girona",
+      "Consell Comarcal de l’Alt Empordà",
+      "Col·legi de Farmacèutics de Barcelona",
+      "Col·legi de Farmacèutics de Girona"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.cofgi.cat/farmacies/directori-de-farmacies",
+    "explicacion": "El COFGI facilita el directori i les guàrdies. Es reformula la pregunta perquè els directoris comercials consultats discrepen en el nombre total d’oficines."
+  },
+  "P-001400": {
+    "pregunta": "Quin òrgan municipal de Castelló d’Empúries es va reunir el 20 de març de 2025 per tractar la coordinació policial, les emergències i les mesures preventives de convivència?",
+    "opciones": [
+      "Junta Local de Seguretat",
+      "Consell Escolar Municipal",
+      "Comissió de Comptes",
+      "Consell Municipal de Turisme"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/junta-local-de-seguretat/",
+    "explicacion": "La notícia municipal del 20 de març confirma la reunió de la Junta Local de Seguretat. Es reformula la pregunta de governació i policia local sobre un fet acreditat."
+  },
+  "P-001727": {
+    "pregunta": "Quins dos cossos policials van col·laborar en les detencions per robatoris amb violència i amb força anunciades per l’Ajuntament de Castelldefels el gener de 2025?",
+    "opciones": [
+      "Guàrdia Civil i Policia Nacional",
+      "Policia Local i Mossos d’Esquadra",
+      "Mossos d’Esquadra i Agents Rurals",
+      "Policia Nacional i Agents Rurals"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castelldefels.org/ca/actualitat/elcastell/noticies/detingudes-quatre-persones-per-cometre-tres-robatoris-violents-i-tres-robatoris-amb-forca-a-castelldefels",
+    "explicacion": "El comunicat municipal confirma la cooperació dels dos cossos. Es substitueix la referència a un missatge de X de l’abril de 2024 que no s’ha pogut recuperar."
+  },
+  "P-002792": {
+    "pregunta": "Amb quina ciutat boliviana va formalitzar Sant Fruitós de Bages un memoràndum d’agermanament l’any 2025 en memòria de Lluís Espinal?",
+    "opciones": [
+      "La Paz",
+      "Cochabamba",
+      "Sucre",
+      "Copacabana"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://naciodigital.cat/manresa/politica/sant-fruitos-i-sucre-signen-un-agermanament-en-memoria-de-lluis-espinal.html",
+    "explicacion": "L’acord amb Sucre estableix vies de cooperació en àmbits com cultura, educació i turisme."
+  },
+  "P-002882": {
+    "pregunta": "Quin restaurant de Sant Fruitós de Bages manté una estrella a la Guia Michelin 2027, presentada el desembre de 2026?",
+    "opciones": [
+      "Tickets",
+      "Can Casimiro",
+      "Cau de l’Ateneu",
+      "L’Ó"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://cadenaser.com/nacional/2026/12/01/guia-michelin-2027-lista-completa-de-todos-los-restaurantes-con-estrella-por-provincia-cadena-ser/",
+    "explicacion": "La llista de la Guia Michelin 2027 inclou L’Ó amb una estrella."
+  },
+  "P-003644": {
+    "pregunta": "Quina aplicació municipal va substituir Línia Verda per comunicar incidències de la via pública a Esparreguera?",
+    "opciones": [
+      "L’aplicació d’Esparreguera d’Ubime",
+      "Línia Verda",
+      "Esparreguera Neta",
+      "Comunica!"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.esparreguera.cat/actualitat/esparreguera-estrena-una-nova-aplicacio-per-a-comunicar-incidencies-a-la-via-publica/",
+    "explicacion": "L’Ajuntament va anunciar que les incidències es gestionarien mitjançant un mòdul de l’aplicació d’Ubime."
+  },
+  "P-004009": {
+    "pregunta": "Quantes candidatures es van presentar a les eleccions municipals de Manresa del 28 de maig de 2023?",
+    "opciones": [
+      "8",
+      "10",
+      "9",
+      "12"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://m.manresadiari.cat/noticies/detail.php?id=73223",
+    "explicacion": "La notícia sobre la convocatòria electoral de 2023 identifica deu candidatures."
+  },
+  "P-004013": {
+    "pregunta": "Qui era el regidor de Seguretat Ciutadana i Protecció Civil de Manresa en la cloenda del projecte europeu CITISENSE el juliol de 2026?",
+    "opciones": [
+      "Josep Maria Sala Rovira",
+      "Joan Calmet Piqué",
+      "Antoni Josep Valentí Moll (Anjo)",
+      "Jaume Torras Oliveras"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://web.manresa.cat/web/noticies/14134-manresa-participa-a-belgica-en-la-cloenda-del-projecte-europeu-citisense-sobre-seguretat-urbana",
+    "explicacion": "El comunicat identifica Anjo Valentí Moll com a responsable municipal de l’àrea."
+  },
+  "P-004131": {
+    "pregunta": "Quants regidors va obtenir SOM Maçanet en les eleccions municipals de 2023, en què Natàlia Figueras va ser reelegida alcaldessa?",
+    "opciones": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.xn--maanetdelaselva-fmb.cat/ajuntament-constituit-i-natalia-figueras-de-nou-alcaldessa-de-macanet-de-la-selva",
+    "explicacion": "La notícia de constitució municipal confirma onze regidors. Es reformula la pregunta perquè no s’ha acreditat el recompte històric complet d’alcaldesses."
+  },
+  "P-004132": {
+    "pregunta": "Quines dates va aprovar el Ple de Maçanet de la Selva el maig de 2026 com a festius locals per a l’any 2027?",
+    "opciones": [
+      "3 de maig i 10 d’agost",
+      "4 de maig i 10 d’agost",
+      "2 de maig i 11 d’agost",
+      "3 de maig i 12 d’agost"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.massanetdelaselva.cat/el-ple-dona-suport-al-reconeixement-dels-drets-dels-bombers-voluntaris-i-a-la-dignificacio-de-la-tasca-docent",
+    "explicacion": "La crònica del ple de maig de 2026 indica les dues dates aprovades municipalment per a 2027."
+  },
+  "P-005444": {
+    "pregunta": "Quina població del Garraf va publicar consells davant la presència de senglars al nucli urbà l’octubre de 2020?",
+    "opciones": [
+      "Castelldefels",
+      "Sitges",
+      "Gavà",
+      "Viladecans"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.visitsitges.com/consells-basics-davant-la-presencia-de-senglars-al-nucli-urba-de-sitges/",
+    "explicacion": "Els consells publicats recomanaven mantenir distància i no acostar-se als senglars."
+  },
+  "P-006210": {
+    "pregunta": "Quina atleta de l’Associació Atlètica Xafatolls va ser reconeguda el 2026 com a doble subcampiona d’Espanya de javelina sub-16?",
+    "opciones": [
+      "Jana Pastor Tomeu",
+      "Maria March Llobera",
+      "Martina March Llobera",
+      "Jofre Graells Mas"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.teleponent.cat/mollerussa-reconeix-els-merits-individuals-i-per-clubs-dels-seus-esportistes-en-la-sisena-festa-desport/",
+    "explicacion": "La sisena Festa d’Esport de Mollerussa va reconèixer els mèrits de Martina March Llobera en javelina."
   }
 }
