@@ -10307,5 +10307,265 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.teleponent.cat/mollerussa-reconeix-els-merits-individuals-i-per-clubs-dels-seus-esportistes-en-la-sisena-festa-desport/",
     "explicacion": "La sisena Festa d’Esport de Mollerussa va reconèixer els mèrits de Martina March Llobera en javelina."
+  },
+  "P-001160": {
+    "pregunta": "Quin expresident de la República Francesa va morir el 26 de setembre de 2019?",
+    "opciones": [
+      "Jacques Chirac",
+      "François Mitterrand",
+      "François Hollande",
+      "Charles de Gaulle"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.elysee.fr/en/jacques-chirac",
+    "explicacion": "Jacques Chirac va morir a París el 26 de setembre de 2019."
+  },
+  "P-001714": {
+    "pregunta": "En quina data es van celebrar a Espanya les eleccions al Parlament Europeu de 2024?",
+    "opciones": [
+      "19 de juny",
+      "9 de juny",
+      "12 de maig",
+      "21 d’abril"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://barcelona.europarl.europa.eu/es/news/ee24-electoral-night",
+    "explicacion": "La votació a Espanya va tenir lloc el 9 de juny de 2024; a la UE les eleccions es van desenvolupar del 6 al 9 de juny."
+  },
+  "P-001733": {
+    "pregunta": "Quina organització internacional va commemorar el 75è aniversari de la signatura del seu tractat fundacional el 4 d’abril de 2024?",
+    "opciones": [
+      "ONU",
+      "FAO",
+      "OTAN",
+      "OSCE"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nato.int/en/about-us/organization/founding-treaty",
+    "explicacion": "El Tractat de Washington es va signar el 4 d’abril de 1949."
+  },
+  "P-001748": {
+    "pregunta": "Quin exlehendakari del País Basc va morir el 8 d’abril de 2024?",
+    "opciones": [
+      "Carlos Garaikoetxea",
+      "Juan José Ibarretxe",
+      "Patxi López",
+      "José Antonio Ardanza"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.irekia.euskadi.eus/lf/es/news/92850-declaracion-institucional-del-lehendakari-inigo-urkullu-con-ocasion-del-fallecimiento-del-lehendakari-jose-antonio-ardanza",
+    "explicacion": "El Govern Basc va confirmar la mort d’Ardanza en la declaració institucional del 9 d’abril."
+  },
+  "P-001761": {
+    "pregunta": "¿Qué correspondencia entre presidentes autonómicos y comunidades autónomas es correcta a 11 de diciembre de 2026?",
+    "opciones": [
+      "Juanfran Pérez Llorca (Comunitat Valenciana), Salvador Illa (Cataluña) y Marga Prohens (Illes Balears)",
+      "Salvador Illa (Comunitat Valenciana), Marga Prohens (Cataluña) y Juanfran Pérez Llorca (Illes Balears)",
+      "Carlos Mazón (Comunitat Valenciana), Salvador Illa (Cataluña) y Marga Prohens (Illes Balears)",
+      "Marga Prohens (Comunitat Valenciana), Juanfran Pérez Llorca (Cataluña) y Salvador Illa (Illes Balears)"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.gva.es/es/web/generalitat/president/biografia",
+    "explicacion": "Pérez Llorca preside la Generalitat Valenciana desde diciembre de 2025. Illa y Prohens figuran en sus respectivos portales oficiales: https://web.gencat.cat/es/generalitat/qui-som/institucions-generalitat/govern/president y https://www.caib.es/pidip2front/ficha_convocatoria.xhtml?lang=es&urlSemantica=la-presidenta-prohens-reivindica-la-constitucion-para-garantizar-la-convivencia-la-separacion-de-poderes-y-el-estado-de-derecho"
+  },
+  "P-003053": {
+    "pregunta": "Qui ocupa la Presidència de la Generalitat Valenciana a 11 de desembre de 2026?",
+    "opciones": [
+      "Carlos Mazón",
+      "Juan Francisco Pérez Llorca",
+      "Ximo Puig",
+      "Eduardo Zaplana"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.gva.es/es/web/generalitat/president/biografia",
+    "explicacion": "Juan Francisco Pérez Llorca, conegut com Juanfran Pérez Llorca, ocupa el càrrec des del desembre de 2025."
+  },
+  "P-003094": {
+    "pregunta": "Qui presideix la Comunitat de Madrid a 11 de desembre de 2026?",
+    "opciones": [
+      "Esperanza Aguirre",
+      "Cristina Cifuentes",
+      "Isabel Díaz Ayuso",
+      "Alberto Ruiz-Gallardón"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.comunidad.madrid/transparencia/agenda/consejo-gobierno-25",
+    "explicacion": "L’agenda oficial del Consell de Govern del 9 de desembre de 2026 identifica Isabel Díaz Ayuso com a presidenta."
+  },
+  "P-003156": {
+    "pregunta": "Qui és la presidenta de la Comunitat de Madrid segons l’agenda institucional del desembre de 2026?",
+    "opciones": [
+      "Cristina Cifuentes",
+      "Esperanza Aguirre",
+      "Mónica García",
+      "Isabel Díaz Ayuso"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.comunidad.madrid/comunicacion",
+    "explicacion": "El portal institucional identifica Díaz Ayuso com a presidenta."
+  },
+  "P-003213": {
+    "pregunta": "Quina monarca va celebrar el jubileu de platí del seu regnat el juny de 2022?",
+    "opciones": [
+      "Elisabet II del Regne Unit",
+      "Margarida II de Dinamarca",
+      "Sílvia de Suècia",
+      "Beatriu dels Països Baixos"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.royal.uk/clarencehouse/queens-platinum-jubilee",
+    "explicacion": "El 6 de febrer de 2022 es van complir 70 anys de l’accés d’Elisabet II al tron; els actes centrals van ser del 2 al 5 de juny."
+  },
+  "P-003372": {
+    "pregunta": "Quin país va investir Claudia Sheinbaum com a primera presidenta de la seva història l’1 d’octubre de 2024?",
+    "opciones": [
+      "Canadà",
+      "Mèxic",
+      "Guatemala",
+      "Costa Rica"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.gob.mx/presidencia/prensa/hoy-llegamos-las-mujeres-a-conducir-los-destinos-de-nuestra-hermosa-nacion-presidenta-claudia-sheinbaum",
+    "explicacion": "Sheinbaum va prendre possessió de la presidència mexicana l’1 d’octubre de 2024. Es concreta el país i s’evita l’ambigüitat geogràfica de la pregunta original."
+  },
+  "P-003640": {
+    "pregunta": "Quin expresident de l’URSS va morir el 30 d’agost de 2022?",
+    "opciones": [
+      "Borís Ieltsin",
+      "Vladímir Putin",
+      "Mikhaïl Gorbatxov",
+      "Dmitri Medvédev"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/sg/en/content/sg/statements/2022-08-30/secretary-generals-statement-death-of-mikhail-gorbachev",
+    "explicacion": "El secretari general de l’ONU va emetre una declaració amb motiu de la mort de Gorbatxov el mateix dia."
+  },
+  "P-004006": {
+    "pregunta": "A quina ciutat va traslladar la seu l’Autoritat Bancària Europea (EBA), amb les noves oficines plenament operatives des del 3 de juny de 2019?",
+    "opciones": [
+      "Madrid",
+      "Brussel·les",
+      "Frankfurt",
+      "París"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-will-sign-today-its-new-headquarters-agreement-french-authorities",
+    "explicacion": "La seu de l’EBA es va traslladar de Londres a París en el context del Brexit."
+  },
+  "P-004645": {
+    "pregunta": "Quin exministre espanyol d’Interior va morir el 10 de maig de 2019, fet pel qual el Govern va decretar dol oficial?",
+    "opciones": [
+      "Alfredo Pérez Rubalcaba",
+      "Jorge Fernández Díaz",
+      "Juan Alberto Belloch",
+      "Fernando Grande-Marlaska"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia/Paginas/2019/100519-luto.aspx",
+    "explicacion": "El Govern va decretar dol oficial per la mort de Pérez Rubalcaba."
+  },
+  "P-005447": {
+    "pregunta": "En quina data es va iniciar al Congrés dels Diputats el debat de la moció de censura de Vox contra Pedro Sánchez de l’octubre de 2020?",
+    "opciones": [
+      "15 d’octubre",
+      "21 d’octubre",
+      "22 d’octubre",
+      "23 d’octubre"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.congreso.es/es/cem/mociones-de-censura",
+    "explicacion": "El debat va tenir lloc els dies 21 i 22 d’octubre de 2020 i la moció no va prosperar."
+  },
+  "P-005656": {
+    "pregunta": "Quant de temps va ocupar Kwasi Kwarteng la cartera de Finances del Regne Unit entre el 6 de setembre i el 14 d’octubre de 2022?",
+    "opciones": [
+      "Tres mesos",
+      "Una setmana",
+      "38 dies",
+      "Un any"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.gov.uk/government/people/kwasi-kwarteng",
+    "explicacion": "El perfil oficial britànic fixa aquestes dates, separades per 38 dies."
+  },
+  "P-005668": {
+    "pregunta": "Qui era el president de Turquia en la trobada institucional del 4 de desembre de 2026 amb els presidents dels tribunals constitucionals turc i algerià?",
+    "opciones": [
+      "Kemal Kılıçdaroğlu",
+      "Abdullah Gül",
+      "Hakan Fidan",
+      "Recep Tayyip Erdoğan"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://tccb.gov.tr/haberler/410/167275/cumhurbaskani-erdogan-aym-baskani-ozkaya-ile-cezayir-anayasa-mahkemesi-baskani-aslaoui-yi-kabul-etti",
+    "explicacion": "La Presidència turca identifica Recep Tayyip Erdoğan com a president en el comunicat del 4 de desembre de 2026."
+  },
+  "P-005861": {
+    "pregunta": "Com es coneix popularment Catherine Elizabeth Middleton, princesa de Gal·les i esposa del príncep Guillem?",
+    "opciones": [
+      "Kate Middleton",
+      "Diana de Gal·les",
+      "Elionor de Borbó",
+      "Meghan Markle"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.royal.uk/the-princess-of-wales?os=f",
+    "explicacion": "La Casa Reial britànica identifica la princesa de Gal·les com Catherine Elizabeth Middleton."
+  },
+  "P-006032": {
+    "pregunta": "Qui va esdevenir la primera dona vicepresidenta dels Estats Units el 20 de gener de 2021?",
+    "opciones": [
+      "Michelle Obama",
+      "Kamala Harris",
+      "Hillary Clinton",
+      "Nancy Pelosi"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.womenshistory.org/stories/biographies/kamala-harris",
+    "explicacion": "Kamala Harris va ser la primera dona a ocupar la vicepresidència dels Estats Units, durant el mandat 2021-2025."
+  },
+  "P-006274": {
+    "pregunta": "De quin país va ser president José Alberto Mujica Cordano entre 2010 i 2015, mort el 13 de maig de 2025?",
+    "opciones": [
+      "Paraguai",
+      "Bolívia",
+      "Uruguai",
+      "Argentina"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.gub.uy/presidencia/comunicacion/noticias/uruguay-luto-murio-expresidente-jose-pepe-mujica",
+    "explicacion": "La Presidència de l’Uruguai va anunciar el seu decés el 13 de maig de 2025."
+  },
+  "P-006374": {
+    "pregunta": "Qui va ocupar la presidència dels Estats Units durant el mandat immediatament anterior al que Donald Trump va iniciar el gener de 2025?",
+    "opciones": [
+      "Barack Obama",
+      "George W. Bush",
+      "Mike Pence",
+      "Joe Biden"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://prod.millercenter.org/president/biden",
+    "explicacion": "Joe Biden va ser el 46è president dels Estats Units, durant el mandat 2021-2025."
   }
 }
