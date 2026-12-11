@@ -2156,5 +2156,629 @@
     "fecha": "2026-12-10",
     "fuente": "https://www.ccoo.cat/noticies/belen-lopez-primera-secretaria-general-de-ccoo-de-catalunya/",
     "explicacion": "Belén López va ser escollida l’abril de 2025; Pacheco i Gallego són anteriors secretaris generals de CCOO de Catalunya."
+  },
+  "P-000121": {
+    "pregunta": "Segons la segona onada de 2026 del Baròmetre d’Opinió Política del CEO, publicada el 14 d’octubre, quina formació passaria dels 2 escons obtinguts el 2024 a una estimació de 23-25 diputats al Parlament?",
+    "opciones": [
+      "Esquerra Republicana de Catalunya",
+      "Junts per Catalunya",
+      "Vox",
+      "Aliança Catalana"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.vilaweb.cat/noticies/el-ceo-preveu-la-baixada-del-psc-el-manteniment-derc-i-ac-i-una-pujada-de-junts/",
+    "explicacion": "El sondeig situava Aliança Catalana en 23-25 escons. És una estimació datada, no un resultat electoral."
+  },
+  "P-001258": {
+    "pregunta": "Quina formació va obtenir més escons en les darreres eleccions al Parlament de Catalunya, celebrades el 12 de maig de 2024?",
+    "opciones": [
+      "ERC",
+      "PP",
+      "PSC",
+      "Junts+"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.parlament.cat/wp/pcat/parlament/que-es-el-parlament/resultats-electorals/",
+    "explicacion": "El PSC va obtenir 42 escons, per davant de Junts+ (35), ERC (20) i el PP (15)."
+  },
+  "P-002899": {
+    "pregunta": "Quina d’aquestes formacions no va obtenir representació al Parlament de Catalunya en les eleccions del 12 de maig de 2024?",
+    "opciones": [
+      "Comuns Sumar",
+      "Ciutadans",
+      "Aliança Catalana",
+      "CUP"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.parlament.cat/wp/pcat/parlament/que-es-el-parlament/resultats-electorals/",
+    "explicacion": "Ciutadans no va obtenir cap escó; Aliança Catalana en va obtenir 2, la CUP 4 i els Comuns 6."
+  },
+  "P-005292": {
+    "pregunta": "Quants escons va obtenir ERC en les eleccions al Parlament de Catalunya del 12 de maig de 2024?",
+    "opciones": [
+      "20",
+      "23",
+      "27",
+      "33"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.parlament.cat/wp/pcat/parlament/que-es-el-parlament/resultats-electorals/",
+    "explicacion": "ERC va obtenir 20 escons; en les eleccions de 2021 n’havia obtingut 33."
+  },
+  "P-005430": {
+    "pregunta": "En quina data es van celebrar les darreres eleccions al Parlament de Catalunya, a data d’11 de desembre de 2026?",
+    "opciones": [
+      "9 de juny de 2024",
+      "28 de maig de 2023",
+      "12 de maig de 2024",
+      "14 de febrer de 2021"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.parlament.cat/wp/pcat/parlament/que-es-el-parlament/resultats-electorals/",
+    "explicacion": "Les darreres eleccions catalanes es van celebrar el 12 de maig de 2024. El 9 de juny de 2024 van ser les europees."
+  },
+  "P-004510": {
+    "pregunta": "En quina data es van celebrar les darreres eleccions generals a Espanya, a data d’11 de desembre de 2026?",
+    "opciones": [
+      "6 de desembre de 2026",
+      "23 de novembre de 2025",
+      "29 de novembre de 2026",
+      "22 de novembre de 2026"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
+    "explicacion": "El Reial decret 806/2026 va convocar les eleccions al Congrés i al Senat per al diumenge 29 de novembre de 2026."
+  },
+  "P-005381": {
+    "pregunta": "Quants escons va obtenir el Partit Popular al Congrés segons els resultats publicats per RTVE de les eleccions generals del 29 de novembre de 2026?",
+    "opciones": [
+      "137",
+      "130",
+      "136",
+      "132"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+    "explicacion": "El PP va obtenir 132 diputats segons el recompte publicat; el 2023 n’havia obtingut 137. Resultat subjecte a la proclamació oficial definitiva."
+  },
+  "P-001161": {
+    "pregunta": "Quina força política va obtenir més vots i escons al Congrés en les eleccions generals espanyoles del 29 de novembre de 2026?",
+    "opciones": [
+      "PSOE",
+      "Vox",
+      "Front Ampli",
+      "Partit Popular"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+    "explicacion": "El PP va quedar en primera posició; el PSOE, en segona i Vox, en tercera."
+  },
+  "P-004200": {
+    "pregunta": "Quina posició va ocupar el PSOE pel nombre d’escons al Congrés en les eleccions generals del 29 de novembre de 2026?",
+    "opciones": [
+      "Segona",
+      "Primera",
+      "Tercera",
+      "Quarta"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+    "explicacion": "El PSOE va quedar segon, darrere del PP i davant de Vox. S’evita memoritzar una xifra d’escons mentre els recomptes publicats discrepin."
+  },
+  "P-003210": {
+    "pregunta": "Quina comunitat autònoma va celebrar eleccions al seu parlament el 17 de maig de 2026?",
+    "opciones": [
+      "Castella i Lleó",
+      "Extremadura",
+      "Andalusia",
+      "Aragó"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.juntaelectoralcentral.es/cs/jec/elecciones",
+    "explicacion": "Les eleccions al Parlament andalús van tenir lloc el 17 de maig de 2026."
+  },
+  "P-006636": {
+    "pregunta": "Qui encapçalava la candidatura del PSOE-A a les eleccions andaluses del 17 de maig de 2026?",
+    "opciones": [
+      "María Jesús Montero",
+      "Juan Espadas",
+      "Susana Díaz",
+      "Juanma Moreno"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/andalucia/2026-05-17/resultados-elecciones-andalucia/",
+    "explicacion": "Montero va ser la candidata socialista. Espadas i Díaz havien encapçalat candidatures anteriors; Moreno era el candidat del PP."
+  },
+  "P-004178": {
+    "pregunta": "Segons l’article 42.3 de la LOREG, en quina data correspon celebrar les pròximes eleccions municipals ordinàries del 2027?",
+    "opciones": [
+      "16 de maig de 2027",
+      "6 de juny de 2027",
+      "23 de maig de 2027",
+      "30 de maig de 2027"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+    "explicacion": "La regla legal és el quart diumenge de maig; el 2027 correspon al 23 de maig. Data prevista per la llei, pendent de convocatòria formal."
+  },
+  "P-000290": {
+    "pregunta": "Quants escons té assignats el Parlament Europeu per a la legislatura 2024-2029?",
+    "opciones": [
+      "751",
+      "735",
+      "720",
+      "705"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://eur-lex.europa.eu/eli/dec/2023/2061/oj/eng",
+    "explicacion": "La Decisió (UE) 2023/2061 fixa 720 escons; la composició anterior era de 705."
+  },
+  "P-002112": {
+    "pregunta": "Quants escons corresponen a Espanya al Parlament Europeu en la legislatura 2024-2029?",
+    "opciones": [
+      "61",
+      "59",
+      "54",
+      "57"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://european-union.europa.eu/principles-countries-history/eu-countries/spain_en",
+    "explicacion": "Espanya disposa de 61 eurodiputats; abans de les eleccions de 2024 en tenia 59."
+  },
+  "P-001711": {
+    "pregunta": "Quants estats membres integren la Unió Europea a data d’11 de desembre de 2026?",
+    "opciones": [
+      "29",
+      "27",
+      "28",
+      "26"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html",
+    "explicacion": "La UE té 27 estats des de la sortida del Regne Unit el 2020."
+  },
+  "P-004654": {
+    "pregunta": "Quants estats membres integren la Unió Europea a data d’11 de desembre de 2026?",
+    "opciones": [
+      "26",
+      "29",
+      "27",
+      "28"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html",
+    "explicacion": "La UE té 27 estats des de la sortida del Regne Unit el 2020."
+  },
+  "P-005264": {
+    "pregunta": "Quants estats membres integren la Unió Europea a data d’11 de desembre de 2026?",
+    "opciones": [
+      "27",
+      "28",
+      "26",
+      "29"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html",
+    "explicacion": "La UE té 27 estats des de la sortida del Regne Unit el 2020."
+  },
+  "P-005615": {
+    "pregunta": "Quants estats membres integren la Unió Europea a data d’11 de desembre de 2026?",
+    "opciones": [
+      "29",
+      "27",
+      "28",
+      "26"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html",
+    "explicacion": "La UE té 27 estats des de la sortida del Regne Unit el 2020."
+  },
+  "P-006354": {
+    "pregunta": "Quin dels següents països és candidat a l’adhesió a la Unió Europea però no n’és estat membre a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Bulgària",
+      "Romania",
+      "Ucraïna",
+      "Croàcia"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://enlargement.ec.europa.eu/countries/ukraine_en",
+    "explicacion": "Ucraïna és candidata a l’adhesió des del juny de 2022; els altres tres països són membres de la UE."
+  },
+  "P-002315": {
+    "pregunta": "Quin estat va exercir la presidència rotatòria del Consell de la UE entre gener i juny de 2026?",
+    "opciones": [
+      "Lituània",
+      "Xipre",
+      "Dinamarca",
+      "Irlanda"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/",
+    "explicacion": "Xipre va presidir el Consell el primer semestre de 2026, abans d’Irlanda."
+  },
+  "P-001362": {
+    "pregunta": "Quin estat exerceix la presidència rotatòria del Consell de la Unió Europea durant el segon semestre de 2026?",
+    "opciones": [
+      "Lituània",
+      "Grècia",
+      "Irlanda",
+      "Xipre"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/",
+    "explicacion": "Irlanda ocupa la presidència de juliol a desembre de 2026; Xipre la va precedir i Lituània la rellevarà el gener de 2027."
+  },
+  "P-002316": {
+    "pregunta": "Quin estat exerceix la presidència rotatòria del Consell de la Unió Europea durant el segon semestre de 2026?",
+    "opciones": [
+      "Irlanda",
+      "Xipre",
+      "Lituània",
+      "Grècia"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/",
+    "explicacion": "Irlanda ocupa la presidència de juliol a desembre de 2026; Xipre la va precedir i Lituània la rellevarà el gener de 2027."
+  },
+  "P-003516": {
+    "pregunta": "Quin estat exerceix la presidència rotatòria del Consell de la Unió Europea durant el segon semestre de 2026?",
+    "opciones": [
+      "Irlanda",
+      "Xipre",
+      "Lituània",
+      "Grècia"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/",
+    "explicacion": "Irlanda ocupa la presidència de juliol a desembre de 2026; Xipre la va precedir i Lituània la rellevarà el gener de 2027."
+  },
+  "P-000436": {
+    "pregunta": "Quin país va abandonar oficialment la Unió Europea el 31 de gener de 2020 en el procés conegut com a Brexit?",
+    "opciones": [
+      "Regne Unit",
+      "Noruega",
+      "Suïssa",
+      "Islàndia"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.europarl.europa.eu/factsheets/en/sheet/167/ukraine",
+    "explicacion": "El Regne Unit va abandonar la UE. Noruega, Suïssa i Islàndia no n’han estat membres."
+  },
+  "P-003816": {
+    "pregunta": "Quina afirmació descriu correctament el Brexit i la situació institucional resultant a data d’11 de desembre de 2026?",
+    "opciones": [
+      "El Regne Unit va sortir de la UE i aquesta va passar de 28 a 27 membres",
+      "El Regne Unit va sortir de l’OTAN però es va mantenir a la UE",
+      "El Regne Unit va deixar l’euro i va conservar la condició de membre de la UE",
+      "El Regne Unit va sortir del Consell d’Europa i es va mantenir a la UE"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html",
+    "explicacion": "El Brexit és la retirada del Regne Unit de la UE, que va passar de 28 a 27 membres el 2020."
+  },
+  "P-003967": {
+    "pregunta": "Quina afirmació descriu correctament el Brexit i la situació institucional resultant a data d’11 de desembre de 2026?",
+    "opciones": [
+      "El Regne Unit va sortir del Consell d’Europa i es va mantenir a la UE",
+      "El Regne Unit va sortir de la UE i aquesta va passar de 28 a 27 membres",
+      "El Regne Unit va sortir de l’OTAN però es va mantenir a la UE",
+      "El Regne Unit va deixar l’euro i va conservar la condició de membre de la UE"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html",
+    "explicacion": "El Brexit és la retirada del Regne Unit de la UE, que va passar de 28 a 27 membres el 2020."
+  },
+  "P-004898": {
+    "pregunta": "Quina afirmació descriu correctament el Brexit i la situació institucional resultant a data d’11 de desembre de 2026?",
+    "opciones": [
+      "El Regne Unit va deixar l’euro i va conservar la condició de membre de la UE",
+      "El Regne Unit va sortir del Consell d’Europa i es va mantenir a la UE",
+      "El Regne Unit va sortir de la UE i aquesta va passar de 28 a 27 membres",
+      "El Regne Unit va sortir de l’OTAN però es va mantenir a la UE"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://eur-lex.europa.eu/EN/legal-content/glossary/member-states.html",
+    "explicacion": "El Brexit és la retirada del Regne Unit de la UE, que va passar de 28 a 27 membres el 2020."
+  },
+  "P-001715": {
+    "pregunta": "Quants estats membres té l’OTAN a data d’11 de desembre de 2026?",
+    "opciones": [
+      "33",
+      "32",
+      "31",
+      "30"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "explicacion": "Amb l’adhesió de Suècia el març de 2024, l’OTAN va arribar als 32 membres."
+  },
+  "P-003211": {
+    "pregunta": "Quins dos països nòrdics s’han incorporat més recentment a l’OTAN, el 2023 i el 2024 respectivament?",
+    "opciones": [
+      "Finlàndia i Dinamarca",
+      "Finlàndia i Suècia",
+      "Suècia i Finlàndia",
+      "Noruega i Finlàndia"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "explicacion": "Finlàndia va ingressar el 4 d’abril de 2023 i Suècia el 7 de març de 2024."
+  },
+  "P-002416": {
+    "pregunta": "Quina ciutat va acollir la cimera de caps d’estat i de govern de l’OTAN els dies 7 i 8 de juliol de 2026?",
+    "opciones": [
+      "Ankara",
+      "La Haia",
+      "Brussel·les",
+      "Vílnius"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+    "explicacion": "La cimera de 2026 va tenir lloc a Ankara, Turquia. La Haia havia acollit la de 2025."
+  },
+  "P-003646": {
+    "pregunta": "Quina ciutat va acollir la cimera de caps d’estat i de govern de l’OTAN els dies 7 i 8 de juliol de 2026?",
+    "opciones": [
+      "Brussel·les",
+      "Vílnius",
+      "Ankara",
+      "La Haia"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+    "explicacion": "La cimera de 2026 va tenir lloc a Ankara, Turquia. La Haia havia acollit la de 2025."
+  },
+  "P-002066": {
+    "pregunta": "Quina quantitat d’ajuda militar, assistència i formació per a Ucraïna van comprometre els aliats de l’OTAN per al 2026 a la Declaració d’Ankara?",
+    "opciones": [
+      "60.000 milions d’euros",
+      "80.000 milions d’euros",
+      "70.000 milions d’euros",
+      "50.000 milions d’euros"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+    "explicacion": "La declaració compromet 70.000 milions d’euros el 2026 i el manteniment d’un nivell almenys equivalent el 2027."
+  },
+  "P-003527": {
+    "pregunta": "A quin estret va demanar l’OTAN que l’Iran respectés plenament la llibertat de navegació en la Declaració d’Ankara del 8 de juliol de 2026?",
+    "opciones": [
+      "Estret de Tirana",
+      "Estret d’Ormuz",
+      "Estret de Bab al-Màndab",
+      "Estret del Bòsfor"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+    "explicacion": "L’estret d’Ormuz comunica el golf Pèrsic amb el golf d’Oman; la declaració en reclama la llibertat de navegació."
+  },
+  "P-001692": {
+    "pregunta": "Quina ciutat va acollir la COP31, conferència de l’ONU sobre el canvi climàtic, el novembre de 2026?",
+    "opciones": [
+      "Antalya",
+      "Bakú",
+      "Belém",
+      "Dubai"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://unfccc.int/cop31/about",
+    "explicacion": "La COP31 es va celebrar a Antalya, Turquia, del 9 al 20 de novembre de 2026."
+  },
+  "P-004892": {
+    "pregunta": "Quina ciutat va acollir la COP31, conferència de l’ONU sobre el canvi climàtic, el novembre de 2026?",
+    "opciones": [
+      "Antalya",
+      "Bakú",
+      "Belém",
+      "Dubai"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://unfccc.int/cop31/about",
+    "explicacion": "La COP31 es va celebrar a Antalya, Turquia, del 9 al 20 de novembre de 2026."
+  },
+  "P-005059": {
+    "pregunta": "Quin país va acollir la COP31 de la Convenció Marc de les Nacions Unides sobre el Canvi Climàtic el 2026?",
+    "opciones": [
+      "Emirats Àrabs Units",
+      "Turquia",
+      "Azerbaidjan",
+      "Brasil"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://unfccc.int/cop31/about",
+    "explicacion": "Turquia va acollir la COP31 a Antalya. Els altres països van acollir les COP29, COP30 i COP28 respectivament."
+  },
+  "P-004836": {
+    "pregunta": "Quin país va acollir la cimera de caps d’estat i de govern del G7 del 15 al 17 de juny de 2026?",
+    "opciones": [
+      "França",
+      "Canadà",
+      "Itàlia",
+      "Japó"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.elysee.fr/emmanuel-macron/sommet-du-g7-devian-2026",
+    "explicacion": "La cimera del G7 de 2026 es va celebrar a Évian-les-Bains, França."
+  },
+  "P-003948": {
+    "pregunta": "De quin acord internacional sobre el clima es va fer efectiva la retirada dels Estats Units el 27 de gener de 2026?",
+    "opciones": [
+      "Acord de París",
+      "Protocol de Mont-real",
+      "Conveni d’Aarhus",
+      "Conveni de Basilea"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://unfccc.int/node/61231",
+    "explicacion": "La retirada de l’Acord de París va entrar en vigor el 27 de gener de 2026, segons la CMNUCC."
+  },
+  "P-001760": {
+    "pregunta": "¿A qué partido pertenecía la candidatura ganadora de Donald Trump en las elecciones presidenciales estadounidenses del 5 de noviembre de 2024?",
+    "opciones": [
+      "Partido Republicano",
+      "Partido Demócrata",
+      "Partido Libertario",
+      "Partido de la Reforma"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.archives.gov/electoral-college/2024",
+    "explicacion": "La candidatura republicana Trump-Vance obtuvo 312 votos electorales, frente a los 226 de Harris-Walz."
+  },
+  "P-003406": {
+    "pregunta": "Qui va encapçalar la candidatura demòcrata a la presidència dels EUA en les eleccions de novembre de 2024?",
+    "opciones": [
+      "Hillary Clinton",
+      "Tim Walz",
+      "Kamala Harris",
+      "Joe Biden"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.archives.gov/electoral-college/2024",
+    "explicacion": "Harris va ser la candidata demòcrata; Walz, el candidat a la vicepresidència."
+  },
+  "P-006321": {
+    "pregunta": "Quin va ser el candidat republicà a la vicepresidència dels Estats Units que va resultar elegit el novembre de 2024?",
+    "opciones": [
+      "Tim Walz",
+      "Mike Pence",
+      "Marco Rubio",
+      "JD Vance"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.archives.gov/electoral-college/2024",
+    "explicacion": "JD Vance integrava la candidatura guanyadora amb Donald Trump. Walz era el candidat demòcrata."
+  },
+  "P-003819": {
+    "pregunta": "Quants vots electorals va obtenir Donald Trump en les eleccions presidencials dels EUA de novembre de 2024?",
+    "opciones": [
+      "226",
+      "312",
+      "306",
+      "270"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.archives.gov/electoral-college/2024",
+    "explicacion": "Trump va obtenir 312 vots electorals; Harris, 226. La majoria requerida és de 270."
+  },
+  "P-005632": {
+    "pregunta": "Qui exerceix la presidència del Parlament Europeu a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Roberta Metsola",
+      "Ursula von der Leyen",
+      "Kaja Kallas",
+      "Valérie Hayer"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://the-president.europarl.europa.eu/en/agenda",
+    "explicacion": "Metsola presideix el Parlament; Von der Leyen presideix la Comissió i Kallas és l’alta representant."
+  },
+  "P-002566": {
+    "pregunta": "Qui exerceix la presidència de la Comissió Europea a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Kaja Kallas",
+      "António Costa",
+      "Ursula von der Leyen",
+      "Roberta Metsola"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://audiovisual.ec.europa.eu/en/media/video/I-263430",
+    "explicacion": "Von der Leyen presideix la Comissió. Metsola presideix el Parlament i Costa el Consell Europeu."
+  },
+  "P-003354": {
+    "pregunta": "Qui exerceix la presidència de la Comissió Europea a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Kaja Kallas",
+      "António Costa",
+      "Ursula von der Leyen",
+      "Roberta Metsola"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://audiovisual.ec.europa.eu/en/media/video/I-263430",
+    "explicacion": "Von der Leyen presideix la Comissió. Metsola presideix el Parlament i Costa el Consell Europeu."
+  },
+  "P-003523": {
+    "pregunta": "Qui exerceix la presidència del Parlament de Catalunya a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Anna Erra i Solà",
+      "Josep Rull i Andreu",
+      "Salvador Illa i Roca",
+      "Roger Torrent i Ramió"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.parlament.cat/web/actualitat/agenda-presidencia/index.html?p_categoria=&p_data=01122026&p_hr=AGENDA_PRESIDENCIA&p_mode=S&p_organ=",
+    "explicacion": "Rull presideix el Parlament des del juny de 2024; Illa presideix la Generalitat."
+  },
+  "P-003997": {
+    "pregunta": "Qui va presidir el Congrés dels Diputats durant la XV legislatura de les Corts Generals (2023-2026)?",
+    "opciones": [
+      "Meritxell Batet Lamaña",
+      "Ana Pastor Julián",
+      "Patxi López Álvarez",
+      "Francina Armengol Socias"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.congreso.es/es/presidentes-del-congreso-de-los-diputados?codigo=200014&tipoHistorico=0",
+    "explicacion": "Armengol va presidir el Congrés des de l’agost de 2023. Abans havia presidit el Govern de les Illes Balears entre 2015 i 2023."
+  },
+  "P-006051": {
+    "pregunta": "Qui va presidir el Congrés dels Diputats durant la XV legislatura de les Corts Generals (2023-2026)?",
+    "opciones": [
+      "Patxi López Álvarez",
+      "Francina Armengol Socias",
+      "Meritxell Batet Lamaña",
+      "Ana Pastor Julián"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.congreso.es/es/presidentes-del-congreso-de-los-diputados?codigo=200014&tipoHistorico=0",
+    "explicacion": "Armengol va presidir el Congrés des de l’agost de 2023. Abans havia presidit el Govern de les Illes Balears entre 2015 i 2023."
   }
 }
