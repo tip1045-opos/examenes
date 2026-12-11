@@ -4587,5 +4587,824 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.rtve.es/deportes/20260416/leo-messi-nuevo-propietario-cornella-club/17027486.shtml",
     "explicacion": "L’adquisició de la UE Cornellà es va anunciar el 16 d’abril de 2026."
+  },
+  "P-000020": {
+    "pregunta": "Qui va guanyar l’Òscar al millor actor protagonista en la cerimònia de 2026?",
+    "opciones": [
+      "Timothée Chalamet",
+      "Michael B. Jordan",
+      "Leonardo DiCaprio",
+      "Wagner Moura"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "Michael B. Jordan va guanyar pel seu paper a Sinners."
+  },
+  "P-000125": {
+    "pregunta": "Quina pel·lícula va guanyar l’Òscar a la millor pel·lícula internacional el 2026?",
+    "opciones": [
+      "Sentimental Value (Valor sentimental)",
+      "Sirāt",
+      "The Secret Agent",
+      "It Was Just an Accident"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "La pel·lícula noruega va obtenir el guardó; Sirāt hi estava nominada."
+  },
+  "P-000347": {
+    "pregunta": "Quina pel·lícula va guanyar la Palma d’Or del Festival de Canes de 2026?",
+    "opciones": [
+      "La bola negra",
+      "Fatherland",
+      "Minotaure",
+      "Fjord"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.festival-cannes.com/en/press/press-releases/the-79th-festival-de-cannes-winners-list/",
+    "explicacion": "Fjord, de Cristian Mungiu, va guanyar la Palma d’Or."
+  },
+  "P-000472": {
+    "pregunta": "Quin àmbit de recerca va ser reconegut amb el Nobel de Fisiologia o Medicina de 2026?",
+    "opciones": [
+      "Tolerància immunitària perifèrica",
+      "Vacunes d’ARN missatger",
+      "Canals iònics activats per la llum i optogenètica",
+      "MicroARN"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://amp.dw.com/en/2026-nobel-prize-winners/a-79568630",
+    "explicacion": "El premi va recaure en Karl Deisseroth, Peter Hegemann i Georg Nagel."
+  },
+  "P-000538": {
+    "pregunta": "Qui va rebre el Premi Princesa d’Astúries de les Arts 2026?",
+    "opciones": [
+      "Joan Manuel Serrat",
+      "Patti Smith",
+      "Meryl Streep",
+      "Miyazaki Hayao"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fpa.es/es/premios-princesa-de-asturias/lista-completa-de-premiados/",
+    "explicacion": "La cantant i escriptora nord-americana va rebre el guardó d’Arts."
+  },
+  "P-000932": {
+    "pregunta": "Quina sèrie va guanyar l’Emmy a la millor sèrie dramàtica el setembre de 2026?",
+    "opciones": [
+      "The Pitt",
+      "Paradise",
+      "Severance",
+      "Pluribus"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.televisionacademy.com/features/news/awards-news/78th-emmys-winners-recap",
+    "explicacion": "The Pitt va repetir el triomf en la categoria dramàtica."
+  },
+  "P-001302": {
+    "pregunta": "Qui va guanyar l’Òscar al millor actor protagonista en la cerimònia de 2026?",
+    "opciones": [
+      "Timothée Chalamet",
+      "Leonardo DiCaprio",
+      "Wagner Moura",
+      "Michael B. Jordan"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "Michael B. Jordan va guanyar pel seu paper a Sinners."
+  },
+  "P-001368": {
+    "pregunta": "Quina pel·lícula va guanyar el Goya a la millor pel·lícula en l’edició de 2026?",
+    "opciones": [
+      "Sirāt",
+      "Sorda",
+      "Los domingos",
+      "Maspalomas"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.premiosgoya.com/prensa/notas-de-prensa/palmares-de-la-40-edicion-de-los-premios-goya/",
+    "explicacion": "Los domingos, dirigida per Alauda Ruiz de Azúa, va obtenir el Goya a millor pel·lícula."
+  },
+  "P-001721": {
+    "pregunta": "Quina pel·lícula va obtenir més estatuetes als Òscars de 2026, amb sis guardons?",
+    "opciones": [
+      "Sinners",
+      "One Battle after Another",
+      "Frankenstein",
+      "Hamnet"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://filmdistributorsassociation.com/2026/03/one-battle-after-another-closes-out-the-awards-season-with-six-oscar-wins/",
+    "explicacion": "La pel·lícula de Paul Thomas Anderson va sumar sis Òscars."
+  },
+  "P-001745": {
+    "pregunta": "Qui va guanyar el Grammy a l’àlbum de l’any de 2026 amb DeBÍ TiRAR MáS FOToS?",
+    "opciones": [
+      "Bad Bunny",
+      "Taylor Swift",
+      "Lady Gaga",
+      "Billie Eilish"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.grammy.com/awards/68th-annual-grammy-awards-2025/",
+    "explicacion": "Bad Bunny va guanyar l’àlbum de l’any als Grammy del febrer de 2026."
+  },
+  "P-001759": {
+    "pregunta": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2026?",
+    "opciones": [
+      "Sinners",
+      "Hamnet",
+      "Marty Supreme",
+      "One Battle after Another"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "La película de Paul Thomas Anderson obtuvo el premio principal."
+  },
+  "P-001764": {
+    "pregunta": "¿En qué ciudad se celebró la 98.ª edición de los Óscar, el 15 de marzo de 2026?",
+    "opciones": [
+      "Nueva York",
+      "Las Vegas",
+      "Los Ángeles",
+      "San Francisco"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "La ceremonia se celebró en el Dolby Theatre de Hollywood."
+  },
+  "P-001774": {
+    "pregunta": "¿Qué serie ganó el Emmy Internacional a la mejor telenovela en 2026?",
+    "opciones": [
+      "La Promesa",
+      "Leyla",
+      "Carême",
+      "División Palermo"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.iemmys.tv/2026/",
+    "explicacion": "Leyla ganó la categoría de telenovela en los Emmy Internacionales de 2026."
+  },
+  "P-001879": {
+    "pregunta": "Quin àlbum va guanyar el Latin Grammy al millor àlbum de música urbana el 2026?",
+    "opciones": [
+      "Tropicoqueta",
+      "LUX",
+      "DeBÍ TiRAR MáS FOToS",
+      "Kaelis"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.latingrammy.com/es/awards/27th-annual-latin-grammy-awards/",
+    "explicacion": "Karol G va guanyar aquest guardó amb Tropicoqueta."
+  },
+  "P-001889": {
+    "pregunta": "Qui va guanyar el Premi Nobel de la Pau de 2026?",
+    "opciones": [
+      "María Corina Machado",
+      "Narges Mohammadi",
+      "Abiy Ahmed",
+      "Navanethem «Navi» Pillay"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/en/about-us/nobel-peace-prize/navi-pillay-2026",
+    "explicacion": "L’exalta comissionada de l’ONU fou reconeguda pel seu treball en favor de la pau i del dret internacional."
+  },
+  "P-001986": {
+    "pregunta": "Quina pel·lícula ha estat escollida per representar Espanya als Òscars de 2027?",
+    "opciones": [
+      "Los domingos",
+      "El ser querido",
+      "La bola negra",
+      "Sirāt"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.movistarplus.es/comunicacion/notas-de-prensa/la-bola-negra-pelicula-original-movistar-plus-de-javier-calvo-y-javier-ambrossi-representara-a-espana-en-los-oscar/",
+    "explicacion": "La pel·lícula de Javier Calvo i Javier Ambrossi va ser seleccionada per l’Acadèmia de Cinema."
+  },
+  "P-001991": {
+    "pregunta": "Qui va rebre el Premi d’Honor als Premis Radiolé de 2026, celebrats a Sevilla?",
+    "opciones": [
+      "Blanca Paloma",
+      "Niña Pastori",
+      "María José Llergo",
+      "Reyes Carrasco"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.prodetur.es/prodetur/www/informacion-corporativa/sala-de-prensa/notas-de-prensa-2026/noticia-0114.html",
+    "explicacion": "El reconeixement commemorava els seus trenta anys de trajectòria."
+  },
+  "P-002126": {
+    "pregunta": "Quina pel·lícula va obtenir més estatuetes als Òscars de 2026, amb sis guardons?",
+    "opciones": [
+      "One Battle after Another",
+      "Sinners",
+      "Frankenstein",
+      "Hamnet"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://filmdistributorsassociation.com/2026/03/one-battle-after-another-closes-out-the-awards-season-with-six-oscar-wins/",
+    "explicacion": "La pel·lícula de Paul Thomas Anderson va sumar sis Òscars."
+  },
+  "P-002322": {
+    "pregunta": "Qui va guanyar el Premi Nobel de la Pau de 2026?",
+    "opciones": [
+      "María Corina Machado",
+      "Narges Mohammadi",
+      "Abiy Ahmed",
+      "Navanethem «Navi» Pillay"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/en/about-us/nobel-peace-prize/navi-pillay-2026",
+    "explicacion": "L’exalta comissionada de l’ONU fou reconeguda pel seu treball en favor de la pau i del dret internacional."
+  },
+  "P-002323": {
+    "pregunta": "Quina descoberta va ser reconeguda amb el Premi Nobel de Química de 2026?",
+    "opciones": [
+      "Estructures metal·loorgàniques",
+      "Punts quàntics",
+      "Efectes no lineals i autocatàlisi en síntesi orgànica asimètrica",
+      "Química clic"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://amp.dw.com/en/2026-nobel-prize-winners/a-79568630",
+    "explicacion": "Henri B. Kagan i Kenso Soai van ser els guardonats."
+  },
+  "P-002324": {
+    "pregunta": "Quin àmbit de recerca va ser reconegut amb el Nobel de Fisiologia o Medicina de 2026?",
+    "opciones": [
+      "Tolerància immunitària perifèrica",
+      "Canals iònics activats per la llum i optogenètica",
+      "Vacunes d’ARN missatger",
+      "MicroARN"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://amp.dw.com/en/2026-nobel-prize-winners/a-79568630",
+    "explicacion": "El premi va recaure en Karl Deisseroth, Peter Hegemann i Georg Nagel."
+  },
+  "P-002325": {
+    "pregunta": "Qui va guanyar l’Òscar a la millor actriu protagonista el març de 2026?",
+    "opciones": [
+      "Jessie Buckley",
+      "Emma Stone",
+      "Rose Byrne",
+      "Kate Hudson"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "Jessie Buckley va guanyar pel seu paper a Hamnet."
+  },
+  "P-002420": {
+    "pregunta": "Quina pel·lícula va guanyar l’Òscar a la millor pel·lícula el març de 2026?",
+    "opciones": [
+      "Sinners",
+      "Hamnet",
+      "Marty Supreme",
+      "One Battle after Another"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "La pel·lícula de Paul Thomas Anderson va guanyar la categoria principal de la 98a edició."
+  },
+  "P-002627": {
+    "pregunta": "Quina pel·lícula va guanyar l’Òscar a la millor pel·lícula el març de 2026?",
+    "opciones": [
+      "Sinners",
+      "Hamnet",
+      "One Battle after Another",
+      "Marty Supreme"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "La pel·lícula de Paul Thomas Anderson va guanyar la categoria principal de la 98a edició."
+  },
+  "P-002938": {
+    "pregunta": "Quina pel·lícula va guanyar el Goya a la millor pel·lícula en l’edició de 2026?",
+    "opciones": [
+      "Sirāt",
+      "Los domingos",
+      "Sorda",
+      "Maspalomas"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.premiosgoya.com/prensa/notas-de-prensa/palmares-de-la-40-edicion-de-los-premios-goya/",
+    "explicacion": "Los domingos, dirigida per Alauda Ruiz de Azúa, va obtenir el Goya a millor pel·lícula."
+  },
+  "P-003281": {
+    "pregunta": "Quina autora va guanyar el Premi Nobel de Literatura de 2026?",
+    "opciones": [
+      "Anne Carson",
+      "Han Kang",
+      "Annie Ernaux",
+      "Olga Tokarczuk"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://amp.dw.com/en/2026-nobel-prize-winners/a-79568630",
+    "explicacion": "La poeta i assagista canadenca va rebre el Nobel de Literatura."
+  },
+  "P-003376": {
+    "pregunta": "Quina pel·lícula va guanyar l’Òscar a la millor pel·lícula internacional el 2026?",
+    "opciones": [
+      "Sirāt",
+      "The Secret Agent",
+      "It Was Just an Accident",
+      "Sentimental Value (Valor sentimental)"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "La pel·lícula noruega va obtenir el guardó; Sirāt hi estava nominada."
+  },
+  "P-003515": {
+    "pregunta": "Qui va guanyar el Premi Nadal de novel·la de 2026?",
+    "opciones": [
+      "Jorge Fernández Díaz",
+      "Inés Martín Rodrigo",
+      "David Uclés",
+      "Care Santos"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://planeta.es/index.php/es/noticia/david-ucles-gana-el-premio-nadal-con-la-ciudad-de-las-luces-muertas",
+    "explicacion": "David Uclés va guanyar amb La ciudad de las luces muertas."
+  },
+  "P-003528": {
+    "pregunta": "Qui va dirigir Sirāt, premiada als Gaudí de 2026?",
+    "opciones": [
+      "Marcel Barrena",
+      "Oliver Laxe",
+      "Carla Simón",
+      "Alauda Ruiz de Azúa"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://beteve.cat/cultura/guanyadors-premis-gaudi-2026/",
+    "explicacion": "Sirāt va obtenir vuit guardons, inclòs el de millor pel·lícula en llengua no catalana."
+  },
+  "P-003529": {
+    "pregunta": "Quina escriptora va guanyar el Premi Crítica Serra d’Or de novel·la de 2026 amb El cos invisible?",
+    "opciones": [
+      "Núria Perpinyà",
+      "Iolanda Batallé",
+      "Tina Vallès",
+      "Eva Baltasar"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://dual.udl.cat/ca/serveis/oficina/Noticies/Critica-Serra-dOr-award-for-UdL-professor-Nuria-Perpinya/",
+    "explicacion": "La professora de la Universitat de Lleida va guanyar el premi de novel·la."
+  },
+  "P-003634": {
+    "pregunta": "Quina pel·lícula va guanyar el Goya a la millor pel·lícula en l’edició de 2026?",
+    "opciones": [
+      "Sirāt",
+      "Sorda",
+      "Maspalomas",
+      "Los domingos"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.premiosgoya.com/prensa/notas-de-prensa/palmares-de-la-40-edicion-de-los-premios-goya/",
+    "explicacion": "Los domingos, dirigida per Alauda Ruiz de Azúa, va obtenir el Goya a millor pel·lícula."
+  },
+  "P-003647": {
+    "pregunta": "Quantes entitats van ser distingides amb la Creu de Sant Jordi de la Generalitat l’any 2026?",
+    "opciones": [
+      "20",
+      "15",
+      "10",
+      "30"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://web.gencat.cat/ca/generalitat/accio-govern/premis/creu-de-sant-jordi",
+    "explicacion": "La Generalitat va distingir deu entitats i vint persones."
+  },
+  "P-003746": {
+    "pregunta": "Quina pel·lícula va guanyar el Goya a la millor pel·lícula en l’edició de 2026?",
+    "opciones": [
+      "Sirāt",
+      "Los domingos",
+      "Sorda",
+      "Maspalomas"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.premiosgoya.com/prensa/notas-de-prensa/palmares-de-la-40-edicion-de-los-premios-goya/",
+    "explicacion": "Los domingos, dirigida per Alauda Ruiz de Azúa, va obtenir el Goya a millor pel·lícula."
+  },
+  "P-003949": {
+    "pregunta": "Quina universitat encapçala l’índex global de rendiment d’U-Ranking 2026, elaborat per la Fundació BBVA i l’Ivie?",
+    "opciones": [
+      "Universitat Pompeu Fabra",
+      "Universitat de Barcelona",
+      "Universidad de Salamanca",
+      "Universidad Complutense de Madrid"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.u-ranking.es/ranking",
+    "explicacion": "La UPF obté l’índex global 100 en aquesta classificació de rendiment."
+  },
+  "P-003957": {
+    "pregunta": "Qui va guanyar l’Òscar a la millor direcció el 2026?",
+    "opciones": [
+      "Ryan Coogler",
+      "Joachim Trier",
+      "Chloé Zhao",
+      "Paul Thomas Anderson"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "Va rebre el guardó per One Battle after Another."
+  },
+  "P-003961": {
+    "pregunta": "Quina particularitat va tenir l’anunci dels Nobel de Literatura de 2018 i 2019?",
+    "opciones": [
+      "Es van concedir tots dos el 2018",
+      "No es va concedir el de 2019",
+      "Es van anunciar tots dos el 2019",
+      "Es van anunciar tots dos el 2020"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.svenskaakademien.se/press/the-nobel-prizes-in-literature-for-2018-and-2019",
+    "explicacion": "El Nobel corresponent a 2018 es va ajornar i es va anunciar juntament amb el de 2019."
+  },
+  "P-003996": {
+    "pregunta": "Quins actors van compartir el premi a millor interpretació masculina al Festival de Canes de 2026?",
+    "opciones": [
+      "Javier Bardem i Eduard Fernández",
+      "Emmanuel Macchia i Valentin Campagne",
+      "Michael B. Jordan i Sean Penn",
+      "Leonardo DiCaprio i Ethan Hawke"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.festival-cannes.com/en/press/press-releases/the-79th-festival-de-cannes-winners-list/",
+    "explicacion": "Tots dos foren premiats per Coward, de Lukas Dhont."
+  },
+  "P-004701": {
+    "pregunta": "Qui va rebre el Nobel de Fisiologia o Medicina de 2026?",
+    "opciones": [
+      "Karl Deisseroth, Peter Hegemann i Georg Nagel",
+      "Mary Brunkow, Fred Ramsdell i Shimon Sakaguchi",
+      "Victor Ambros i Gary Ruvkun",
+      "Katalin Karikó i Drew Weissman"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://amp.dw.com/en/2026-nobel-prize-winners/a-79568630",
+    "explicacion": "El guardó reconeix les descobertes sobre canals iònics activats per llum i optogenètica."
+  },
+  "P-004704": {
+    "pregunta": "Quina persona va ser guardonada amb el Premi Nobel de la Pau de 2026?",
+    "opciones": [
+      "Maria Ressa",
+      "Dmitri Muràtov",
+      "Ales Bialiatski",
+      "Navi Pillay"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/en/about-us/nobel-peace-prize/navi-pillay-2026",
+    "explicacion": "Navi Pillay va ser la guardonada de 2026."
+  },
+  "P-004859": {
+    "pregunta": "Quina cantant va ser una de les guardonades amb els Premis Nacionals de Cultura de Catalunya de 2026?",
+    "opciones": [
+      "Rosalía",
+      "Aitana",
+      "Sílvia Pérez Cruz",
+      "Rigoberta Bandini"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/els-7-magnifics-dels-premis-nacionals-de-cultura-2026-consulta-els-guardonats/noticia/3432984/",
+    "explicacion": "El CoNCA va distingir set candidatures, entre elles Sílvia Pérez Cruz."
+  },
+  "P-004935": {
+    "pregunta": "Quin grup va guanyar el premi Enderrock 2026 a millor artista revelació per votació popular?",
+    "opciones": [
+      "Oques Grasses",
+      "Alosa",
+      "Ginestà",
+      "Sidonie"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.enderrock.cat/noticia/30958/premis-enderrock-2026-guanyadors",
+    "explicacion": "Alosa va obtenir el premi popular a artista revelació."
+  },
+  "P-005006": {
+    "pregunta": "Qui va rebre el Nobel d’Economia de 2026?",
+    "opciones": [
+      "Robert E. Hall i Michael Woodford",
+      "Daron Acemoglu i Simon Johnson",
+      "Claudia Goldin",
+      "Ben Bernanke i Douglas Diamond"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://amp.dw.com/en/2026-nobel-prize-winners/a-79568630",
+    "explicacion": "Hall i Woodford foren premiats per les bases microeconòmiques de l’estabilització macroeconòmica."
+  },
+  "P-005143": {
+    "pregunta": "Qui va guanyar el Premi Proa de Novel·la 2026?",
+    "opciones": [
+      "Núria Perpinyà",
+      "Eva Baltasar",
+      "Care Santos",
+      "Iolanda Batallé"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/iolanda-batalle-guanya-el-premi-proa-amb-un-retrat-dels-seus-anys-de-joventut-als-estats-units/noticia/3439506/",
+    "explicacion": "Iolanda Batallé va guanyar amb Lluny de Califòrnia."
+  },
+  "P-005299": {
+    "pregunta": "Quina futbolista va guanyar la Pilota d’Or femenina de 2026?",
+    "opciones": [
+      "Aitana Bonmatí",
+      "Caroline Graham Hansen",
+      "Alexia Putellas",
+      "Mariona Caldentey"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/womenschampionsleague/news/02aa-21ec463bf005-96f0689e3106-1000--alexia-putellas-wins-2026-women-s-ballon-d-or/",
+    "explicacion": "Alexia Putellas va obtenir la seva tercera Pilota d’Or."
+  },
+  "P-005360": {
+    "pregunta": "Qui va guanyar el Goya a la millor actriu revelació el 2026?",
+    "opciones": [
+      "Aitana Sánchez-Gijón",
+      "Miriam Garlo",
+      "Laia Costa",
+      "Penélope Cruz"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.premiosgoya.com/prensa/notas-de-prensa/palmares-de-la-40-edicion-de-los-premios-goya/",
+    "explicacion": "Miriam Garlo fou premiada per Sorda."
+  },
+  "P-005384": {
+    "pregunta": "Quina autora va guanyar el Premi Nobel de Literatura de 2026?",
+    "opciones": [
+      "Anne Carson",
+      "Han Kang",
+      "Annie Ernaux",
+      "Olga Tokarczuk"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://amp.dw.com/en/2026-nobel-prize-winners/a-79568630",
+    "explicacion": "La poeta i assagista canadenca va rebre el Nobel de Literatura."
+  },
+  "P-005411": {
+    "pregunta": "Quina pel·lícula va obtenir el Goya a la millor pel·lícula iberoamericana de 2026?",
+    "opciones": [
+      "Sirāt",
+      "Los domingos",
+      "Valor sentimental",
+      "Belén"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.premiosgoya.com/prensa/notas-de-prensa/palmares-de-la-40-edicion-de-los-premios-goya/",
+    "explicacion": "Belén és una pel·lícula argentina dirigida per Dolores Fonzi."
+  },
+  "P-005451": {
+    "pregunta": "Qui va guanyar el Premi Nobel de la Pau de 2026?",
+    "opciones": [
+      "María Corina Machado",
+      "Narges Mohammadi",
+      "Navanethem «Navi» Pillay",
+      "Abiy Ahmed"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/en/about-us/nobel-peace-prize/navi-pillay-2026",
+    "explicacion": "L’exalta comissionada de l’ONU fou reconeguda pel seu treball en favor de la pau i del dret internacional."
+  },
+  "P-005455": {
+    "pregunta": "Quina pel·lícula ha estat escollida per representar Espanya als Òscars de 2027?",
+    "opciones": [
+      "Los domingos",
+      "La bola negra",
+      "El ser querido",
+      "Sirāt"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.movistarplus.es/comunicacion/notas-de-prensa/la-bola-negra-pelicula-original-movistar-plus-de-javier-calvo-y-javier-ambrossi-representara-a-espana-en-los-oscar/",
+    "explicacion": "La pel·lícula de Javier Calvo i Javier Ambrossi va ser seleccionada per l’Acadèmia de Cinema."
+  },
+  "P-005825": {
+    "pregunta": "Qui va rebre el Premi Princesa d’Astúries de les Arts 2026?",
+    "opciones": [
+      "Patti Smith",
+      "Joan Manuel Serrat",
+      "Meryl Streep",
+      "Miyazaki Hayao"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fpa.es/es/premios-princesa-de-asturias/lista-completa-de-premiados/",
+    "explicacion": "La cantant i escriptora nord-americana va rebre el guardó d’Arts."
+  },
+  "P-005827": {
+    "pregunta": "Qui va guanyar el Grammy a l’àlbum de l’any de 2026 amb DeBÍ TiRAR MáS FOToS?",
+    "opciones": [
+      "Taylor Swift",
+      "Lady Gaga",
+      "Billie Eilish",
+      "Bad Bunny"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.grammy.com/awards/68th-annual-grammy-awards-2025/",
+    "explicacion": "Bad Bunny va guanyar l’àlbum de l’any als Grammy del febrer de 2026."
+  },
+  "P-005976": {
+    "pregunta": "Quina pel·lícula va guanyar l’Òscar a la millor pel·lícula el març de 2026?",
+    "opciones": [
+      "Sinners",
+      "Hamnet",
+      "One Battle after Another",
+      "Marty Supreme"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "La pel·lícula de Paul Thomas Anderson va guanyar la categoria principal de la 98a edició."
+  },
+  "P-005988": {
+    "pregunta": "Qui va guanyar el Premi Nobel de la Pau de 2026?",
+    "opciones": [
+      "María Corina Machado",
+      "Navanethem «Navi» Pillay",
+      "Narges Mohammadi",
+      "Abiy Ahmed"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/en/about-us/nobel-peace-prize/navi-pillay-2026",
+    "explicacion": "L’exalta comissionada de l’ONU fou reconeguda pel seu treball en favor de la pau i del dret internacional."
+  },
+  "P-006034": {
+    "pregunta": "Qui va guanyar el Premi Nadal de novel·la de 2026?",
+    "opciones": [
+      "David Uclés",
+      "Jorge Fernández Díaz",
+      "Inés Martín Rodrigo",
+      "Care Santos"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://planeta.es/index.php/es/noticia/david-ucles-gana-el-premio-nadal-con-la-ciudad-de-las-luces-muertas",
+    "explicacion": "David Uclés va guanyar amb La ciudad de las luces muertas."
+  },
+  "P-006040": {
+    "pregunta": "Quin duo català va rebre un Golden Music Award als LOS40 Music Awards de 2026?",
+    "opciones": [
+      "Oques Grasses",
+      "Sopa de Cabra",
+      "Ginestà",
+      "Estopa"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://beteve.cat/cultura/rosalia-guanya-quatre-premis-los40-music-awards/",
+    "explicacion": "Estopa va ser reconegut a la gala del Palau Sant Jordi."
+  },
+  "P-006041": {
+    "pregunta": "Qui va rebre el Goya d’Honor de l’Acadèmia de Cinema espanyola el 2026?",
+    "opciones": [
+      "Juan Mariné",
+      "Aitana Sánchez-Gijón",
+      "Gonzalo Suárez",
+      "Jose Sacristán"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.premiosgoya.com/prensa/notas-de-prensa/palmares-de-la-40-edicion-de-los-premios-goya/",
+    "explicacion": "Gonzalo Suárez va rebre el premi honorífic; Susan Sarandon, el Goya Internacional."
+  },
+  "P-006061": {
+    "pregunta": "Quin llibre va guanyar el Premi Primavera de Novel·la de 2026?",
+    "opciones": [
+      "La ciudad de las luces muertas",
+      "La educación del monstruo",
+      "Lluny de Califòrnia",
+      "El cos invisible"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.planetadelibros.com/premios/premio-primavera-de-novela/edicion/829",
+    "explicacion": "La novel·la guanyadora és obra d’Elvira Mínguez."
+  },
+  "P-006134": {
+    "pregunta": "Quina autora va guanyar el Premi Nobel de Literatura de 2026?",
+    "opciones": [
+      "Anne Carson",
+      "Han Kang",
+      "Annie Ernaux",
+      "Olga Tokarczuk"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://amp.dw.com/en/2026-nobel-prize-winners/a-79568630",
+    "explicacion": "La poeta i assagista canadenca va rebre el Nobel de Literatura."
+  },
+  "P-006141": {
+    "pregunta": "Quina pel·lícula va guanyar el Goya a la millor pel·lícula en l’edició de 2026?",
+    "opciones": [
+      "Sirāt",
+      "Sorda",
+      "Maspalomas",
+      "Los domingos"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.premiosgoya.com/prensa/notas-de-prensa/palmares-de-la-40-edicion-de-los-premios-goya/",
+    "explicacion": "Los domingos, dirigida per Alauda Ruiz de Azúa, va obtenir el Goya a millor pel·lícula."
+  },
+  "P-006268": {
+    "pregunta": "Quina pel·lícula va guanyar l’Òscar a la millor pel·lícula el març de 2026?",
+    "opciones": [
+      "Sinners",
+      "Hamnet",
+      "One Battle after Another",
+      "Marty Supreme"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "La pel·lícula de Paul Thomas Anderson va guanyar la categoria principal de la 98a edició."
+  },
+  "P-006352": {
+    "pregunta": "Quina pel·lícula va guanyar l’Òscar a la millor pel·lícula el març de 2026?",
+    "opciones": [
+      "Sinners",
+      "One Battle after Another",
+      "Hamnet",
+      "Marty Supreme"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2026",
+    "explicacion": "La pel·lícula de Paul Thomas Anderson va guanyar la categoria principal de la 98a edició."
+  },
+  "P-006357": {
+    "pregunta": "Qui va guanyar el Premi Nobel de la Pau de 2026?",
+    "opciones": [
+      "Navanethem «Navi» Pillay",
+      "María Corina Machado",
+      "Narges Mohammadi",
+      "Abiy Ahmed"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/en/about-us/nobel-peace-prize/navi-pillay-2026",
+    "explicacion": "L’exalta comissionada de l’ONU fou reconeguda pel seu treball en favor de la pau i del dret internacional."
+  },
+  "P-006542": {
+    "pregunta": "Quina pel·lícula va obtenir més estatuetes als Òscars de 2026, amb sis guardons?",
+    "opciones": [
+      "Sinners",
+      "Frankenstein",
+      "Hamnet",
+      "One Battle after Another"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://filmdistributorsassociation.com/2026/03/one-battle-after-another-closes-out-the-awards-season-with-six-oscar-wins/",
+    "explicacion": "La pel·lícula de Paul Thomas Anderson va sumar sis Òscars."
   }
 }
