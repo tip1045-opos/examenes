@@ -5406,5 +5406,577 @@
     "fecha": "2026-12-11",
     "fuente": "https://filmdistributorsassociation.com/2026/03/one-battle-after-another-closes-out-the-awards-season-with-six-oscar-wins/",
     "explicacion": "La pel·lícula de Paul Thomas Anderson va sumar sis Òscars."
+  },
+  "P-000306": {
+    "pregunta": "Segons l’indicador avançat de l’INE publicat el 27 de novembre de 2026, quina era la taxa interanual estimada de l’IPC a Espanya aquell mes?",
+    "opciones": [
+      "2,6%",
+      "4,9%",
+      "4,1%",
+      "3,4%"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ine.es/dyngs/Prensa/adIPC1126.htm?print=1",
+    "explicacion": "És una estimació avançada, no la dada definitiva; la inflació subjacent estimada era del 2,6%."
+  },
+  "P-000308": {
+    "pregunta": "Quina bonificació mínima per litre de carburant va establir el Reial decret llei 6/2022 en resposta a la guerra d’Ucraïna?",
+    "opciones": [
+      "10 cèntims",
+      "20 cèntims",
+      "15 cèntims",
+      "30 cèntims"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/rdl/2022/03/29/6/con",
+    "explicacion": "Mesura històrica de 2022: el descompte total mínim era de 0,20 euros per litre; no es presenta com a vigent."
+  },
+  "P-000519": {
+    "pregunta": "Quina és la moneda oficial de Croàcia des de l’1 de gener de 2023?",
+    "opciones": [
+      "Euro",
+      "Kuna",
+      "Lira",
+      "Lek"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.consilium.europa.eu/en/topics/the-euro/",
+    "explicacion": "Croàcia va adoptar l’euro el 2023, substituint la kuna."
+  },
+  "P-000543": {
+    "pregunta": "Quina d’aquestes matèries correspon al Ministeri de Treball i Economia Social segons el RD 502/2024?",
+    "opciones": [
+      "Política monetària i supervisió bancària",
+      "Seguretat ciutadana i trànsit",
+      "Defensa nacional i comerç exterior",
+      "Treball, ocupació, economia social i responsabilitat social empresarial"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/rd/2024/05/21/502",
+    "explicacion": "L’article 1 estableix les competències, incloent-hi el treball autònom i les relacions laborals."
+  },
+  "P-000680": {
+    "pregunta": "Quin d’aquests estats de la UE no pertany a la zona euro a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Bulgària",
+      "Croàcia",
+      "Suècia",
+      "Finlàndia"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.consilium.europa.eu/en/topics/the-euro/",
+    "explicacion": "Bulgària va incorporar-s’hi l’1 de gener de 2026 i la zona euro va arribar a 21 membres."
+  },
+  "P-000970": {
+    "pregunta": "Quina era la població de Mataró a 1 de gener de 2026 segons el cens de població publicat per Idescat?",
+    "opciones": [
+      "129.661",
+      "132.549",
+      "118.890",
+      "145.200"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/emex/?id=081213",
+    "explicacion": "Dada censal de 2026, no necessàriament equivalent al padró municipal."
+  },
+  "P-001037": {
+    "pregunta": "Quina era la població de Mataró a 1 de gener de 2026 segons el cens de població publicat per Idescat?",
+    "opciones": [
+      "132.549",
+      "129.661",
+      "118.890",
+      "145.200"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/emex/?id=081213",
+    "explicacion": "Dada censal de 2026, no necessàriament equivalent al padró municipal."
+  },
+  "P-001177": {
+    "pregunta": "Quin percentatge de residents a Castelló d’Empúries tenia nacionalitat estrangera el 2025 segons el cens d’Idescat?",
+    "opciones": [
+      "32,6%",
+      "25,4%",
+      "49,5%",
+      "45,5%"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/pub/?geo=mun%3A170470&id=censph&n=16401",
+    "explicacion": "El 45,5% tenia nacionalitat estrangera; el 49,5% havia nascut a l’estranger, un concepte diferent."
+  },
+  "P-001252": {
+    "pregunta": "Quina era la població de Castelló d’Empúries a 1 de gener de 2026 segons la taula d’Idescat d’altitud, superfície i població?",
+    "opciones": [
+      "10.870",
+      "11.240",
+      "12.421",
+      "15.620"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/indicadors/?id=aec&lang=es&n=15903",
+    "explicacion": "Dada censal provisional de 2026."
+  },
+  "P-001781": {
+    "pregunta": "¿Cuántos municipios tenía Cataluña a 1 de enero de 2026 según Idescat?",
+    "opciones": [
+      "948",
+      "947",
+      "942",
+      "950"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/indicadors/?fil=44&id=aec&n=15902",
+    "explicacion": "Idescat contabiliza 947 municipios y 8.206.276 habitantes."
+  },
+  "P-001901": {
+    "pregunta": "Quina era la població resident a Espanya a 1 d’octubre de 2026 segons l’Estadística Contínua de Població de l’INE?",
+    "opciones": [
+      "49.935.642",
+      "48.446.594",
+      "47.509.354",
+      "51.132.256"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ine.es/dyngs/Prensa/ECP3T26.htm",
+    "explicacion": "Dades provisionals; la població va créixer en 130.223 persones durant el tercer trimestre."
+  },
+  "P-001902": {
+    "pregunta": "Segons l’indicador avançat de l’INE publicat el 27 de novembre de 2026, quina era la taxa interanual estimada de l’IPC a Espanya aquell mes?",
+    "opciones": [
+      "2,6%",
+      "4,9%",
+      "3,4%",
+      "4,1%"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ine.es/dyngs/Prensa/adIPC1126.htm?print=1",
+    "explicacion": "És una estimació avançada, no la dada definitiva; la inflació subjacent estimada era del 2,6%."
+  },
+  "P-002156": {
+    "pregunta": "Quina va ser aproximadament la mitjana anual d’atur registrat a Mollet del Vallès el 2025 segons Idescat?",
+    "opciones": [
+      "1.050 persones",
+      "3.550 persones",
+      "2.407 persones",
+      "4.200 persones"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/emex/?id=081249",
+    "explicacion": "La mitjana anual va ser de 2.406,8 persones; no és una dada mensual ni una taxa EPA."
+  },
+  "P-002241": {
+    "pregunta": "Quina era la població censal de Mollet del Vallès a 1 de gener de 2026 segons Idescat?",
+    "opciones": [
+      "50.308",
+      "53.332",
+      "51.692",
+      "56.200"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/emex/?id=081249",
+    "explicacion": "Dada del cens anual de població de 2026."
+  },
+  "P-002577": {
+    "pregunta": "Segons l’Enquesta d’usos lingüístics de 2023, quin percentatge de la població de Catalunya de 15 anys o més tenia el català com a llengua habitual?",
+    "opciones": [
+      "32,6%",
+      "29,0%",
+      "30,0%",
+      "70,0%"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/pub/?id=eulp&n=10364",
+    "explicacion": "El 29,0% correspon a llengua inicial i el 30,0% a llengua d’identificació."
+  },
+  "P-003217": {
+    "pregunta": "Segons l’EPA del tercer trimestre de 2026, quantes persones estaven a l’atur a Espanya?",
+    "opciones": [
+      "3.591.100",
+      "1.591.100",
+      "4.591.100",
+      "2.591.100"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+    "explicacion": "L’EPA estima 2.591.100 persones aturades i una taxa del 10,18%."
+  },
+  "P-003636": {
+    "pregunta": "Segons l’indicador avançat de l’INE publicat el 27 de novembre de 2026, quina era la taxa interanual estimada de l’IPC a Espanya aquell mes?",
+    "opciones": [
+      "2,6%",
+      "4,9%",
+      "4,1%",
+      "3,4%"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ine.es/dyngs/Prensa/adIPC1126.htm?print=1",
+    "explicacion": "És una estimació avançada, no la dada definitiva; la inflació subjacent estimada era del 2,6%."
+  },
+  "P-003642": {
+    "pregunta": "Quins límits temporals de temperatura va establir el Reial decret llei 14/2022 per als locals afectats per les mesures d’estalvi energètic?",
+    "opciones": [
+      "25 °C i 19 °C",
+      "27 °C refrigeració i 19 °C calefacció",
+      "29 °C i 17 °C",
+      "25 °C i 25 °C"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/rdl/2022/08/01/14/con",
+    "explicacion": "Mesura temporal de 2022 fins a l’1 de novembre de 2023; no es presenta com a vigent."
+  },
+  "P-003733": {
+    "pregunta": "Quina era la població d’Esparreguera a 1 de gener de 2026 segons Idescat?",
+    "opciones": [
+      "22.826",
+      "18.666",
+      "20.666",
+      "24.666"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/indicadors/?id=aec&n=15228",
+    "explicacion": "Dada censal provisional de 2026."
+  },
+  "P-003755": {
+    "pregunta": "Quin valor mitjà va registrar l’euríbor a dotze mesos el novembre de 2026 segons el Banc d’Espanya?",
+    "opciones": [
+      "2,407%",
+      "3,239%",
+      "2,217%",
+      "3,314%"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.bde.es/wbe/es/noticias-eventos/actualidad-banco-espana/notas-banco-espana/el-euribor-se-situa-en-el-3314-en-noviembre-1097-puntos-mas-que-hace-un-ano.html",
+    "explicacion": "El valor del mes d’octubre de 2026 era del 3,239%."
+  },
+  "P-003944": {
+    "pregunta": "Quina entitat va obtenir el premi Estrella de Regió7 el 2018 per l’Hospital de dia d’Oncologia?",
+    "opciones": [
+      "Bisbat de Vic",
+      "Fibracat",
+      "Fundació Althaia",
+      "Escola Politècnica"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.althaia.cat/althaia/ca/corporatiu/comunicacio/noticies/althaia-recull-premi-estrella-regio7?set_language=ca",
+    "explicacion": "Pregunta històrica local: la fundació va recollir el guardó el juny de 2018."
+  },
+  "P-004187": {
+    "pregunta": "Quin tipus d’IVA estableix l’article 91.Dos de la Llei 37/1992 per al pa comú a data d’11 de desembre de 2026?",
+    "opciones": [
+      "0%",
+      "4%",
+      "10%",
+      "21%"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/l/1992/12/28/37/con/20260930",
+    "explicacion": "El pa comú tributa al tipus superreduït del 4%."
+  },
+  "P-004213": {
+    "pregunta": "Quants operadors ferroviaris d’alta velocitat constaven al corredor Madrid-Barcelona en les dades de la CNMC del segon trimestre de 2026?",
+    "opciones": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://data.cnmc.es/ferroviario/viajeros/indicadores-trimestrales-transporte-ferroviario-viajeros",
+    "explicacion": "Renfe Viajeros, Iryo i Ouigo; no es compten les marques de Renfe com a empreses separades."
+  },
+  "P-004337": {
+    "pregunta": "Quina d’aquestes economies té el segon PIB nominal mundial segons les estimacions del FMI d’octubre de 2026?",
+    "opciones": [
+      "Japó",
+      "Rússia",
+      "Canadà",
+      "Xina"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.imf.org/external/datamapper/profile/CHN",
+    "explicacion": "La Xina té un PIB nominal estimat de 21,55 bilions de dòlars; el criteri no és la paritat de poder adquisitiu."
+  },
+  "P-004384": {
+    "pregunta": "Quina va ser la variació interanual de l’índex de preus de l’habitatge lliure a Espanya el tercer trimestre de 2026?",
+    "opciones": [
+      "12,2%",
+      "8,1%",
+      "11,9%",
+      "4,4%"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ine.es/dyngs/Prensa/IPV3T26.htm",
+    "explicacion": "L’INE va publicar la dada el 4 de desembre; es tracta de variació interanual."
+  },
+  "P-004585": {
+    "pregunta": "Quina era la població de Premià de Mar a 1 de gener de 2026 segons Idescat?",
+    "opciones": [
+      "28.523",
+      "29.271",
+      "30.523",
+      "36.000"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/indicadors/?id=aec&n=15228",
+    "explicacion": "Dada censal provisional de 2026."
+  },
+  "P-004657": {
+    "pregunta": "Quina era la població de Premià de Mar a 1 de gener de 2026 segons Idescat?",
+    "opciones": [
+      "29.271",
+      "28.523",
+      "30.523",
+      "36.000"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/indicadors/?id=aec&n=15228",
+    "explicacion": "Dada censal provisional de 2026."
+  },
+  "P-004689": {
+    "pregunta": "Quina era la població de Premià de Mar a 1 de gener de 2026 segons Idescat?",
+    "opciones": [
+      "28.523",
+      "30.523",
+      "36.000",
+      "29.271"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/indicadors/?id=aec&n=15228",
+    "explicacion": "Dada censal provisional de 2026."
+  },
+  "P-005066": {
+    "pregunta": "Quina xef ocupa la segona posició a la guia oficial de The Best Chef consultada l’11 de desembre de 2026?",
+    "opciones": [
+      "Albert Adrià",
+      "Rasmus Munk",
+      "Ana Roš",
+      "Himanshu Saini"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://thebestchefawards.com/guide/",
+    "explicacion": "La guia situa Rasmus Munk primer, Ana Roš segona i Himanshu Saini tercer."
+  },
+  "P-005153": {
+    "pregunta": "Quina era la taxa d’atur a Espanya en el tercer trimestre de 2026 segons l’EPA de l’INE?",
+    "opciones": [
+      "9,87%",
+      "10,18%",
+      "11,5%",
+      "15,2%"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+    "explicacion": "La taxa va pujar 0,31 punts percentuals respecte al trimestre anterior."
+  },
+  "P-005160": {
+    "pregunta": "Quina era la taxa bruta de natalitat de Catalunya el 2025 segons les dades provisionals d’Idescat?",
+    "opciones": [
+      "6,66 per mil",
+      "9,4 per mil",
+      "10,1 per mil",
+      "2,2 per mil"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/indicadors/?col=1&id=basics&n=10342&tema=NAIXE",
+    "explicacion": "Hi va haver 54.271 naixements; la taxa es calcula per cada mil habitants."
+  },
+  "P-005242": {
+    "pregunta": "Quina era la població de Maçanet de la Selva a 1 de gener de 2025 segons la taula d’Idescat d’altitud, superfície i població?",
+    "opciones": [
+      "6.408",
+      "7.066",
+      "9.077",
+      "8.065"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/indicadors/?id=aec&n=15903",
+    "explicacion": "Dada de 2025 de la taula consultada; no s’afirma que sigui la xifra de 2026."
+  },
+  "P-005365": {
+    "pregunta": "¿Qué premio recibió Rosalía en la primera edición de los Premios Odeón, celebrada en enero de 2020, por Con altura?",
+    "opciones": [
+      "Mejor artista revelación",
+      "Mejor álbum",
+      "Mejor vídeo musical",
+      "Mejor canción"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20200120/alejandro-sanz-premio-odeon-a-mejor-album-rosalia-a-mejor-video-por-con-altura/1996008.shtml",
+    "explicacion": "Se mantiene el hecho histórico fechado; no se presupone que el certamen siga celebrándose."
+  },
+  "P-005667": {
+    "pregunta": "Qui va guanyar el Premi Nadal de novel·la de 2026 amb La ciudad de las luces muertas?",
+    "opciones": [
+      "Inés Martín Rodrigo",
+      "David Uclés",
+      "Najat El Hachmi",
+      "Jorge Fernández Díaz"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://planeta.es/index.php/es/noticia/david-ucles-gana-el-premio-nadal-con-la-ciudad-de-las-luces-muertas",
+    "explicacion": "David Uclés va rebre el premi la nit de Reis de 2026."
+  },
+  "P-005696": {
+    "pregunta": "Qui va guanyar el Premi Josep Pla de 2026 amb Anatomia de l’esperança?",
+    "opciones": [
+      "Francesc Torralba",
+      "Toni Cruanyes",
+      "Maria Barbal",
+      "Màrius Serra"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://planeta.es/index.php/es/noticia/david-ucles-gana-el-premio-nadal-con-la-ciudad-de-las-luces-muertas",
+    "explicacion": "Francesc Torralba va guanyar la 58a edició del premi de prosa catalana."
+  },
+  "P-006145": {
+    "pregunta": "Quin és el salari mínim interprofessional mensual brut a jornada completa el 2026 a Espanya, en 14 pagues?",
+    "opciones": [
+      "1.184 €",
+      "1.094 €",
+      "1.300 €",
+      "1.221 €"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815",
+    "explicacion": "El RD 126/2026 fixa 1.221 euros mensuals i 17.094 euros anuals."
+  },
+  "P-006407": {
+    "pregunta": "Quan es va celebrar el Gran Premi de Catalunya de MotoGP de 2026 al Circuit de Barcelona-Catalunya?",
+    "opciones": [
+      "Del 5 al 7 de setembre",
+      "Del 24 al 26 de juliol",
+      "Del 15 al 17 de maig",
+      "Del 1 al 3 de març"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.circuitcat.com/es/noticias/circuit/el-circuit-de-barcelona-catalunya-presenta-el-calendario-2026/",
+    "explicacion": "El calendari oficial del Circuit situa el Gran Premi del 15 al 17 de maig."
+  },
+  "P-006409": {
+    "pregunta": "Quina era la població de Canovelles a 1 de gener de 2026 segons Idescat?",
+    "opciones": [
+      "12.000",
+      "17.462",
+      "15.000",
+      "20.500"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.idescat.cat/indicadors/?id=aec&lang=es&n=15903",
+    "explicacion": "Dada censal provisional de 2026."
+  },
+  "P-006534": {
+    "pregunta": "Quin és l’objectiu d’inflació a mitjà termini del Banc Central Europeu?",
+    "opciones": [
+      "2%",
+      "1%",
+      "1,5%",
+      "2,5%"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ecb.europa.eu/ecb/orga/tasks/monpol/html/index.es.html",
+    "explicacion": "L’objectiu és simètric i correspon al BCE, no a una previsió de la Comissió Europea."
+  },
+  "P-006535": {
+    "pregunta": "Quin és el salari mínim interprofessional mensual brut a jornada completa el 2026 a Espanya, en 14 pagues?",
+    "opciones": [
+      "1.184 €",
+      "1.094 €",
+      "1.300 €",
+      "1.221 €"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815",
+    "explicacion": "El RD 126/2026 fixa 1.221 euros mensuals i 17.094 euros anuals."
+  },
+  "P-006686": {
+    "pregunta": "Quin factor va contribuir a l’augment de l’IPC espanyol del març de 2026 segons l’indicador avançat de l’INE?",
+    "opciones": [
+      "Caiguda dels salaris",
+      "Reducció d’impostos",
+      "Augment del preu dels carburants",
+      "Caiguda del turisme"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ine.es/dyngs/Prensa/adIPC0326.htm",
+    "explicacion": "La dada avançada va destacar el comportament dels preus dels combustibles."
+  },
+  "P-006688": {
+    "pregunta": "Quin creixement intertrimestral del PIB real espanyol va estimar l’INE en l’avanç del tercer trimestre de 2026?",
+    "opciones": [
+      "2,7%",
+      "0,6%",
+      "4,1%",
+      "−0,6%"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm?print=1",
+    "explicacion": "El 0,6% correspon a la variació trimestral; la interanual estimada era del 2,7%."
+  },
+  "P-006702": {
+    "pregunta": "Quin factor demogràfic destaca el FMI en la consulta de l’article IV d’Espanya de 2026 com a suport del creixement de la població activa?",
+    "opciones": [
+      "La immigració",
+      "L’emigració massiva",
+      "La reducció de jornada",
+      "La caiguda de l’ocupació"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.imf.org/en/news/articles/2026/05/22/pr26163-spain-imf-executive-board-concludes-2026-article-iv-consultation",
+    "explicacion": "El FMI destaca l’aportació de la immigració al creixement de la força laboral."
+  },
+  "P-006703": {
+    "pregunta": "Quina va ser la taxa interanual definitiva de l’IPC espanyol el març de 2026 segons l’INE?",
+    "opciones": [
+      "3,3%",
+      "12%",
+      "0%",
+      "3,4%"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ine.es/dyngs/Prensa/es/IPC0326.htm",
+    "explicacion": "El 3,3% era l’indicador avançat; la xifra definitiva fou del 3,4%."
   }
 }
