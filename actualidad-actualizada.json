@@ -6888,5 +6888,161 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.ox.ac.uk/news/2020-04-30-oxford-university-announces-landmark-partnership-astrazeneca-development-and",
     "explicacion": "La Universitat d’Oxford va anunciar l’acord de desenvolupament i distribució el 30 d’abril de 2020."
+  },
+  "P-003234": {
+    "pregunta": "En quina província es troba Sierra Bermeja, afectada per un incendi forestal al juny de 2022?",
+    "opciones": [
+      "Cadis",
+      "Màlaga",
+      "Granada",
+      "Sevilla"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20220610/incendio-sierra-bermeja/2372562.shtml",
+    "explicacion": "L’incendi de Pujerra va afectar Sierra Bermeja, a la província de Màlaga."
+  },
+  "P-003389": {
+    "pregunta": "En quina ciutat alemanya es va produir un greu atemptat durant una celebració pública l’agost de 2024?",
+    "opciones": [
+      "Solingen",
+      "Berlín",
+      "Hamburg",
+      "Siegen"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://amp.rtve.es/noticias/20240823/varios-muertos-heridos-ataque-con-cuchillo-ciudad-alemana-solingen/16226165.shtml",
+    "explicacion": "Solingen va ser la ciutat afectada."
+  },
+  "P-003393": {
+    "pregunta": "Qui és el cofundador de Telegram que va ser detingut a França l’agost de 2024?",
+    "opciones": [
+      "Mark Zuckerberg",
+      "Elon Musk",
+      "Jan Koum",
+      "Pavel Durov"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20240827/telegram-que-es-como-repercute-detencion-pavel-durov/16227322.shtml",
+    "explicacion": "Pavel Durov és cofundador de Telegram. La detenció i la investigació no equivalen a una condemna."
+  },
+  "P-003407": {
+    "pregunta": "Com es deia el iot que es va enfonsar davant la costa de Sicília l’agost de 2024?",
+    "opciones": [
+      "Oceanic",
+      "Eclipse",
+      "Bayesian",
+      "Azzam"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20240824/naufragio-yate-sicilia-investigacion/16226245.shtml",
+    "explicacion": "El nom del iot era Bayesian."
+  },
+  "P-003423": {
+    "pregunta": "En quina capital europea va cancel·lar Taylor Swift concerts l’agost de 2024 per una amenaça terrorista?",
+    "opciones": [
+      "Ginebra",
+      "Viena",
+      "Berlín",
+      "Zuric"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20240808/taylor-swift-cancela-conciertos-viena-amenaza-ataque-yihadista/16212279.shtml",
+    "explicacion": "Els concerts previstos a Viena es van cancel·lar per motius de seguretat."
+  },
+  "P-003945": {
+    "pregunta": "Quin líder del moviment pels drets civils dels Estats Units va ser assassinat a Memphis l’any 1968?",
+    "opciones": [
+      "Martin Luther King Jr.",
+      "Nelson Mandela",
+      "Malcolm X",
+      "John F. Kennedy"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.archives.gov/research/african-americans/individuals/martin-luther-king",
+    "explicacion": "Martin Luther King Jr. va defensar els drets civils i la igualtat racial."
+  },
+  "P-003963": {
+    "pregunta": "En quin país es va produir la catàstrofe aèria de Germanwings de 2015, en el vol que unia Barcelona i Düsseldorf?",
+    "opciones": [
+      "Alemanya",
+      "Suïssa",
+      "Espanya",
+      "França"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20250324/francia-acoge-homenaje-a-victimas-por-10-anos-tragedia-germanwings/16504267.shtml",
+    "explicacion": "El 2025 es va commemorar el desè aniversari de la tragèdia als Alps francesos."
+  },
+  "P-004003": {
+    "pregunta": "Quin divulgador científic català, presentador del programa Redes de TVE, va morir el maig de 2019?",
+    "opciones": [
+      "Jordi Sabater Pi",
+      "Joan Oró",
+      "Eduard Punset",
+      "Josep Maria Mainat"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/rtve/20190522/rtve-recuerda-a-eduard-punset/1943610.shtml",
+    "explicacion": "Eduard Punset va ser un divulgador científic i presentador de Redes."
+  },
+  "P-004005": {
+    "pregunta": "En quina ciutat italiana es va produir una col·lisió entre un creuer i una embarcació turística el juny de 2019?",
+    "opciones": [
+      "Gènova",
+      "Venècia",
+      "Nàpols",
+      "Trieste"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/play/videos/telediario-1/accidente-crucero-venecia/5256279/",
+    "explicacion": "El succés va tenir lloc a Venècia."
+  },
+  "P-004010": {
+    "pregunta": "Quina comissària va assumir la direcció operativa dels Mossos d’Esquadra el setembre de 2026 en substitució de Miquel Esquius?",
+    "opciones": [
+      "Sílvia Catà",
+      "Núria Parlon",
+      "Ferran López",
+      "Eduard Sallent"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/catalunya/noticies/20260909/relleu-cupula-policial-trapero-dimiteix-ferran-lopez-silvia-catla-mossos/17217714.shtml",
+    "explicacion": "Sílvia Catà va esdevenir la primera dona comissària en cap del cos; Ferran López va assumir la Direcció General."
+  },
+  "P-005819": {
+    "pregunta": "Quines dues persones van ser condemnades en el cas conegut com el crim de la Guàrdia Urbana de Barcelona?",
+    "opciones": [
+      "Rosa Peral i Daniel Sancho",
+      "Albert López i Rodolfo Sancho",
+      "Rosa Peral i Albert Gómez",
+      "Rosa Peral i Albert López"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20210920/supremo-confirma-condenas-crimen-guardia-urbana/2172482.shtml",
+    "explicacion": "El Tribunal Suprem va confirmar les condemnes el setembre de 2021."
+  },
+  "P-005835": {
+    "pregunta": "Quina pena va mantenir la justícia tailandesa en desestimar els recursos de Daniel Sancho el setembre de 2026?",
+    "opciones": [
+      "Absolució",
+      "Cinc anys de presó",
+      "Cadena perpètua",
+      "Multa econòmica"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://amp.rtve.es/noticias/20260925/tailandia-cadena-perpetua-daniel-sancho/17239733.shtml",
+    "explicacion": "El tribunal va mantenir la condemna; això no implica que s’hagin esgotat totes les vies de recurs."
   }
 }
