@@ -6537,5 +6537,356 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611",
     "explicacion": "L’OMS identifica el vaixell com a neerlandès."
+  },
+  "P-000011": {
+    "pregunta": "A quin municipi del Pla de l’Estany es va produir un accident durant un experiment de química escolar l’11 de març de 2026?",
+    "opciones": [
+      "Banyoles",
+      "Porqueres",
+      "Roses",
+      "Figueres"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/tres-menors-ferits-a-porqueres-per-una-explosio-mentre-feien-un-experiment-quimic-a-lescola/noticia/3398995/",
+    "explicacion": "El succés es va produir a Porqueres, comarca del Pla de l’Estany."
+  },
+  "P-001163": {
+    "pregunta": "Quina dona va ser la primera condemnada a presó permanent revisable a Espanya, l’any 2019?",
+    "opciones": [
+      "Ana Julia Quezada",
+      "Rosa Peral",
+      "Rosario Porto",
+      "Montserrat González"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20190930/audiencia-almeria-condena-a-prision-permanente-revisable-a-ana-julia-quezada/1980365.shtml",
+    "explicacion": "La sentència de l’Audiència Provincial d’Almeria va ser confirmada pel Tribunal Suprem el 2020."
+  },
+  "P-001688": {
+    "pregunta": "Sobre quin oceà va reentrar a l’atmosfera el cos del coet xinès Long March 5B el 4 de novembre de 2022?",
+    "opciones": [
+      "Atlàntic",
+      "Índic",
+      "Àrtic",
+      "Pacífic"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nature.com/articles/s41598-024-84001-2",
+    "explicacion": "La reentrada va provocar tancaments preventius de l’espai aeri en diversos països europeus."
+  },
+  "P-001698": {
+    "pregunta": "Quin sector va convocar una aturada indefinida a Espanya a partir del 14 de novembre de 2022?",
+    "opciones": [
+      "Pesca marítima",
+      "Educació universitària",
+      "Transport de mercaderies per carretera",
+      "Transport ferroviari"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20221108/huelga-transportistas-gasolina-espana/2408174.shtml",
+    "explicacion": "La Plataforma en Defensa del Transporte va anunciar l’aturada el novembre de 2022."
+  },
+  "P-001702": {
+    "pregunta": "Quina mesura cautelar contra el raper Morad va quedar sense efecte l’octubre de 2024 en arxivar-se una de les causes judicials?",
+    "opciones": [
+      "Prohibició de sortir d’Espanya",
+      "Prohibició d’entrar als Blocs de la Florida",
+      "Retirada del permís de conduir",
+      "Prohibició de publicar música"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.europapress.es/catalunya/noticia-juez-pone-fin-destierro-morad-barrio-florida-lhospitalet-barcelona-20241007133158.html",
+    "explicacion": "L’ordre d’allunyament imposada el 2022 en aquella causa va ser aixecada el 2024. No era una condemna definitiva."
+  },
+  "P-001726": {
+    "pregunta": "Segons el balanç del Ministeri de l’Interior, com va variar la criminalitat registrada a Espanya entre gener i setembre de 2026 respecte al mateix període de 2025?",
+    "opciones": [
+      "Va augmentar un 0,6%",
+      "Va disminuir un 6,3%",
+      "Va augmentar un 10%",
+      "No va variar"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.europapress.es/nacional/noticia-criminalidad-sube-espana-06-septiembre-dispara-mas-20-ceuta-crisis-julio-20261210124515.html",
+    "explicacion": "Dada del balanç del tercer trimestre, difosa el 10 de desembre de 2026; fa referència al conjunt de la criminalitat registrada."
+  },
+  "P-001739": {
+    "pregunta": "Pot un agent consultar dades personals d’una matrícula en una base policial exclusivament per contactar amb una persona per motius privats?",
+    "opciones": [
+      "Sí, sempre que estigui de servei",
+      "Sí, si el vehicle és al seu municipi",
+      "Sí, si no comunica les dades a tercers",
+      "No, l’accés ha de respondre a una finalitat legítima i autoritzada"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/lo/2021/05/26/7",
+    "explicacion": "La condició d’agent no legitima l’ús personal de bases de dades policials. Cal respectar la finalitat del tractament i el règim jurídic aplicable."
+  },
+  "P-003288": {
+    "pregunta": "A quina comarca catalana pertany Calldetenes, municipi on es va produir un greu incident policial el juliol de 2025?",
+    "opciones": [
+      "Berguedà",
+      "Vallès Occidental",
+      "Osona",
+      "Anoia"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/catalunya/noticies/20250708/tiroteig-calldetenes-cinc-mossos-ferits-dos-morts/16655944.shtml",
+    "explicacion": "Calldetenes forma part de la comarca d’Osona."
+  },
+  "P-003361": {
+    "pregunta": "Quina magnitud de moment (Mw) va assolir el més fort dels dos terratrèmols que van afectar Veneçuela el 24 de juny de 2026?",
+    "opciones": [
+      "7,2",
+      "7,5",
+      "6,5",
+      "8,2"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://acading.org.ve/publicaciones/ojs/index.php/banih/article/view/174",
+    "explicacion": "L’Acadèmia Nacional de l’Enginyeria i l’Hàbitat de Veneçuela documenta dos sismes de magnitud 7,2 i 7,5."
+  },
+  "P-003371": {
+    "pregunta": "Quin problema encapçalava les preocupacions dels catalans segons el Baròmetre d’Opinió Política del CEO publicat l’octubre de 2026?",
+    "opciones": [
+      "Accés a l’habitatge",
+      "Excés de natalitat",
+      "Manca d’universitats",
+      "Disminució del turisme"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.viaempresa.cat/economia/habitatge-repeteix-com-principal-problema-catalunya-segons-ceo_2241922_102.html",
+    "explicacion": "El 30% dels enquestats identificava l’accés a l’habitatge com el principal problema."
+  },
+  "P-003651": {
+    "pregunta": "A quina dorsal volcànica de La Palma es va produir l’erupció iniciada el setembre de 2021?",
+    "opciones": [
+      "Cumbre Nueva",
+      "Teide",
+      "Timanfaya",
+      "Cumbre Vieja"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ign.es/resources/erupcion-la-palma-2021/index.html",
+    "explicacion": "L’erupció es va iniciar a la zona de Cabeza de Vaca, al municipi d’El Paso."
+  },
+  "P-003757": {
+    "pregunta": "Quin cicló tropical va afectar greument l’illa francesa de Mayotte el desembre de 2024?",
+    "opciones": [
+      "Nelson",
+      "Filomena",
+      "Chido",
+      "Laurence"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://wmo.int/media/news/tropical-cyclone-chido-devastates-mayotte-indian-ocean",
+    "explicacion": "L’Organització Meteorològica Mundial identifica Chido com el cicló que va afectar Mayotte."
+  },
+  "P-003758": {
+    "pregunta": "De quina empresa de moda era fundador Isak Andic, que va morir el desembre de 2024?",
+    "opciones": [
+      "Zara",
+      "Mango",
+      "El Corte Inglés",
+      "Desigual"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://mangofashiongroup.com/w/fallecimiento-isak-andic",
+    "explicacion": "Mango va comunicar la mort del seu fundador el 14 de desembre de 2024."
+  },
+  "P-003760": {
+    "pregunta": "En quin país s’ha desenvolupat SwagBot, un robot de recerca per a la ramaderia i el monitoratge de pastures?",
+    "opciones": [
+      "Austràlia",
+      "Estats Units",
+      "Regne Unit",
+      "Argentina"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.sydney.edu.au/engineering/our-research/research-centres-and-institutes/australian-centre-for-robotics/agriculture-and-the-environment.html",
+    "explicacion": "El Centre Australià de Robòtica de la Universitat de Sydney desenvolupa el robot."
+  },
+  "P-003918": {
+    "pregunta": "Quin nom rep la investigació periodística publicada el 2016 a partir de documents filtrats del despatx Mossack Fonseca?",
+    "opciones": [
+      "Papers de Pandora",
+      "WikiLeaks",
+      "Papers del Paradís",
+      "Papers de Panamà"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.icij.org/investigations/panama-papers/about-the-investigation/",
+    "explicacion": "El Consorci Internacional de Periodistes d’Investigació va coordinar la investigació."
+  },
+  "P-003951": {
+    "pregunta": "Quin vaixell de rescat va arribar al port de València el 17 de juny de 2018 en una operació d’acollida humanitària?",
+    "opciones": [
+      "Open Arms",
+      "Ocean Viking",
+      "Aquarius",
+      "Sea-Watch 3"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20180617/llegan-puerto-valencia-migrantes-rescatados-por-aquarius/1751740.shtml",
+    "explicacion": "L’Aquarius va arribar a València; les persones rescatades es van distribuir entre tres embarcacions."
+  },
+  "P-003998": {
+    "pregunta": "Quina empresa tecnològica xinesa va ser incorporada a l’Entity List dels Estats Units el maig de 2019?",
+    "opciones": [
+      "Sony",
+      "Huawei",
+      "Apple",
+      "Samsung"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.govinfo.gov/content/pkg/FR-2019-05-21/html/2019-10616.htm",
+    "explicacion": "El Departament de Comerç dels EUA va incloure Huawei i diverses filials a la llista de control d’exportacions."
+  },
+  "P-004382": {
+    "pregunta": "Com es determina la prima fixa del concert sanitari nacional de MUFACE 2025-2027?",
+    "opciones": [
+      "En funció del grup d’edat del beneficiari",
+      "Una quantitat igual per a tothom",
+      "Només segons el municipi",
+      "Només segons l’antiguitat del funcionari"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-8730&lang=es",
+    "explicacion": "El concert signat el 30 d’abril de 2025 estableix primes per trams d’edat."
+  },
+  "P-004404": {
+    "pregunta": "Quin risc gestiona específicament el pla VENTCAT de Protecció Civil de Catalunya?",
+    "opciones": [
+      "Inundacions",
+      "Incendis forestals",
+      "Nevades",
+      "Vent"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://interior.gencat.cat/ca/arees_dactuacio/proteccio_civil/plans-proteccio-civil/plans-especials/ventcat/",
+    "explicacion": "VENTCAT és el pla especial d’emergències per risc de vent."
+  },
+  "P-004405": {
+    "pregunta": "Quina norma va establir el primer paquet estatal de mesures urgents de resposta als danys de la DANA d’octubre de 2024?",
+    "opciones": [
+      "Reial decret llei 14/2022",
+      "Reial decret 956/2020",
+      "Reial decret llei 6/2024, de 5 de novembre",
+      "Reial decret llei 8/2020"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/rdl/2024/11/05/6",
+    "explicacion": "La norma conté un annex territorial de municipis afectats; s’evita confondre els diferents recomptes territorials."
+  },
+  "P-004947": {
+    "pregunta": "Quins dos països van patir especialment els grans terratrèmols de magnitud 7,8 i 7,5 del 6 de febrer de 2023?",
+    "opciones": [
+      "Turquia i Bulgària",
+      "Turquia i Síria",
+      "Egipte i Israel",
+      "Síria i Israel"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.usgs.gov/news/featured-story/m78-and-m75-kahramanmaras-earthquake-sequence-near-nurdagi-turkey-turkiye",
+    "explicacion": "La seqüència sísmica va afectar el sud de Turquia i el nord de Síria."
+  },
+  "P-005425": {
+    "pregunta": "Quins països es van veure especialment afectats pel terratrèmol del mar Egeu del 30 d’octubre de 2020?",
+    "opciones": [
+      "Grècia i Turquia",
+      "Índia i Xina",
+      "Iran i Iraq",
+      "Itàlia i França"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.usgs.gov/news/featured-story/magnitude-7-earthquake-coast-greece-and-turkey",
+    "explicacion": "El USGS situa el sisme de magnitud 7,0 a l’Egeu oriental."
+  },
+  "P-005427": {
+    "pregunta": "En quina data va finalitzar la pròrroga de l’estat d’alarma declarat el 25 d’octubre de 2020 per la COVID-19?",
+    "opciones": [
+      "9 de novembre de 2020",
+      "9 de gener de 2021",
+      "21 de juny de 2020",
+      "9 de maig de 2021"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/rd/2020/11/03/956/con",
+    "explicacion": "El Reial decret 956/2020 va prorrogar l’estat d’alarma fins al 9 de maig de 2021."
+  },
+  "P-005429": {
+    "pregunta": "Quin horari de restricció de mobilitat nocturna va establir la Resolució SLT/2620/2020 a Catalunya el 25 d’octubre de 2020?",
+    "opciones": [
+      "De 21 a 6 hores",
+      "De 23 a 5 hores",
+      "De 22 a 6 hores",
+      "De 20 a 7 hores"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.tordera.cat/actualitat/noticies/nota-informativa-sobre-les-mesures-de-restriccio-de-la-mobilitat-nocturna-a-catalunya-per-la-contencio-de-la-covid-19-25102020",
+    "explicacion": "Mesura històrica adoptada durant la pandèmia, no una restricció vigent el 2026."
+  },
+  "P-005435": {
+    "pregunta": "Quin nom va rebre la DANA que va afectar el litoral mediterrani peninsular i les Illes Balears a partir del 17 d’octubre de 2026, segons Protecció Civil?",
+    "opciones": [
+      "Nelson",
+      "Adam",
+      "Chido",
+      "Laurence"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://entornosnucleares.proteccioncivil.es/es/web/guest/-/el-gobierno-declara-zonas-afectadas-por-emergencias-de-protecci%C3%B3n-civil-45-territorios-de-nueve-comunidades-aut%C3%B3nomas",
+    "explicacion": "Protecció Civil va destacar aquest episodi en la declaració de zones afectades per emergències."
+  },
+  "P-006044": {
+    "pregunta": "Què significa PROCICAT en l’àmbit de les emergències de Catalunya?",
+    "opciones": [
+      "Pla territorial de protecció civil de Catalunya",
+      "Servei Català de Trànsit",
+      "Agència de Salut Pública de Catalunya",
+      "Pla especial d’inundacions"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://interior.gencat.cat/ca/arees_dactuacio/proteccio_civil/plans-proteccio-civil/plans-territorials/procicat/",
+    "explicacion": "És un pla de protecció civil, no un organisme; permet gestionar riscos i emergències de caràcter general."
+  },
+  "P-006053": {
+    "pregunta": "Quina universitat va desenvolupar conjuntament amb AstraZeneca una vacuna contra la COVID-19?",
+    "opciones": [
+      "Universitat de Cambridge",
+      "Universitat de Barcelona",
+      "Universitat de Salamanca",
+      "Universitat d’Oxford"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ox.ac.uk/news/2020-04-30-oxford-university-announces-landmark-partnership-astrazeneca-development-and",
+    "explicacion": "La Universitat d’Oxford va anunciar l’acord de desenvolupament i distribució el 30 d’abril de 2020."
   }
 }
