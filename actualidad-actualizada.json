@@ -7044,5 +7044,577 @@
     "fecha": "2026-12-11",
     "fuente": "https://amp.rtve.es/noticias/20260925/tailandia-cadena-perpetua-daniel-sancho/17239733.shtml",
     "explicacion": "El tribunal va mantenir la condemna; això no implica que s’hagin esgotat totes les vies de recurs."
+  },
+  "P-001890": {
+    "pregunta": "Quina novel·la va guanyar el Premi Nadal de 2026?",
+    "opciones": [
+      "Nosotros",
+      "La ciudad de las luces muertas",
+      "Las formas del querer",
+      "Las hijas de la criada"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://planeta.es/index.php/es/noticia/david-ucles-gana-el-premio-nadal-con-la-ciudad-de-las-luces-muertas",
+    "explicacion": "David Uclés va guanyar la 82a edició del premi amb aquesta novel·la."
+  },
+  "P-001894": {
+    "pregunta": "Qui és la ministra d’Inclusió, Seguretat Social i Migracions en funcions a 11 de desembre de 2026?",
+    "opciones": [
+      "Elma Saiz",
+      "Diana Morant",
+      "Ana Redondo",
+      "Sira Rego"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lamoncloa.gob.es/consejodeministros/ruedas/Paginas/2026/20261209-transcripcion-rueda-de-prensa-ministros.aspx?mode=Dark",
+    "explicacion": "Elma Saiz també exerceix de portaveu del Govern en funcions, segons la compareixença del 9 de desembre."
+  },
+  "P-001915": {
+    "pregunta": "Com s’anomena la marca informativa que 3Cat va estrenar el 17 de setembre de 2025?",
+    "opciones": [
+      "3/24",
+      "Catalunya Informació",
+      "Canal 33",
+      "3CatInfo"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/arranca-3catinfo-el-nou-univers-informatiu-de-referencia-de-3cat/noticia-amp/3369696/",
+    "explicacion": "La marca agrupa els serveis informatius de televisió, ràdio i plataformes digitals."
+  },
+  "P-001961": {
+    "pregunta": "Quina empresa va anunciar OpenAI el 27 de febrer de 2026 que aportaria 50.000 milions de dòlars a la seva ronda de finançament?",
+    "opciones": [
+      "NVIDIA",
+      "SoftBank",
+      "Amazon",
+      "Apple"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://openai.com/index/scaling-ai-for-everyone/",
+    "explicacion": "La ronda anunciada ascendia a 110.000 milions de dòlars; NVIDIA i SoftBank hi aportaven 30.000 milions cadascuna."
+  },
+  "P-001968": {
+    "pregunta": "En quina data es va produir la gran apagada del sistema elèctric peninsular espanyol de 2025?",
+    "opciones": [
+      "29 de març de 2025",
+      "28 d’abril de 2025",
+      "15 de maig de 2025",
+      "28 de juny de 2025"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2025/04/proceso-de-recuperacion-de-la-tension-en-el-sistema-electrico-peninsular",
+    "explicacion": "Red Eléctrica va informar de l’incident del 28 d’abril de 2025."
+  },
+  "P-001984": {
+    "pregunta": "Quin pilot va guanyar el Gran Premi de Catalunya de MotoGP el 17 de maig de 2026?",
+    "opciones": [
+      "Fabio Di Giannantonio",
+      "Fermín Aldeguer",
+      "Francesco Bagnaia",
+      "Joan Mir"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.circuitcat.com/es/noticias/motogp/di-giannantonio-se-lleva-la-victoria-en-el-circuit-en-una-carrera-imprevisible/",
+    "explicacion": "Di Giannantonio va guanyar al Circuit de Barcelona-Catalunya."
+  },
+  "P-002020": {
+    "pregunta": "Quina torre de la Sagrada Família va inaugurar i beneir el papa Lleó XIV el 10 de juny de 2026?",
+    "opciones": [
+      "La torre de Maria",
+      "La torre de sant Lluc",
+      "La torre de sant Marc",
+      "La torre de Jesucrist"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2026/06/10/100626f.html",
+    "explicacion": "El Vaticà va confirmar la inauguració i benedicció durant la visita a Barcelona."
+  },
+  "P-002035": {
+    "pregunta": "Quins directors espanyols van compartir el premi a millor direcció a Canes 2026 per La bola negra?",
+    "opciones": [
+      "Pedro Almodóvar i Rodrigo Sorogoyen",
+      "Oliver Laxe i Albert Serra",
+      "Javier Calvo i Javier Ambrossi",
+      "Pawel Pawlikowski i Cristian Mungiu"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.festival-cannes.com/en/press/press-releases/the-79th-festival-de-cannes-winners-list/",
+    "explicacion": "Calvo i Ambrossi van compartir el premi amb Pawel Pawlikowski, director de Fatherland."
+  },
+  "P-002045": {
+    "pregunta": "Quines ciutats o illes va visitar el papa Lleó XIV durant el viatge apostòlic a Espanya del 6 al 12 de juny de 2026?",
+    "opciones": [
+      "Madrid, València, Mallorca i Eivissa",
+      "Madrid, Barcelona, Gran Canària i Tenerife",
+      "Barcelona, Girona, Tarragona i Lleida",
+      "Sevilla, Còrdova, Granada i Màlaga"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.vatican.va/content/leo-xiv/es/travels/2026/documents/spagna-6-12giugno2026.html",
+    "explicacion": "El programa oficial incloïa Madrid, Barcelona i les dues illes canàries."
+  },
+  "P-002056": {
+    "pregunta": "En quants punts percentuals va apujar el BCE els tipus d’interès oficials l’11 de juny de 2026?",
+    "opciones": [
+      "0,25",
+      "0,50",
+      "0,75",
+      "1,00"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html",
+    "explicacion": "El BCE va augmentar els tres tipus oficials en 25 punts bàsics, amb efecte el 17 de juny."
+  },
+  "P-002086": {
+    "pregunta": "Quin equip va guanyar l’NBA en la temporada 2025-2026?",
+    "opciones": [
+      "San Antonio Spurs",
+      "Boston Celtics",
+      "Oklahoma City Thunder",
+      "New York Knicks"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nba.com/news/live-updates-2026-nba-finals-game-5-knicks-seek-first-title-since-1973",
+    "explicacion": "Els Knicks van superar els Spurs a les finals."
+  },
+  "P-002097": {
+    "pregunta": "Quina pel·lícula va obtenir la Palma d’Or de Canes 2026?",
+    "opciones": [
+      "La bola negra",
+      "Fatherland",
+      "Fjord",
+      "Coward"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.festival-cannes.com/en/press/press-releases/the-79th-festival-de-cannes-winners-list/",
+    "explicacion": "Fjord és obra del director Cristian Mungiu."
+  },
+  "P-002110": {
+    "pregunta": "Quin entrenador va assumir la direcció del primer equip masculí del Girona FC l’estiu de 2026?",
+    "opciones": [
+      "Míchel Sánchez",
+      "Quique Álvarez",
+      "Francisco Rodríguez",
+      "Sergio González"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.gironafc.cat/es/noticias/el-girona-fc-pone-en-marcha-manana-la-pretemporada-2026-2027",
+    "explicacion": "El club va anunciar Quique Álvarez com a nou tècnic durant la pretemporada."
+  },
+  "P-002141": {
+    "pregunta": "Qui és l’alcaldessa de Mollet del Vallès a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Mireia Dionisio Calé",
+      "Josep Monràs",
+      "Raúl Broto",
+      "Núria Parlon"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.molletvalles.cat/es/el-ayuntamiento/organizacion-municipal/gobierno-municipal",
+    "explicacion": "El govern municipal identifica Mireia Dionisio Calé com a alcaldessa."
+  },
+  "P-002280": {
+    "pregunta": "Quin va ser el lema del Dia Mundial de la Salut de 2026?",
+    "opciones": [
+      "Salut per a tothom",
+      "El meu dret, la meva salut",
+      "El nostre planeta, la nostra salut",
+      "Junts per la salut, al costat de la ciència"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.who.int/es/campaigns/world-health-day/2026",
+    "explicacion": "La campanya de l’OMS va utilitzar Together for health. Stand with science."
+  },
+  "P-002281": {
+    "pregunta": "Quina ciutat va ser designada Capital Mundial del Llibre 2026 per la UNESCO?",
+    "opciones": [
+      "Rio de Janeiro",
+      "Madrid",
+      "Rabat",
+      "Accra"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.unesco.org/en/articles/unesco-names-rabat-world-book-capital-2026?hub=70337",
+    "explicacion": "Rabat, al Marroc, va obtenir la designació de 2026."
+  },
+  "P-002282": {
+    "pregunta": "Quines ciutats van ser Capitals Europees de la Cultura el 2026?",
+    "opciones": [
+      "Bad Ischl i Tartu",
+      "Oulu i Trenčín",
+      "Chemnitz i Nova Gorica",
+      "Riga i Tallinn"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://culture.ec.europa.eu/es/policies/culture-in-cities-and-regions/designated-capitals-of-culture/2026-finland-and-slovakia",
+    "explicacion": "Oulu és a Finlàndia i Trenčín a Eslovàquia."
+  },
+  "P-002283": {
+    "pregunta": "Quin d’aquests àmbits va ser declarat Any Internacional per les Nacions Unides el 2026?",
+    "opciones": [
+      "Les pastures i els pastors",
+      "La química",
+      "L’astronomia",
+      "La llum"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/en/observances/international-years",
+    "explicacion": "El 2026 és l’Any Internacional de les Pastures i els Pastors."
+  },
+  "P-002284": {
+    "pregunta": "Quin col·lectiu va ser objecte d’un Any Internacional de les Nacions Unides el 2026?",
+    "opciones": [
+      "Els enginyers aeronàutics",
+      "Els músics de jazz",
+      "Els guies turístics",
+      "Les dones agricultores"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/en/observances/international-years",
+    "explicacion": "L’ONU va proclamar l’Any Internacional de la Dona Agricultora."
+  },
+  "P-002285": {
+    "pregunta": "Quin enfocament va destacar l’OMS en el Dia Mundial de la Salut de 2026?",
+    "opciones": [
+      "La substitució dels professionals sanitaris per robots",
+      "L’abandonament de la recerca biomèdica",
+      "La col·laboració científica per protegir la salut de les persones, animals i planeta",
+      "L’atenció exclusivament hospitalària"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.who.int/es/campaigns/world-health-day/2026",
+    "explicacion": "El lema posava l’èmfasi en la ciència i la col·laboració per a la salut."
+  },
+  "P-002286": {
+    "pregunta": "Quina ciutat finlandesa va ser Capital Europea de la Cultura 2026?",
+    "opciones": [
+      "Hèlsinki",
+      "Oulu",
+      "Turku",
+      "Tampere"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://culture.ec.europa.eu/es/policies/culture-in-cities-and-regions/designated-capitals-of-culture/2026-finland-and-slovakia",
+    "explicacion": "Oulu va compartir la designació anual amb Trenčín."
+  },
+  "P-002314": {
+    "pregunta": "Qui encapçala el govern municipal de Mollet del Vallès durant el mandat 2023-2027, a 11 de desembre de 2026?",
+    "opciones": [
+      "Mireia Dionisio Calé",
+      "Josep Monràs",
+      "Raúl Broto",
+      "Isaac Salvatierra"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.molletvalles.cat/es/portada/alcaldia",
+    "explicacion": "L’Ajuntament identifica Mireia Dionisio Calé com a alcaldessa."
+  },
+  "P-002321": {
+    "pregunta": "Quin esport va debutar als Jocs Olímpics d’Hivern de Milà-Cortina 2026?",
+    "opciones": [
+      "Cúrling",
+      "Biatló",
+      "Hoquei sobre gel",
+      "Esquí de muntanya"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://support.olympics.com/hc/en-gb/articles/43002641636755-What-new-sports-will-be-at-the-Olympic-Winter-Games-Milano-Cortina-2026",
+    "explicacion": "L’esquí de muntanya fou l’únic esport nou del programa olímpic d’hivern."
+  },
+  "P-002330": {
+    "pregunta": "En quina localitat italiana es van disputar les proves d’esquí de muntanya dels Jocs Olímpics d’Hivern de 2026?",
+    "opciones": [
+      "Milà",
+      "Roma",
+      "Bormio",
+      "Torí"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.olympics.com/ioc/news/milano-cortina-2026-italy-s-world-class-venues-welcome-the-olympic-winter-games",
+    "explicacion": "Bormio va acollir l’esquí de muntanya i l’esquí alpí masculí."
+  },
+  "P-002414": {
+    "pregunta": "Quin estat va esdevenir el 21è membre de la zona euro l’1 de gener de 2026?",
+    "opciones": [
+      "Croàcia",
+      "Bulgària",
+      "Romania",
+      "Polònia"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html",
+    "explicacion": "Bulgària va substituir el lev per l’euro."
+  },
+  "P-002419": {
+    "pregunta": "Quin va ser l’objectiu principal del vol tripulat Artemis II de l’abril de 2026?",
+    "opciones": [
+      "Fer un vol al voltant de la Lluna i tornar a la Terra per provar els sistemes tripulats",
+      "Aterrar amb astronautes al pol sud lunar",
+      "Portar astronautes a Mart",
+      "Construir una estació permanent a la Lluna"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nasa.gov/news-release/liftoff-nasa-launches-astronauts-on-historic-artemis-moon-mission/",
+    "explicacion": "Artemis II va ser un vol de prova tripulat sense allunatge."
+  },
+  "P-002424": {
+    "pregunta": "Quin estat exerceix la presidència rotatòria del Consell de la UE durant el segon semestre de 2026?",
+    "opciones": [
+      "Xipre",
+      "Lituània",
+      "Grècia",
+      "Irlanda"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/",
+    "explicacion": "Irlanda ocupa la presidència entre l’1 de juliol i el 31 de desembre de 2026."
+  },
+  "P-002430": {
+    "pregunta": "Quina agència europea dona suport als estats en la gestió de les fronteres exteriors de la UE i la lluita contra la delinqüència transfronterera?",
+    "opciones": [
+      "Europol",
+      "Eurojust",
+      "Frontex",
+      "Agència Europea de Medi Ambient"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.frontex.europa.eu/about-frontex/who-we-are/tasks-mission/",
+    "explicacion": "Frontex és l’Agència Europea de la Guàrdia de Fronteres i Costes."
+  },
+  "P-002563": {
+    "pregunta": "Qui és l’alcalde de Tiana a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Mireia Dionisio Calé",
+      "Isaac Salvatierra Pujol",
+      "Josep Monràs",
+      "Jaume Fàbrega"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://tiana.cat/alcalde/",
+    "explicacion": "El web municipal identifica Isaac Salvatierra com a alcalde."
+  },
+  "P-002564": {
+    "pregunta": "Qui va guanyar el Premi Nadal de Novel·la 2026?",
+    "opciones": [
+      "David Uclés",
+      "Jorge Fernández Díaz",
+      "Manuel Vilas",
+      "Inés Martín Rodrigo"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://planeta.es/index.php/es/noticia/david-ucles-gana-el-premio-nadal-con-la-ciudad-de-las-luces-muertas",
+    "explicacion": "Va obtenir el premi per La ciudad de las luces muertas."
+  },
+  "P-002567": {
+    "pregunta": "Quina edició del Festival d’Eurovisió es va celebrar a Viena el 2026?",
+    "opciones": [
+      "69a",
+      "71a",
+      "68a",
+      "70a"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.eurovision.com/eurovision-song-contest/vienna-2026/",
+    "explicacion": "La 70a edició va acabar amb el triomf de DARA, de Bulgària."
+  },
+  "P-002568": {
+    "pregunta": "Quin club va guanyar la Serie A italiana de futbol de la temporada 2025-2026?",
+    "opciones": [
+      "Napoli",
+      "Juventus",
+      "Inter de Milà",
+      "AC Milan"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.legaseriea.it/serie-a/news/inter-parma-primo-match-point-scudetto",
+    "explicacion": "L’Inter va aconseguir el seu 21è títol de lliga el maig de 2026."
+  },
+  "P-003229": {
+    "pregunta": "Quins són símptomes freqüents de la mpox segons l’OMS?",
+    "opciones": [
+      "Pèrdua exclusiva d’audició",
+      "Erupcions cutànies, febre i inflamació dels ganglis limfàtics",
+      "Fractures espontànies",
+      "Al·lèrgia al pol·len sense altres símptomes"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.who.int/es/news-room/fact-sheets/detail/mpox",
+    "explicacion": "La mpox és una malaltia vírica que pot provocar lesions cutànies i mucoses."
+  },
+  "P-003275": {
+    "pregunta": "Quina ciutat espanyola va acollir la conferència MONDIACULT de la UNESCO entre el 29 de setembre i l’1 d’octubre de 2025?",
+    "opciones": [
+      "Barcelona",
+      "Madrid",
+      "València",
+      "Sevilla"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.unesco.org/es/articles/mondiacult-2025-mas-de-100-responsables-de-cultura-definiran-en-barcelona-las-futuras-politicas",
+    "explicacion": "La conferència mundial sobre polítiques culturals es va celebrar a Barcelona."
+  },
+  "P-005984": {
+    "pregunta": "Quin títol utilitzen William i Catherine, hereu de la Corona britànica i la seva esposa, a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Rei i reina del Regne Unit",
+      "Duc i duquessa de Sussex",
+      "Duc i duquessa de York",
+      "Príncep i princesa de Gal·les"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.royal.uk/the-prince-of-wales",
+    "explicacion": "La Casa Reial identifica la parella com a príncep i princesa de Gal·les."
+  },
+  "P-006049": {
+    "pregunta": "Quin conjunt d’esglésies romàniques catalanes està inscrit al Patrimoni Mundial de la UNESCO des de l’any 2000?",
+    "opciones": [
+      "Les esglésies d’Osona",
+      "Les esglésies del Pallars Jussà",
+      "Les esglésies de la Vall de Boí",
+      "Les esglésies de l’Alt Urgell"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://whc.unesco.org/en/list/988/",
+    "explicacion": "La inscripció del conjunt de la Vall de Boí data del 2000."
+  },
+  "P-006052": {
+    "pregunta": "En quina ciutat espanyola va inaugurar Google el seu centre de ciberseguretat GSEC el novembre de 2023?",
+    "opciones": [
+      "Madrid",
+      "Màlaga",
+      "Barcelona",
+      "València"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://blog.google/intl/es-es/productos/tecnologia/centro-de-ciberseguridad-en-malaga/",
+    "explicacion": "Google va anunciar l’obertura del centre el 29 de novembre de 2023."
+  },
+  "P-006140": {
+    "pregunta": "Quin d’aquests restaurants barcelonins té tres estrelles a la Guia Michelin 2027, presentada el 2026?",
+    "opciones": [
+      "Disfrutar",
+      "Mont Bar",
+      "McDonald’s",
+      "Five Guys"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://guide.michelin.com/es/es/articulo/dining-out/todas-las-estrellas-michelin-de-barcelona",
+    "explicacion": "La selecció publicada el 2 de desembre de 2026 manté quatre restaurants de tres estrelles a Barcelona."
+  },
+  "P-006270": {
+    "pregunta": "Qui és el canceller federal d’Alemanya a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Olaf Scholz",
+      "Robert Habeck",
+      "Frank-Walter Steinmeier",
+      "Friedrich Merz"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
+    "explicacion": "El govern federal identifica Friedrich Merz com a canceller des del maig de 2025."
+  },
+  "P-006276": {
+    "pregunta": "Qui presideix la Comissió Europea a data d’11 de desembre de 2026?",
+    "opciones": [
+      "António Costa",
+      "Roberta Metsola",
+      "Ursula von der Leyen",
+      "Christine Lagarde"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://commission.europa.eu/about/organisation/president_en",
+    "explicacion": "Von der Leyen presideix la Comissió; Costa presideix el Consell Europeu."
+  },
+  "P-006293": {
+    "pregunta": "Qui va guanyar la Pilota d’Or femenina de futbol de 2026?",
+    "opciones": [
+      "Aitana Bonmatí",
+      "Alexia Putellas",
+      "Caroline Graham Hansen",
+      "Mariona Caldentey"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://es.uefa.com/womenschampionsleague/news/02aa-21ec4cc13590-1af30641689d-1000--alexia-putellas-gana-el-balon-de-oro-femenino-2026/",
+    "explicacion": "Alexia Putellas va rebre el guardó a Londres el 26 d’octubre de 2026."
+  },
+  "P-006342": {
+    "pregunta": "Quina ciutat acollirà la 38a Copa Amèrica de vela prevista per a 2027?",
+    "opciones": [
+      "Nàpols",
+      "Barcelona",
+      "Auckland",
+      "València"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.americascup.com/38th-americascup",
+    "explicacion": "El programa de l’organització preveu la competició a Nàpols durant la primavera i l’estiu de 2027."
+  },
+  "P-006399": {
+    "pregunta": "Quin programa de la Unió Europea facilita, entre altres iniciatives, la mobilitat acadèmica internacional dels estudiants?",
+    "opciones": [
+      "Frontex",
+      "Europol",
+      "Copernicus",
+      "Erasmus+"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://erasmus-plus.ec.europa.eu/about-erasmus",
+    "explicacion": "Erasmus+ és el programa de la UE per a educació, formació, joventut i esport."
+  },
+  "P-006683": {
+    "pregunta": "Quina institució de la UE va adoptar conclusions sobre Ucraïna, Orient Mitjà i seguretat europea el 19 de març de 2026?",
+    "opciones": [
+      "Comissió Europea",
+      "Parlament Europeu",
+      "Consell Europeu",
+      "Banc Central Europeu"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.consilium.europa.eu/en/meetings/european-council/2026/03/19/",
+    "explicacion": "Els caps d’estat o de govern es van reunir al Consell Europeu de Brussel·les."
   }
 }
