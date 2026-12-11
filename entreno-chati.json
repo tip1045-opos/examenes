@@ -839,6 +839,426 @@
       "explicacion": "Llei 39/2015 art. 112.3 i LJCA arts. 25-26: impugnació judicial directa o indirecta.",
       "vigencia": "Verificada",
       "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-001",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 1,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Definicions",
+      "idioma": "Catalán",
+      "pregunta": "Segons el Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya, s'entén per prejudici:",
+      "opciones": [
+        "El conjunt de creences i generalitzacions que atribueixen característiques comunes als membres d'un determinat grup.",
+        "La materialització d'una actitud negativa envers una persona o grup mitjançant el comportament o el tracte.",
+        "L'actitud mental negativa envers una persona o grup amb característiques físiques, mentals, socials, econòmiques, polítiques o culturals diferenciades.",
+        "La diferenciació desfavorable entre persones fonamentada en la creença que no totes són iguals en drets i dignitat."
+      ],
+      "respuesta": "C",
+      "explicacion": "Apartat 2: el prejudici és una actitud mental negativa; l'estereotip és una generalització i la discriminació és el prejudici dut a la pràctica.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-002",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 2,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Definicions",
+      "idioma": "Catalán",
+      "pregunta": "En relació amb la discriminació indirecta, assenyala l'afirmació correcta:",
+      "opciones": [
+        "Es produeix quan un criteri aparentment neutre comporta un tractament idèntic a persones en situacions diferents, però genera efectes diferents.",
+        "Es produeix quan un criteri aparentment neutre comporta un tractament diferent a persones en situacions comparables, amb independència dels seus efectes.",
+        "Es produeix quan una persona rep un tractament menys favorable que una altra en una situació comparable, sense que existeixi una motivació discriminatòria expressa.",
+        "Es produeix quan una disposició estableix expressament diferències de tracte que generen conseqüències desfavorables per a un col·lectiu."
+      ],
+      "respuesta": "A",
+      "explicacion": "Apartat 2: el criteri aparentment neutre produeix un desavantatge; la diferència rau en els efectes.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-003",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 3,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Definicions",
+      "idioma": "Catalán",
+      "pregunta": "D'acord amb la definició de delicte d'odi i discriminació que recull el Protocol, quina de les afirmacions següents és correcta?",
+      "opciones": [
+        "Comprèn les infraccions penals contra les persones, però no contra la propietat, quan existeix una motivació discriminatòria.",
+        "Comprèn les infraccions penals motivades per la pertinença efectiva de la víctima a un col·lectiu susceptible de discriminació.",
+        "Comprèn exclusivament els tipus penals que incorporen expressament la motivació d'odi i discriminació.",
+        "Comprèn les infraccions penals en què l'objecte de l'atac és seleccionat per la vinculació real o percebuda de la víctima amb un col·lectiu i per algun dels motius discriminatoris previstos legalment."
+      ],
+      "respuesta": "D",
+      "explicacion": "Apartat 2: la vinculació pot ser real o percebuda i la infracció no es limita als tipus penals específics d'odi.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-004",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 4,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Definicions",
+      "idioma": "Catalán",
+      "pregunta": "Segons el Protocol, quina de les definicions següents correspon a la xenofòbia?",
+      "opciones": [
+        "L'actitud discriminatòria que defensa la inferioritat d'un grup respecte d'un altre basant-se en determinades característiques físiques.",
+        "El rebuig o l'hostilitat envers persones d'origen estranger o percebudes com a estrangeres.",
+        "El tracte desfavorable envers persones que pertanyen a una comunitat amb una identitat cultural o lingüística diferenciada.",
+        "El rebuig envers persones que presenten característiques socioeconòmiques diferents de les del grup majoritari."
+      ],
+      "respuesta": "B",
+      "explicacion": "Apartat 2: la xenofòbia es refereix a l'origen estranger real o percebut.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-005",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 5,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Principis bàsics d’actuació",
+      "idioma": "Catalán",
+      "pregunta": "Quina de les enumeracions següents recull correctament els sis valors en què es fonamenten les normes d'actuació policial en la prestació de serveis a la ciutadania?",
+      "opciones": [
+        "Imparcialitat, respecte, dignitat, neutralitat i equitat, sensibilitat social i confidencialitat.",
+        "Imparcialitat, respecte a la diversitat, dignitat, neutralitat i equitat, sensibilitat social i confidencialitat.",
+        "Imparcialitat, respecte, dignitat, igualtat d'oportunitats, sensibilitat social i confidencialitat.",
+        "No discriminació, respecte, dignitat, neutralitat i equitat, sensibilitat social i confidencialitat."
+      ],
+      "respuesta": "A",
+      "explicacion": "Apartat 3: aquests són els sis valors de la prestació de serveis a la ciutadania.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-006",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 6,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Principis bàsics d’actuació",
+      "idioma": "Catalán",
+      "pregunta": "Segons els principis bàsics d'actuació del Protocol, vetllar perquè la informació que es transmet rebi un tractament respectuós, especialment pel que fa al sofriment de les víctimes, correspon específicament al valor de:",
+      "opciones": [
+        "Respecte.",
+        "Sensibilitat social.",
+        "Dignitat.",
+        "Confidencialitat."
+      ],
+      "respuesta": "C",
+      "explicacion": "Apartat 3: el tractament respectuós de la informació sobre el patiment de les víctimes s'inclou en la dignitat.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-007",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 7,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Principis bàsics d’actuació",
+      "idioma": "Catalán",
+      "pregunta": "Quin dels valors següents forma part de les normes que regeixen les relacions entre els membres d'un mateix cos policial i amb altres organitzacions policials?",
+      "opciones": [
+        "Neutralitat i equitat.",
+        "Igualtat d'oportunitats.",
+        "Sensibilitat social.",
+        "Imparcialitat."
+      ],
+      "respuesta": "B",
+      "explicacion": "Apartat 3: la igualtat d'oportunitats és un dels quatre valors de les relacions policials.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-008",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 8,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Indicadors",
+      "idioma": "Catalán",
+      "pregunta": "Una persona manifesta haver estat víctima d'un delicte motivat per la seva orientació sexual. Els agents no observen inicialment cap altre indicador que permeti acreditar aquesta motivació. Segons el Protocol:",
+      "opciones": [
+        "La percepció de la víctima permet classificar definitivament els fets com a delicte d'odi, sens perjudici de la investigació posterior.",
+        "Cal documentar la manifestació de la víctima, però només s'investigarà la motivació si apareix algun altre indicador objectiu.",
+        "Cal tramitar inicialment els fets com una infracció ordinària i comunicar la possible motivació discriminatòria a l'autoritat judicial.",
+        "La percepció de la víctima obliga a investigar la motivació dels fets, encara que no determini per si mateixa que es tracti d'un delicte d'odi."
+      ],
+      "respuesta": "D",
+      "explicacion": "Apartat 4, indicador 1: la percepció subjectiva obliga a investigar la motivació, però no acredita automàticament el delicte.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-009",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 9,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Indicadors",
+      "idioma": "Catalán",
+      "pregunta": "Quina de les circumstàncies següents NO figura expressament entre els dotze indicadors principals del Protocol per detectar possibles infraccions d'odi i discriminació?",
+      "opciones": [
+        "L'existència d'antecedents policials del presumpte autor per fets similars.",
+        "L'aparent absència de motivació en la comissió dels fets.",
+        "La negativa del presumpte autor a prestar declaració davant dels agents actuants.",
+        "L'existència d'altres fets delictius semblants a la mateixa zona geogràfica."
+      ],
+      "respuesta": "C",
+      "explicacion": "Apartat 4: els antecedents, la manca aparent de motivació i els fets similars a la zona són indicadors; el silenci no ho és.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-010",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 10,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Indicadors",
+      "idioma": "Catalán",
+      "pregunta": "En el marc d'una investigació per un possible delicte d'odi, els agents volen obtenir imatges dels tatuatges del presumpte autor. Què estableix el Protocol?",
+      "opciones": [
+        "Cal el consentiment exprés de la persona afectada, amb independència de si disposa d'assistència lletrada.",
+        "Cal el consentiment de la persona afectada amb assistència lletrada efectiva o autorització judicial.",
+        "Cal el consentiment de la persona afectada amb assistència lletrada efectiva i autorització judicial.",
+        "Cal el consentiment del lletrat de la persona afectada o autorització del Ministeri Fiscal."
+      ],
+      "respuesta": "B",
+      "explicacion": "Apartat 4, indicador 4: consentiment amb assistència lletrada efectiva o autorització judicial; són vies alternatives.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-011",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 11,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Prevenció",
+      "idioma": "Catalán",
+      "pregunta": "En un municipi que disposa de mediadors de carrer, treballadors socials i agents cívics amb funcions de relació amb els col·lectius vulnerables, el Protocol considera que:",
+      "opciones": [
+        "La figura de l'interlocutor policial només és necessària si no existeix coordinació amb els serveis municipals.",
+        "Les funcions d'interlocució policial poden quedar íntegrament assumides pels serveis municipals de mediació.",
+        "La figura de l'interlocutor policial només és necessària quan el municipi disposa d'una unitat específica de policia de proximitat.",
+        "Continua sent necessària la figura de l'interlocutor policial, encara que els altres professionals treballin transversalment amb la policia local."
+      ],
+      "respuesta": "D",
+      "explicacion": "Apartat 5.1.1: els altres professionals municipals no substitueixen la figura de l'interlocutor policial.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-012",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 12,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Prevenció",
+      "idioma": "Catalán",
+      "pregunta": "Quan es produeixi un incident relacionat amb l'odi i la discriminació que comporti actuacions d'investigació, qui ha de traslladar la informació i a quin destinatari, segons el Protocol?",
+      "opciones": [
+        "El cap de la policia local al cap de la comissaria de referència de Mossos d'Esquadra.",
+        "El cap de la policia local al responsable de la unitat d'atenció a la víctima de Mossos d'Esquadra.",
+        "El responsable de la unitat instructora al cap de l'àrea bàsica policial i al Ministeri Fiscal.",
+        "L'interlocutor policial amb la comunitat al responsable de la unitat de relacions amb la comunitat de Mossos d'Esquadra."
+      ],
+      "respuesta": "A",
+      "explicacion": "Apartat 5.1.2: comunicació entre els caps de la policia local i de la comissaria de referència de Mossos.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-013",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 13,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Atenció i protecció a la víctima",
+      "idioma": "Catalán",
+      "pregunta": "En relació amb l'atenció policial a les víctimes d'odi i discriminació, quina de les actuacions següents s'ajusta al Protocol?",
+      "opciones": [
+        "Facilitar l'acompanyament per una persona designada pels serveis especialitzats d'atenció a la víctima.",
+        "Proporcionar una atenció individualitzada i permetre que la víctima estigui acompanyada d'una persona de la seva elecció.",
+        "Recollir separadament el relat dels fets en cada fase policial per garantir la independència de les actuacions.",
+        "Facilitar la interpretació lingüística quan la víctima no comprengui cap de les dues llengües oficials de Catalunya."
+      ],
+      "respuesta": "B",
+      "explicacion": "Apartat 5.2.1: atenció individualitzada, acompanyament d'una persona elegida per la víctima i reducció de les intervencions innecessàries.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-014",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 14,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Atenció i protecció a la víctima",
+      "idioma": "Catalán",
+      "pregunta": "Segons el Protocol, si s'ha d'escoltar en declaració una víctima menor d'edat i no es localitza cap familiar, s'ha de posar aquesta circumstància en coneixement de:",
+      "opciones": [
+        "L'autoritat judicial de guàrdia, perquè designi un representant legal.",
+        "L'organisme competent en matèria de protecció de menors, perquè n'assumeixi la guarda provisional.",
+        "El Ministeri Fiscal de guàrdia, perquè pugui exercir la tutela del menor mentre és escoltat en declaració.",
+        "El lletrat de guàrdia, perquè garanteixi l'assistència jurídica del menor durant l'exploració."
+      ],
+      "respuesta": "C",
+      "explicacion": "Apartat 5.2.1: el Protocol preveu comunicar-ho al Ministeri Fiscal de guàrdia; cal respectar també les garanties legals vigents del menor.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-015",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 15,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Atenció i protecció a la víctima",
+      "idioma": "Catalán",
+      "pregunta": "Pel que fa a l'acompanyament de la víctima a un centre sanitari, quina és la previsió del Protocol?",
+      "opciones": [
+        "S'ha d'efectuar quan la víctima presenti lesions físiques acreditables, amb independència de la seva gravetat.",
+        "S'ha d'efectuar en casos greus i quan la víctima no disposi de familiars que l'acompanyin, encara que pugui desplaçar-se pels seus propis mitjans.",
+        "S'ha d'efectuar quan la víctima no pugui desplaçar-se pels seus propis mitjans, sempre que les lesions siguin de caràcter greu.",
+        "S'ha d'efectuar en casos greus i també quan la víctima no pugui desplaçar-se pels seus propis mitjans ni disposi d'una persona del seu entorn que l'acompanyi."
+      ],
+      "respuesta": "D",
+      "explicacion": "Apartat 5.2.1: casos greus o impossibilitat de desplaçament propi juntament amb manca d'acompanyant.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-016",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 16,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Atenció i protecció a la víctima",
+      "idioma": "Catalán",
+      "pregunta": "Si el personal facultatiu que atén una víctima no pot fer constar el seu estat emocional a l'informe mèdic, com han de procedir els agents?",
+      "opciones": [
+        "Sol·licitar necessàriament un informe complementari emès per un professional de la psicologia.",
+        "Deixar constància de l'estat emocional de la víctima a la documentació policial.",
+        "Limitar-se a incorporar les manifestacions de la víctima, sense documentar les observacions dels agents sobre el seu estat emocional.",
+        "Comunicar aquesta circumstància al Ministeri Fiscal perquè acordi una valoració psicològica."
+      ],
+      "respuesta": "B",
+      "explicacion": "Apartat 5.2.1: si no es pot reflectir l'estat emocional a l'informe facultatiu, els agents el documenten.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-017",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 17,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Actuacions amb la persona presumptament autora",
+      "idioma": "Catalán",
+      "pregunta": "En relació amb l'escorcoll personal d'una persona transgènere, assenyala l'afirmació correcta segons el Protocol:",
+      "opciones": [
+        "L'ha de practicar un home o una dona segons la voluntat manifestada per la persona escorcollada i la seva identitat sentida, sense tenir en compte el sexe que consta al document identificatiu, sens perjudici de l'excepció per greu perill.",
+        "L'ha de practicar un agent del sexe que consti al document identificatiu, llevat que la persona escorcollada acrediti documentalment una identitat de gènere diferent.",
+        "L'ha de practicar un agent del sexe corresponent a la identitat sentida, sempre que la persona hagi modificat prèviament la seva identificació registral.",
+        "L'ha de practicar un agent del sexe que determini la persona escorcollada, fins i tot quan la demora pugui comportar un greu perill per als agents o tercers."
+      ],
+      "respuesta": "A",
+      "explicacion": "Apartat 5.2.2: es respecta la voluntat i la identitat sentida; hi ha excepció per greu perill.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-018",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 18,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Confecció de documentació policial",
+      "idioma": "Catalán",
+      "pregunta": "En la confecció de diligències policials per delictes d'odi i discriminació, quina actuació estableix específicament el Protocol?",
+      "opciones": [
+        "Anotar «DELICTE D'ODI» a la caràtula i remetre una còpia de les diligències al servei especialitzat de la fiscalia provincial, en substitució de la còpia ordinària.",
+        "Anotar «DELICTE D'ODI» a la tramesa i a la caràtula i lliurar una còpia addicional de les diligències a la Direcció General d'Administració de Seguretat.",
+        "Anotar «DELICTE D'ODI» a la tramesa i a la caràtula i lliurar una còpia al Servei d'Odi i Discriminació de la fiscalia provincial corresponent, a més de les còpies habituals.",
+        "Anotar «ODI I DISCRIMINACIÓ» a la caràtula i a la tramesa i lliurar una còpia addicional de les diligències al servei especialitzat de la fiscalia provincial."
+      ],
+      "respuesta": "C",
+      "explicacion": "Apartat 5.2.3: identificació a la caràtula i a la tramesa i còpia addicional a la fiscalia especialitzada.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-019",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 19,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Confecció de documentació policial",
+      "idioma": "Catalán",
+      "pregunta": "Uns fets constitueixen clarament un delicte d'odi i discriminació i, simultàniament, una infracció administrativa del mateix tipus. Segons el Protocol, com s'ha de procedir?",
+      "opciones": [
+        "Tramitar exclusivament la via penal i esperar la resolució judicial abans de comunicar els fets a l'òrgan administratiu competent.",
+        "Tramitar les dues vies i correspondre al jutjat instructor acordar directament la suspensió del procediment administratiu sancionador.",
+        "Tramitar l'atestat penal i acordar la mateixa policia local la suspensió de la tramitació administrativa.",
+        "Tramitar l'atestat penal i remetre la documentació a l'òrgan administratiu competent perquè valori l'inici i la suspensió del procediment sancionador fins a la resolució penal."
+      ],
+      "respuesta": "D",
+      "explicacion": "Apartat 5.2.3: iniciar les dues vies; l'òrgan administratiu valora l'inici i la suspensió en aplicació del non bis in idem.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
+    },
+    {
+      "id": "CHATI-ALELLA-T34-020",
+      "examen": "CHATI-ALELLA-T34",
+      "numero": 20,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "subtema": "Annexos: conductes penals",
+      "idioma": "Catalán",
+      "pregunta": "Quina de les correspondències següents entre els articles del Codi penal i el seu contingut és íntegrament correcta?",
+      "opciones": [
+        "Article 22.4: agreujant discriminatòria; article 510: delictes específics d'odi; article 511: denegació discriminatòria d'una prestació pública; article 512: denegació discriminatòria d'una prestació professional o empresarial.",
+        "Article 22.4: agreujant discriminatòria; article 510: delictes específics d'odi; article 511: denegació discriminatòria d'una prestació professional o empresarial; article 512: denegació discriminatòria d'una prestació pública.",
+        "Article 22.4: delicte autònom de discriminació; article 510: agreujant per motivació d'odi; article 511: denegació discriminatòria d'una prestació pública; article 512: denegació discriminatòria d'una prestació professional o empresarial.",
+        "Article 22.4: agreujant discriminatòria; article 510: associacions il·lícites; article 511: denegació discriminatòria d'una prestació pública; article 512: delictes específics d'incitació a l'odi."
+      ],
+      "respuesta": "A",
+      "explicacion": "Apartat 6.1.1 i Codi penal: 22.4 agreujant, 510 delictes específics, 511 servei públic, 512 activitat professional o empresarial.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia · Resolució INT/2344/2019 (DOGC 7960, 16/09/2019; text original)"
     }
   ],
   "examenes": [
@@ -848,6 +1268,13 @@
       "fecha": "11/12/2026",
       "modelo": "Tema 7 · Preguntas propias (no examen oficial)",
       "titulo": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment."
+    },
+    {
+      "id": "CHATI-ALELLA-T34",
+      "municipio": "Entreno Chati",
+      "fecha": "11/12/2026",
+      "modelo": "Tema 34 · Preguntas propias (no examen oficial)",
+      "titulo": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya."
     }
   ],
   "temas": [
@@ -857,6 +1284,13 @@
       "proyecto": "OPOS - ALELLA 2",
       "estado": "Completo",
       "esperadas": 40
+    },
+    {
+      "id": "ALELLA-T34",
+      "titulo": "Tema 34 — Resolució INT/2344/2019, de 5 de setembre, per la qual s'aprova i es dona publicitat al Protocol per a l'abordatge de les infraccions d'odi i discriminació per a les policies locals de Catalunya.",
+      "proyecto": "OPOS - ALELLA",
+      "estado": "Completo",
+      "esperadas": 20
     }
   ]
 }
