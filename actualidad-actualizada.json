@@ -5978,5 +5978,135 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.ine.es/dyngs/Prensa/es/IPC0326.htm",
     "explicacion": "El 3,3% era l’indicador avançat; la xifra definitiva fou del 3,4%."
+  },
+  "P-001699": {
+    "pregunta": "En què va consistir la protesta de l’hostaleria espanyola del 8 de novembre de 2022 contra l’encariment de l’electricitat?",
+    "opciones": [
+      "Tancar tots els establiments durant una setmana",
+      "Deixar de servir dinars",
+      "Apagar simbòlicament els llums",
+      "Suprimir el servei de terrassa"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://efeagro.com/hosteleria-apagon-espana/",
+    "explicacion": "Va ser una apagada simbòlica convocada per les organitzacions del sector."
+  },
+  "P-003219": {
+    "pregunta": "Quin país va ser el principal origen del subministrament de gas a Espanya en l’acumulat gener-octubre de 2026 segons Enagás?",
+    "opciones": [
+      "Estats Units",
+      "Algèria",
+      "Rússia",
+      "Nigèria"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.enagas.es/content/dam/enagas/es/ficheros/gestion-tecnica-sistema/energy-data/publicaciones/boletin-estadistico-del-gas/Bolet%C3%ADn%20Estad%C3%ADstico_oct26.pdf#page=9",
+    "explicacion": "Algèria representava el 33,9% del subministrament acumulat; els EUA, el 32,2%. El rànquing mensual d’octubre era diferent."
+  },
+  "P-003641": {
+    "pregunta": "Què és el projecte H2Med, impulsat per Espanya, Portugal i França?",
+    "opciones": [
+      "Un corredor europeu d’hidrogen renovable",
+      "Un oleoducte per transportar petroli",
+      "Una línia ferroviària d’alta velocitat",
+      "Un programa de subvencions agràries"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2022/prsp09122022.aspx",
+    "explicacion": "La interconnexió inclou CelZa entre Portugal i Espanya i BarMar entre Barcelona i Marsella; actualitza la pregunta sobre el MidCat."
+  },
+  "P-003652": {
+    "pregunta": "Quin dia van quedar alliberats els peatges de l’AP-7, l’AP-2, la C-33 i la C-32 nord a Catalunya?",
+    "opciones": [
+      "1 de novembre de 2020",
+      "1 de setembre de 2022",
+      "1 de gener de 2023",
+      "1 de setembre de 2021"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://infotransit.blog.gencat.cat/2021/09/08/despres-dels-peatges-una-mobilitat-segura-i-sostenible/",
+    "explicacion": "El Servei Català de Trànsit confirma l’alliberament d’aquests trams el setembre de 2021."
+  },
+  "P-003750": {
+    "pregunta": "Quina gran economia presenta un ajust prolongat del sector immobiliari que debilita la demanda interna segons l’informe del FMI de febrer de 2026?",
+    "opciones": [
+      "Estats Units",
+      "Canadà",
+      "Xina",
+      "Regne Unit"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.imf.org/en/publications/cr/issues/2026/02/17/peoples-republic-of-china-2025-article-iv-consultation-press-release-staff-report-and-574028",
+    "explicacion": "El FMI destaca l’ajust immobiliari i els efectes sobre les finances dels governs locals xinesos."
+  },
+  "P-003763": {
+    "pregunta": "Quin vicepresident del consell d’administració de Telefónica i exdirector general del Grup BBVA va morir el desembre de 2024?",
+    "opciones": [
+      "Mario Conde",
+      "José Javier Echenique",
+      "César Alierta",
+      "José María Álvarez-Pallete"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.telefonica.com/es/sala-comunicacion/noticias/fallece-javier-echenique-vicepresidente-telefonica-siempre-memoria/",
+    "explicacion": "Telefónica va anunciar la mort de José Javier Echenique el 15 de desembre de 2024."
+  },
+  "P-004381": {
+    "pregunta": "Quantes localitats de Catalunya cobria l’acord d’oficines bancàries mòbils de CaixaBank i la Generalitat, segons l’anunci de 2024?",
+    "opciones": [
+      "458",
+      "345",
+      "211",
+      "174"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.caixabank.com/ca/actualitat/noticies/caixabank-i-la-generalitat-de-catalunya-incorporen-el-servei-doficines-mobils-a-99-localitats-de-catalunya-central-per-garantir-la-inclusio-financera",
+    "explicacion": "La xifra de 458 localitats correspon a l’acord anunciat, no a un recompte de 2026."
+  },
+  "P-004401": {
+    "pregunta": "Qui figura com a president de la Cambra de Comerç de Girona en el mandat 2023-2027, consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Jaume Guàrdia Pont",
+      "Enric Dotras Ruscalleda",
+      "Joan Josep Ribas de Pouplana",
+      "Jaume Fàbrega Vilà"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.cambragirona.cat/organs-de-govern-i-consultius/",
+    "explicacion": "La composició oficial del comitè executiu identifica Jaume Fàbrega com a president."
+  },
+  "P-004410": {
+    "pregunta": "Quin òrgan de la UE té previst debatre els dies 14 i 15 de desembre de 2026 les possibilitats de pesca al Mediterrani per a 2027?",
+    "opciones": [
+      "Banc Central Europeu",
+      "Tribunal de Comptes Europeu",
+      "Consell d’Agricultura i Pesca de la UE",
+      "Comitè Europeu de les Regions"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/",
+    "explicacion": "A 11 de desembre l’acord polític encara no s’havia adoptat; s’evita presentar un límit de dies de pesca futur com a aprovat."
+  },
+  "P-005426": {
+    "pregunta": "Quina taxa de reposició de personal establia la Llei de Pressupostos Generals de l’Estat de 2021 per a entitats locals amb el deute financer amortitzat al final de 2020?",
+    "opciones": [
+      "50%",
+      "110%",
+      "75%",
+      "100%"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-17339&p=20210915&tn=0",
+    "explicacion": "Disposició de l’exercici 2021; no s’ha de confondre amb el règim pressupostari vigent el 2026."
   }
 }
