@@ -10814,5 +10814,187 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.rtve.es/noticias/20241220/espana-concede-asilo-opositor-venezolano-edmundo-gonzalez/16381900.shtml",
     "explicacion": "El ministre espanyol d’Afers Exteriors va confirmar la concessió d’asil el 20 de desembre de 2024."
+  },
+  "P-000314": {
+    "pregunta": "Quin tribunal europeu va declarar inadmissible el juny de 2026 la demanda de diverses famílies contra l’aplicació del 25% de castellà en una escola de Canet de Mar?",
+    "opciones": [
+      "Tribunal Europeu de Drets Humans",
+      "Tribunal de Justícia de la Unió Europea",
+      "Tribunal Penal Internacional",
+      "Tribunal Internacional de Justícia"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://elpais.com/espana/catalunya/2026-06-18/estrasburgo-avala-el-25-del-castellano-en-escuelas-catalanas-es-una-region-bilingue.html",
+    "explicacion": "El TEDH va declarar inadmissible la demanda relativa al cas concret. Aquesta resolució no equival a imposar automàticament un percentatge a tots els centres catalans."
+  },
+  "P-001218": {
+    "pregunta": "A quin centre penitenciari havia estat traslladat Pablo Hasél des de la presó de Ponent, segons la seva entrevista del 9 de març de 2026?",
+    "opciones": [
+      "Puig de les Basses",
+      "Lledoners",
+      "Quatre Camins",
+      "Brians 1"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.vilaweb.cat/noticies/entrevista-pablo-hasel-cinc-anys-preso/",
+    "explicacion": "L’entrevista documenta el trasllat de Ponent a Lledoners; es pregunta per aquest fet datat, no per una ubicació futura."
+  },
+  "P-001701": {
+    "pregunta": "Quines obres de Francisco de Goya van ser objecte d’una protesta climàtica al Museu del Prado el novembre de 2022?",
+    "opciones": [
+      "Els afusellaments del 3 de maig i El dos de maig",
+      "La família de Carles IV i Saturn devorant el seu fill",
+      "La maja nua i La maja vestida",
+      "El quitasol i La gallina cega"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lasexta.com/noticias/cultura/activistas-que-pegaron-majas-investigadas-delito-patrimonio-artistico_202211076369494e24a04a0001c19aa5.html",
+    "explicacion": "El jutjat d’instrucció número 29 de Madrid va deixar en llibertat les quatre persones detingudes el 7 de novembre de 2022."
+  },
+  "P-001737": {
+    "pregunta": "Quin va ser el resultat de la sentència de l’Audiència Provincial de Madrid del maig de 2024 respecte del delicte de tràfic de drogues del qual s’acusava el ballarí Rafael Amargo?",
+    "opciones": [
+      "Condemna de nou anys de presó",
+      "Condemna de sis anys de presó",
+      "Suspensió indefinida del judici",
+      "Absolució"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20241003/tribunal-superior-madrid-avala-absolucion-del-bailaror-rafael-amargo-delito-trafico-drogas/16272304.shtml",
+    "explicacion": "El Tribunal Superior de Justícia de Madrid va confirmar l’absolució el 3 d’octubre de 2024. La petició inicial de pena de la Fiscalia no era una condemna."
+  },
+  "P-001750": {
+    "pregunta": "Què va resoldre el Tribunal Suprem en la STS 473/2024, de 18 de març, respecte del requisit d’estatura mínima per accedir a la policia local de la Comunitat Valenciana?",
+    "opciones": [
+      "Va avalar el requisit impugnat en considerar-lo justificat per les funcions policials",
+      "Va prohibir qualsevol requisit d’estatura en totes les policies espanyoles",
+      "Va imposar una estatura idèntica de 180 cm a tots els aspirants",
+      "Va declarar inconstitucional tot el decret valencià"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://derecholocal.es/fallo-judicial/es-discriminatoria-la-exigencia-de-una-estatura-minima-para-optar-a-un-puesto-de-policia-local",
+    "explicacion": "La STS 473/2024 (ECLI:ES:TS:2024:1575) desestima el recurs de cassació en aquest cas. No implica que qualsevol requisit d’estatura sigui vàlid en qualsevol convocatòria."
+  },
+  "P-003367": {
+    "pregunta": "Quin cos policial investigava la mort d’Isak Andic, fundador de Mango, segons les informacions publicades el 4 de desembre de 2026?",
+    "opciones": [
+      "Guàrdia Civil",
+      "Mossos d’Esquadra",
+      "Policia Nacional",
+      "Ertzaintza"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://elpais.com/espana/catalunya/2026-12-04/la-unidad-de-desaparecidos-de-los-mossos-se-une-a-la-investigacion-por-la-muerte-de-isak-andic.html",
+    "explicacion": "La investigació corresponia als Mossos d’Esquadra. Es reformula la pregunta per evitar presentar una persona investigada com a culpable."
+  },
+  "P-004177": {
+    "pregunta": "A quin país es va traslladar Joan Carles I l’agost de 2020, establint la seva residència a Abu Dhabi?",
+    "opciones": [
+      "Oman",
+      "Qatar",
+      "Emirats Àrabs Units",
+      "Bahrain"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20260920/juan-carlos-i-premio-memorias-ultimo-legado-siempre-pertenecere-espana/17232783.shtml",
+    "explicacion": "Abu Dhabi és la capital dels Emirats Àrabs Units, no un estat independent. La pregunta original confonia ciutat i país."
+  },
+  "P-004383": {
+    "pregunta": "Quin rang tenia el membre de la Guàrdia Civil Vázquez Aznárez quan va comparèixer el 10 de desembre de 2024 davant la comissió d’investigació del Senat que va abordar la condecoració de Víctor de Aldama?",
+    "opciones": [
+      "Capità de la Guàrdia Civil",
+      "Comandant de la Guàrdia Civil",
+      "Tinent coronel de la Guàrdia Civil",
+      "Coronel de la Guàrdia Civil"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DS_C_15_261.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+    "explicacion": "El Diari de Sessions del Senat identifica el compareixent pel cognom Vázquez Aznárez i el rang de coronel. Es pregunta pel rang documentat, no per l’autoria exacta de la proposta."
+  },
+  "P-004388": {
+    "pregunta": "De quin municipi gallec era alcalde Gonzalo Pérez Jácome quan va anunciar el desembre de 2024 la substitució de les rodes de premsa per compareixences sense preguntes de periodistes?",
+    "opciones": [
+      "Ourense",
+      "Vigo",
+      "Pontevedra",
+      "Lugo"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20241204/alcalde-ourense-susituye-ruedas-prensa-evitar-preguntas-prensa/16359124.shtml",
+    "explicacion": "L’alcalde d’Ourense va anunciar el canvi de format de comunicació municipal el desembre de 2024."
+  },
+  "P-004398": {
+    "pregunta": "Quin primer ministre francès va veure prosperar una moció de censura contra el seu govern el 4 de desembre de 2024?",
+    "opciones": [
+      "Gabriel Attal",
+      "Michel Barnier",
+      "Jean Castex",
+      "François Bayrou"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://lcp.fr/programmes/la-seance-est-ouverte/motions-de-censure-la-chute-du-gouvernement-barnier-04122024",
+    "explicacion": "L’Assemblea Nacional va aprovar la moció presentada pel Nou Front Popular. Es substitueix una valoració política subjectiva per un fet institucional verificable."
+  },
+  "P-004524": {
+    "pregunta": "Quin exministre d’Hisenda del Govern espanyol va fundar el despatx Equipo Económico, objecte d’una investigació judicial coneguda públicament el juliol de 2025?",
+    "opciones": [
+      "Pedro Solbes",
+      "Miguel Boyer",
+      "Cristóbal Montoro",
+      "Luis de Guindos"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20250723/cristobal-montoro-caso-testaferros-empresas-pantalla/16674441.shtml",
+    "explicacion": "Cristóbal Montoro va fundar Equipo Económico. Una investigació judicial no acredita per si sola la comissió d’un delicte."
+  },
+  "P-004530": {
+    "pregunta": "Quina magistrada va instruir la causa relativa a David Sánchez i va proposar que fos jutjat, segons la informació d’EFE del 28 de setembre de 2026?",
+    "opciones": [
+      "Silvia Fernández",
+      "Carmen Lamela",
+      "Pilar de Lara",
+      "Beatriz Biedma"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/portada-espana/2026-09-28/jueza-david-sanchez-caso-leire/",
+    "explicacion": "EFE identifica Beatriz Biedma com la jutgessa que va investigar la causa. No es pressuposa el resultat del procediment penal."
+  },
+  "P-005423": {
+    "pregunta": "Per quin motiu jurídic va absoldre l’Audiència Nacional tres acusats en la causa relativa a l’atemptat de Galdakao de 1990, segons la resolució publicada el 2020?",
+    "opciones": [
+      "Prescripció dels fets",
+      "Caducitat del procediment administratiu",
+      "Aplicació d’un indult general",
+      "Manca de competència territorial"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1204284",
+    "explicacion": "La Sala Penal va apreciar la prescripció dels fets. Es pregunta per la causa jurídica de l’absolució sense reproduir detalls operatius de l’atemptat."
+  },
+  "P-005666": {
+    "pregunta": "En quin país africà es va decretar el 21 d’octubre de 2022 la suspensió temporal de l’activitat de set partits de l’oposició?",
+    "opciones": [
+      "Libèria",
+      "Txad",
+      "Guinea Bissau",
+      "Gàmbia"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/chad/",
+    "explicacion": "L’informe de drets humans de 2022 documenta la suspensió de l’activitat de set partits al Txad durant tres mesos, sota la presidència de transició de Mahamat Idriss Déby."
   }
 }
