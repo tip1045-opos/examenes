@@ -8474,5 +8474,538 @@
     "fecha": "2026-12-11",
     "fuente": "https://web.gencat.cat/ca/generalitat/accio-govern/pressupostos/actuals",
     "explicacion": "El Parlament va aprovar els pressupostos el 2 de juliol de 2026."
+  },
+  "P-001905": {
+    "pregunta": "Quina durada inicial tenia la treva humanitària entre Israel i Hamàs que va entrar en vigor el 24 de novembre de 2023?",
+    "opciones": [
+      "5 dies",
+      "4 dies",
+      "2 dies",
+      "3 dies"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20231124/guerra-israel-hamas-franja-gaza-acuerdo-tregua-rehenes-presos/2461544.shtml",
+    "explicacion": "L’acord inicial era de quatre dies; posteriorment es va prorrogar."
+  },
+  "P-001910": {
+    "pregunta": "Quin salari mínim interprofessional mensual brut, en catorze pagues, va fixar el Reial decret 126/2026?",
+    "opciones": [
+      "1.221 €",
+      "1.112,40 €",
+      "1.184 €",
+      "1.300 €"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815",
+    "explicacion": "La norma fixa l’SMI de 2026 en 1.221 euros mensuals, amb efectes des de l’1 de gener."
+  },
+  "P-001992": {
+    "pregunta": "Quin organisme internacional va emetre un comunicat sobre els incidents de La Vuelta ciclista a Espanya de setembre de 2025?",
+    "opciones": [
+      "UEFA",
+      "FIFA",
+      "UNESCO",
+      "Unió Ciclista Internacional (UCI)"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uci.org/pressrelease/uci-statement-concerning-la-vuelta-ciclista-a-espana-2025/sg0nB3573AbWtW5P8JVAw",
+    "explicacion": "La UCI és la federació internacional de ciclisme."
+  },
+  "P-001999": {
+    "pregunta": "Com es deia l’activista conservador nord-americà assassinat a Utah el setembre de 2025?",
+    "opciones": [
+      "J. D. Vance",
+      "Elon Musk",
+      "Charlie Kirk",
+      "Ben Shapiro"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.reuters.com/world/us/police-find-rifle-they-search-killer-conservative-activist-charlie-kirk-utah-2025-09-11/",
+    "explicacion": "L’assassinat va provocar un debat públic sobre la violència política als Estats Units."
+  },
+  "P-002004": {
+    "pregunta": "Quin presentador nord-americà va ser suspès temporalment per ABC i reincorporat el setembre de 2025?",
+    "opciones": [
+      "Jimmy Fallon",
+      "Jimmy Kimmel",
+      "Stephen Colbert",
+      "Jon Stewart"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://apnews.com/article/94b79634a19b2c4ce70a2b4195ef1175",
+    "explicacion": "ABC va anunciar la reincorporació de Jimmy Kimmel després de la suspensió."
+  },
+  "P-002010": {
+    "pregunta": "Quina dirigent de Barcelona en Comú va anunciar el setembre de 2025 que deixava la política institucional?",
+    "opciones": [
+      "Janet Sanz",
+      "Ada Colau",
+      "Sílvia Orriols",
+      "Sílvia Paneque"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/cataluna/2025-09-22/lider-barcelona-en-comu-janet-sanz-deja-politica/",
+    "explicacion": "Janet Sanz presidia el grup municipal de Barcelona en Comú quan va fer l’anunci."
+  },
+  "P-002015": {
+    "pregunta": "Quin jugador de l’Athletic Club va reincorporar-se a l’entrenament de la selecció espanyola abans dels vuitens de final del Mundial de 2026 contra Portugal?",
+    "opciones": [
+      "Pedri",
+      "Kylian Mbappé",
+      "Lamine Yamal",
+      "Nico Williams"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.mundodeportivo.com/seleccion-espanola/20260705/1004203161/nico-williams-une-grupo-enfrentarse-portugal.html",
+    "explicacion": "Nico Williams va tornar a entrenar amb el grup el 5 de juliol de 2026."
+  },
+  "P-002100": {
+    "pregunta": "Quin mar mediterrani acumulava temperatures superficials rècord des de l’abril de 2026, segons la informació publicada per El País el 10 de juliol?",
+    "opciones": [
+      "Mar Cantàbric",
+      "Mar del Nord",
+      "Mar Balear",
+      "Mar Bàltic"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://elpais.com/clima-y-medio-ambiente/2026-07-10/el-mediterraneo-arde-el-mar-balear-acumula-niveles-de-calor-record-desde-abril.html",
+    "explicacion": "L’episodi d’escalfament marí afectava especialment el mar Balear."
+  },
+  "P-002116": {
+    "pregunta": "Quin dia es va celebrar la Nit dels Museus a Catalunya l’any 2026?",
+    "opciones": [
+      "18 de maig",
+      "16 de maig",
+      "8 de març",
+      "1 de maig"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260508026/dia-internacional-dels-museus-dim",
+    "explicacion": "La Nit dels Museus va tenir lloc el 16 de maig; el Dia Internacional dels Museus se celebra cada 18 de maig."
+  },
+  "P-002135": {
+    "pregunta": "Quina futbolista va rebre la distinció cívica Per Mollet corresponent a 2021?",
+    "opciones": [
+      "Alexia Putellas Segura",
+      "Aitana Bonmatí",
+      "Jenni Hermoso",
+      "Mariona Caldentey"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.molletvalles.cat/ca/actualitat/noticies/4671",
+    "explicacion": "El ple municipal de Mollet va aprovar per unanimitat la distinció a Alexia Putellas."
+  },
+  "P-002137": {
+    "pregunta": "Quins estats van protagonitzar el conflicte armat iniciat el febrer de 2026 amb els atacs contra l’Iran?",
+    "opciones": [
+      "Rússia, Ucraïna i Polònia",
+      "Índia, Pakistan i Xina",
+      "Turquia, Grècia i Xipre",
+      "Estats Units, Israel i Iran"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/mundo/2026-02-28/iran-ataque-eeuu-israel-muertos-lider-supremo-ali-jamenei/",
+    "explicacion": "Es delimita el conflicte interestatal de 2026, en comptes de referir-se genèricament a totes les guerres de l’Orient Mitjà."
+  },
+  "P-002570": {
+    "pregunta": "Quines organitzacions defensen i promouen els interessos laborals de les persones treballadores, segons la Llei orgànica 11/1985?",
+    "opciones": [
+      "Les cambres de comerç",
+      "Els ajuntaments",
+      "Els sindicats",
+      "Les associacions empresarials"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-16660",
+    "explicacion": "La Llei orgànica de llibertat sindical regula la representació i l’activitat sindical."
+  },
+  "P-002575": {
+    "pregunta": "Quines reivindicacions van confluir en la manifestació celebrada a Barcelona el 21 de novembre de 2026?",
+    "opciones": [
+      "Supressió de l’ensenyament obligatori",
+      "Defensa de l’educació pública i del dret a l’habitatge",
+      "Augment de les taxes aeroportuàries",
+      "Eliminació del transport públic"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/catalunya/noticies/20261121/manifestacio-barcelona-habitatge-educacio-publica/17324668.shtml",
+    "explicacion": "La marxa va aplegar reivindicacions educatives i del moviment per l’habitatge."
+  },
+  "P-002576": {
+    "pregunta": "Quina conseqüència del canvi climàtic preocupava més la població catalana segons l’enquesta del CEO publicada el 3 de desembre de 2026?",
+    "opciones": [
+      "La calor extrema",
+      "La contaminació acústica",
+      "La desforestació",
+      "L’empitjorament de la qualitat de l’aire"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.diaripublic.cat/medi-ambient/tres-cada-quatre-catalans-prioritza-lluita-canvi-climatic-creixement-economic.html",
+    "explicacion": "Les onades de calor i les temperatures extremes destacaven com la conseqüència que més preocupava."
+  },
+  "P-002586": {
+    "pregunta": "Quina activitat professional va exercir Leire Díez, exmilitant del PSOE, segons la documentació comunicada pel partit el desembre de 2025?",
+    "opciones": [
+      "Esportista professional",
+      "Actriu",
+      "Magistrada",
+      "Periodista"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20251231/psoe-leire-diez-trabajos-periodista-juez/16879197.shtml",
+    "explicacion": "El PSOE va reconèixer que havia abonat serveis periodístics el 2017; aquesta dada no pressuposa culpabilitat penal."
+  },
+  "P-002592": {
+    "pregunta": "Quina jutgessa va instruir la causa relativa a David Sánchez i va ser admesa com a acusació particular en el cas Leire Díez el setembre de 2026?",
+    "opciones": [
+      "Silvia Fernández",
+      "Inmaculada Montalbán",
+      "Beatriz Biedma",
+      "María Luisa Segoviano"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/portada-espana/2026-09-28/jueza-david-sanchez-caso-leire/",
+    "explicacion": "EFE identifica Beatriz Biedma com la jutgessa que va investigar David Sánchez. Es manté la presumpció d’innocència."
+  },
+  "P-003224": {
+    "pregunta": "Quins vehicles inclou la categoria opcional B1 prevista a la Directiva (UE) 2025/2205 sobre permisos de conducció?",
+    "opciones": [
+      "Motocicletes de qualsevol cilindrada",
+      "Quadricicles pesants",
+      "Autobusos de més de vuit places",
+      "Camions de més de 7.500 kg"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2025-81638",
+    "explicacion": "Els articles 6 i 7 estableixen la categoria B1 i una edat mínima general de setze anys; és opcional per als estats i no implica que ja s’expedeixi a Espanya."
+  },
+  "P-003231": {
+    "pregunta": "Quines dues autopistes catalanes van ser objecte d’un acord de millora de la seguretat i la connectivitat entre l’Estat i la Generalitat el 12 de novembre de 2026?",
+    "opciones": [
+      "AP-7 i AP-2",
+      "C-25 i C-16",
+      "C-32 i C-33",
+      "A-2 i C-17"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://mptmd.gob.es/portal/prensa/notas/2026/11/20261112",
+    "explicacion": "La Comissió Bilateral Estat-Generalitat va acordar reforçar la cooperació en aquestes dues autopistes."
+  },
+  "P-005981": {
+    "pregunta": "Amb quin sobrenom professional és coneguda la creadora de contingut de moda Aida Domènech?",
+    "opciones": [
+      "La Vecina Rubia",
+      "Lovely Pepa",
+      "Laura Escanes",
+      "Dulceida"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/play/noticias/20250621/lineas-rojas-dulceida/16621994.shtml",
+    "explicacion": "Aida Domènech va començar amb un blog de moda i es va convertir en creadora de contingut."
+  },
+  "P-005987": {
+    "pregunta": "Quina sèrie espanyola creada per Álex Pina presenta personatges amb noms en clau com Tòquio, Berlín i Nairobi?",
+    "opciones": [
+      "Dark",
+      "La casa de las flores",
+      "La casa de papel",
+      "Arenas movedizas"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.netflix.com/tudum/articles/money-heist-cast-names-cities-meaning",
+    "explicacion": "Els noms de diverses ciutats identifiquen els personatges de la sèrie."
+  },
+  "P-005994": {
+    "pregunta": "Quin epidemiòleg era identificat com a director del CCAES del Ministeri de Sanitat l’octubre de 2026?",
+    "opciones": [
+      "Oriol Mitjà",
+      "Fernando Simón",
+      "Antoni Trilla",
+      "Inmaculada Casas"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://cadenaser.com/andalucia/2026/10/07/el-famoso-epidemiologo-fernando-simon-ofrece-una-ponencia-este-jueves-en-jaen-radio-jaen/",
+    "explicacion": "La informació del 7 d’octubre identifica Fernando Simón com a director del Centre de Coordinació d’Alertes i Emergències Sanitàries."
+  },
+  "P-006005": {
+    "pregunta": "Quin grup turístic britànic va entrar en procediment d’insolvència el 23 de setembre de 2019?",
+    "opciones": [
+      "Thomas Cook",
+      "Wizz Air",
+      "easyJet",
+      "British Airways"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/rdl/2019/10/11/12",
+    "explicacion": "El Reial decret llei 12/2019 fixa el 23 de setembre com a data de la sol·licitud d’insolvència, corregint el dia indicat a l’examen."
+  },
+  "P-006137": {
+    "pregunta": "Quin monestir català va commemorar el mil·lenari de la seva fundació per l’abat Oliba el 2025?",
+    "opciones": [
+      "Poblet",
+      "Sant Pere de Rodes",
+      "Santes Creus",
+      "Montserrat"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://interior.gencat.cat/ca/actualitat/bombers-pel-millenari-de-montserrat/",
+    "explicacion": "La fundació del monestir de Montserrat es data tradicionalment l’any 1025."
+  },
+  "P-006139": {
+    "pregunta": "Quin empresari tecnològic va anunciar el maig de 2025 que deixava la seva tasca al Departament d’Eficiència Governamental (DOGE) dels Estats Units?",
+    "opciones": [
+      "Jeff Bezos",
+      "Mark Zuckerberg",
+      "Elon Musk",
+      "Tim Cook"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20250529/elon-musk-deja-casa-blanca-gracias-por-oportunidad-reducir-gasto-despilfarrador/16601244.shtml",
+    "explicacion": "La pregunta situa la seva participació al Govern de Trump en el període corresponent i no el presenta com a membre actual."
+  },
+  "P-006212": {
+    "pregunta": "Com s’anomena la residència per a gent gran de Mollerussa que va començar a funcionar a principis de 2026?",
+    "opciones": [
+      "Jardins Duch",
+      "Jardins Castelló",
+      "Jardins Vilanova",
+      "Jardins Castillo"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.mollerussa.cat/la-corporacio-municipal-visita-la-nova-residencia-jardins-castello-que-ja-funciona-amb-24-residents/",
+    "explicacion": "L’Ajuntament va visitar la residència el 25 de febrer de 2026. Es concreta el municipi absent de l’enunciat original."
+  },
+  "P-006302": {
+    "pregunta": "A quin grup d’aliments pertany el codony?",
+    "opciones": [
+      "Fruita",
+      "Llegum",
+      "Cereal",
+      "Tubercle"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://almenar.cat/municipi/turisme/el-parc-magic/les-zones-del-parc/lera-del-roll/el-codonyer-i-el-codony",
+    "explicacion": "El codony és el fruit del codonyer. És coneixement estable, no un fet d’actualitat."
+  },
+  "P-006312": {
+    "pregunta": "Quina malaltia neurodegenerativa és objecte del tractament amb lecanemab (Leqembi), autoritzat a la UE per a determinats pacients?",
+    "opciones": [
+      "Malaltia de Parkinson",
+      "Esclerosi lateral amiotròfica",
+      "Malaltia de Huntington",
+      "Malaltia d’Alzheimer"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ema.europa.eu/en/medicines/human/EPAR/leqembi",
+    "explicacion": "L’autorització es limita a pacients amb determinades característiques i fases inicials d’Alzheimer; no és una cura universal."
+  },
+  "P-006381": {
+    "pregunta": "Quina mobilització laboral general va tenir lloc a Catalunya l’11 de novembre de 2026, amb reivindicacions de salaris, habitatge i serveis públics?",
+    "opciones": [
+      "Vaga exclusiva de pilots d’avió",
+      "Vaga exclusiva de pescadors",
+      "Vaga general de l’11N",
+      "Aturada exclusiva del comerç turístic"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/catalunya/noticies/20261110/tot-has-saber-vaga-general-l11n/17307695.shtml",
+    "explicacion": "La convocatòria incloïa diversos sectors i reivindicacions socials."
+  },
+  "P-006395": {
+    "pregunta": "Quin és el procediment operatiu dels Agents Rurals per adaptar les actuacions de vigilància i prevenció al perill d’incendi forestal?",
+    "opciones": [
+      "Pla INUNCAT",
+      "Pla Alfa",
+      "Pla NEUCAT",
+      "Pla SISMICAT"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://interior.gencat.cat/es/arees_dactuacio/agents-rurals/pla-alfa/",
+    "explicacion": "El Pla Alfa defineix les actuacions dels Agents Rurals en funció del risc d’incendi, complementàriament a l’INFOCAT."
+  },
+  "P-006400": {
+    "pregunta": "Quins aeroports d’interès general de Catalunya estan inclosos en l’acord de cooperació aeroportuària Estat-Generalitat del 12 de novembre de 2026?",
+    "opciones": [
+      "Barcelona-El Prat, Girona-Costa Brava, Reus i Sabadell",
+      "Barcelona-El Prat, Girona-Costa Brava, Reus i Lleida-Alguaire",
+      "Barcelona-El Prat i Lleida-Alguaire exclusivament",
+      "Girona-Costa Brava i Reus exclusivament"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://es.ara.cat/sociedad/movilidad/generalitat-acuerdan-cataluna-tenga-voz-gestion-aeropuertos_1_5908363.html",
+    "explicacion": "L’Òrgan Bilateral Aeroportuari reforça la participació de la Generalitat en les decisions estratègiques dels quatre aeroports d’interès general; no suposa un traspàs de competències."
+  },
+  "P-006402": {
+    "pregunta": "En quin estat dels Estats Units va ser assassinat l’activista polític Charlie Kirk el setembre de 2025?",
+    "opciones": [
+      "Califòrnia",
+      "Nova York",
+      "Florida",
+      "Utah"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.reuters.com/world/us/police-find-rifle-they-search-killer-conservative-activist-charlie-kirk-utah-2025-09-11/",
+    "explicacion": "El fet va succeir a Utah i va suscitar un debat sobre la violència política."
+  },
+  "P-006411": {
+    "pregunta": "Quin municipi de la Regió de Múrcia va viure disturbis racistes el juliol de 2025 arran de l’agressió a un veí?",
+    "opciones": [
+      "Valdepeñas",
+      "Marbella",
+      "Torre-Pacheco",
+      "Mèrida"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20250713/claves-incidentes-torre-pacheco/16662548.shtml",
+    "explicacion": "Els disturbis i els missatges d’odi van donar lloc a actuacions policials i judicials. Es reformula sense atribuir responsabilitat col·lectiva a cap comunitat."
+  },
+  "P-006412": {
+    "pregunta": "Quina novetat es va introduir al Ball Cerdà de la Seu d’Urgell durant la festa major de 2025?",
+    "opciones": [
+      "La suspensió de la dansa",
+      "La participació de parelles del mateix sexe",
+      "La conversió en un ball exclusiu de Carnaval",
+      "La prohibició de participar-hi menors d’edat"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/el-ball-cerda-sobre-a-parelles-del-mateix-sexe-ens-hem-sentit-jutjades-per-lopinio-publica/noticia/3367711/",
+    "explicacion": "Per primera vegada hi van participar parelles formades per persones del mateix sexe."
+  },
+  "P-006505": {
+    "pregunta": "Quin superheroi interpreta Anthony Mackie a la pel·lícula de Marvel Brave New World, estrenada el febrer de 2025?",
+    "opciones": [
+      "Capità Amèrica",
+      "Thor",
+      "Hulk",
+      "Iron Man"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.disney.es/peliculas/capitan-america-brave-new-world",
+    "explicacion": "Anthony Mackie interpreta Sam Wilson, que assumeix el paper de Capità Amèrica."
+  },
+  "P-006544": {
+    "pregunta": "Quin il·lusionista català va portar el seu espectacle a Broadway l’estiu de 2023?",
+    "opciones": [
+      "Mag Lari",
+      "Màgic Andreu",
+      "Pere Rafart",
+      "El Mago Pop"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://gsmsa.es/casestudies/magopop/",
+    "explicacion": "El projecte internacional de Mago Pop va incloure actuacions a Broadway i Branson."
+  },
+  "P-006631": {
+    "pregunta": "Quin percentatge aproximat de capacitat tenien els embassaments de les conques internes de Catalunya el 30 de novembre de 2026, segons les dades recopilades per Infoagua?",
+    "opciones": [
+      "35%",
+      "15%",
+      "78%",
+      "100%"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://infoagua.es/cuencas-internas-cataluna/",
+    "explicacion": "La xifra publicada per a aquesta data és del 78,4%; no es confon amb el conjunt de conques de Catalunya."
+  },
+  "P-006638": {
+    "pregunta": "En quin mes es va celebrar la Festa Major de la Colònia Güell de Santa Coloma de Cervelló el 2026?",
+    "opciones": [
+      "Juliol",
+      "Juny",
+      "Agost",
+      "Setembre"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.santacolomadecervello.cat/festa-major-de-la-colonia-guell/programa-de-festa-major-colonia-guell/",
+    "explicacion": "El programa municipal inclou activitats el dissabte 6 de juny de 2026."
+  },
+  "P-006682": {
+    "pregunta": "Quin papa va fer un viatge apostòlic a Espanya del 6 al 12 de juny de 2026?",
+    "opciones": [
+      "Lleó XIV",
+      "Francesc",
+      "Benet XVI",
+      "Joan Pau II"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.vatican.va/content/leo-xiv/es/travels/2026/documents/spagna-6-12giugno2026.html",
+    "explicacion": "El programa oficial del Vaticà situa el viatge de Lleó XIV entre el 6 i el 12 de juny."
+  },
+  "P-006687": {
+    "pregunta": "Quin conflicte geopolític va condicionar les perspectives econòmiques mundials publicades pel FMI a l’abril de 2026?",
+    "opciones": [
+      "Una guerra entre Espanya i Portugal",
+      "Una guerra entre el Canadà i Mèxic",
+      "Un conflicte armat entre Noruega i Suècia",
+      "La guerra a l’Orient Mitjà relacionada amb l’Iran"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.imf.org/en/publications/weo/issues/2026/04/14/world-economic-outlook-april-2026/",
+    "explicacion": "L’informe Global Economy in the Shadow of War analitza els efectes econòmics del conflicte."
+  },
+  "P-006690": {
+    "pregunta": "Quin percentatge aproximat dels enquestats considerava que Barcelona havia arribat al límit de la seva capacitat turística, segons l’enquesta publicada el febrer de 2026?",
+    "opciones": [
+      "25,5%",
+      "42,0%",
+      "76,7%",
+      "12,3%"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.elnacional.cat/es/barcelona/masificacion-turistica-en-barcelona-767-ciudadanos-cree-se-ha-llegado-limite_1548221_102.html",
+    "explicacion": "La dada reflecteix la percepció ciutadana de la massificació turística, no una mesura física de capacitat."
+  },
+  "P-006691": {
+    "pregunta": "Quin problema estructural del mercat de l’habitatge espanyol identifica el Pla Estatal d’Habitatge 2026-2030?",
+    "opciones": [
+      "Excés generalitzat d’habitatge disponible",
+      "Oferta insuficient i dificultats creixents d’accés",
+      "Desaparició de la demanda residencial",
+      "Caiguda sostinguda dels preus a tot el territori"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-8872",
+    "explicacion": "El Reial decret 326/2026 regula el Pla Estatal d’Habitatge 2026-2030 i identifica el desequilibri estructural de l’oferta."
   }
 }
