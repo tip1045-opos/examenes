@@ -11919,5 +11919,629 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.president.gov.ua/en/news/promova-prezidenta-ukrayini-volodimira-zelenskogo-pered-kong-73609",
     "explicacion": "Zelenski era el president d’Ucraïna i va recordar la data en el seu discurs al Congrés dels EUA."
+  },
+  "P-001299": {
+    "pregunta": "Quin producte d’Apple va superar els tres mil milions d’unitats venudes acumulades el juliol de 2025?",
+    "opciones": [
+      "iPhone",
+      "iPad",
+      "Apple Watch",
+      "MacBook"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://techcrunch.com/2025/07/31/apple-has-now-sold-three-billion-iphones/",
+    "explicacion": "Tim Cook va anunciar aquesta fita de l’iPhone, comercialitzat des de 2007. No hi ha una classificació universal del producte més venut."
+  },
+  "P-001320": {
+    "pregunta": "Quina agència federal nord-americana va investigar l’intent d’assassinat de Donald Trump a Pennsilvània el 2024?",
+    "opciones": [
+      "NASA",
+      "FBI",
+      "NOAA",
+      "Federal Reserve"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fbi.gov/news/press-releases/update-on-the-fbi-investigation-of-the-attempted-assassination-of-former-president-donald-trump",
+    "explicacion": "L’FBI va assumir la investigació penal federal."
+  },
+  "P-001366": {
+    "pregunta": "Quina antiga presó federal va proposar reobrir Donald Trump el maig de 2025?",
+    "opciones": [
+      "Sing Sing",
+      "San Quentin",
+      "Alcatraz",
+      "Rikers Island"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.reuters.com/world/us/trump-directs-bureau-prisons-reopen-alcatraz-2025-05-04/",
+    "explicacion": "La proposta es referia a Alcatraz, tancada com a presó federal el 1963; no implica que s’hagi reobert."
+  },
+  "P-001401": {
+    "pregunta": "Quina agència va efectuar l’escorcoll de Mar-a-Lago relacionat amb documents governamentals el 2022?",
+    "opciones": [
+      "CIA",
+      "NASA",
+      "Secret Service",
+      "FBI"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.factcheck.org/2024/05/trump-allies-misrepresent-fbi-order-on-document-search-at-mar-a-lago/",
+    "explicacion": "L’escorcoll formava part d’una investigació federal sobre documents."
+  },
+  "P-001691": {
+    "pregunta": "Quin escriptor noruec és l’autor de la novel·la El món de Sofia?",
+    "opciones": [
+      "Jostein Gaarder",
+      "Jo Nesbø",
+      "Henrik Ibsen",
+      "Karl Ove Knausgård"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://academic.macmillan.com/academictrade/9781250860491/sophiesworld/",
+    "explicacion": "La novel·la de Gaarder introdueix el lector a la història de la filosofia."
+  },
+  "P-001694": {
+    "pregunta": "Quina tecnologia de propulsió utilitza el Toyota Mirai de l’any model 2027, presentat el desembre de 2026?",
+    "opciones": [
+      "Motor dièsel convencional",
+      "Pila de combustible d’hidrogen",
+      "Motor de gasolina sense electrificació",
+      "Motor de gas natural comprimit"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://pressroom.toyota.com/2027-toyota-mirai-hydrogen-innovation-meets-refined-performance/",
+    "explicacion": "El Mirai utilitza una pila de combustible que genera electricitat a partir de l’hidrogen; no es pressuposa una autonomia de 2.000 km."
+  },
+  "P-001730": {
+    "pregunta": "Quina comissió del Congrés va rebre una sol·licitud de compareixença sobre la violència vicària després dels fets del Prat de Llobregat d’abril de 2024?",
+    "opciones": [
+      "Comissió d’Hisenda",
+      "Comissió de Defensa",
+      "Comissió de seguiment del Pacte d’Estat en matèria de violència de gènere",
+      "Comissió d’Agricultura"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.congreso.es/es/iniciativas-organo?_iniciativas_id=213%2F000296&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+    "explicacion": "La iniciativa parlamentària demanava informació sobre l’augment de la violència vicària i les mesures de resposta."
+  },
+  "P-001736": {
+    "pregunta": "Quines localitats uneix el Ral·li Internacional de Cotxes d’Època que va celebrar la 68a edició el 2026?",
+    "opciones": [
+      "Barcelona i Vic",
+      "Barcelona i Tarragona",
+      "Barcelona i Girona",
+      "Barcelona i Sitges"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rallybarcelonasitges.com/68-edicio-2026/",
+    "explicacion": "La 68a edició correspon al 2026."
+  },
+  "P-001786": {
+    "pregunta": "Quin projecte d’intercanvi cultural d’una biblioteca de Barcelona es va veure afectat el març de 2025 per l’amenaça de retirada de finançament dels EUA?",
+    "opciones": [
+      "American Space Barcelona",
+      "Erasmus+",
+      "Europa Creativa",
+      "Interreg"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://elpais.com/espana/catalunya/2025-03-25/las-politicas-de-donald-trump-impactan-contra-una-biblioteca-de-barcelona.html",
+    "explicacion": "El programa es desenvolupava a la biblioteca Ignasi Iglésias-Can Fabra de Sant Andreu."
+  },
+  "P-003735": {
+    "pregunta": "A quin institut pertany el Centre de Preparació, Resposta, Recuperació i Resiliència que va participar en un diàleg sobre inundacions el 2025?",
+    "opciones": [
+      "Institut d’Estudis Catalans",
+      "ISGlobal",
+      "Institut Cartogràfic i Geològic de Catalunya",
+      "Institut Català d’Oncologia"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://palaumacaya.fundacionlacaixa.org/es/p/comunidad-reconstruccion-y-resiliencia",
+    "explicacion": "El programa del diàleg identifica Elizabeth Diago com a coordinadora del centre d’ISGlobal."
+  },
+  "P-003747": {
+    "pregunta": "Quina banda britànica va publicar l’àlbum Hackney Diamonds el 2023?",
+    "opciones": [
+      "Metallica",
+      "Led Zeppelin",
+      "The Rolling Stones",
+      "AC/DC"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.bmg.com/news/The-Rolling-Stones-release-highly-anticipated-studio-album-Hackney-Diamonds",
+    "explicacion": "BMG identifica l’àlbum d’estudi amb The Rolling Stones."
+  },
+  "P-003764": {
+    "pregunta": "Quina novel·la d’Arturo Pérez-Reverte es va publicar el 20 d’octubre de 2026?",
+    "opciones": [
+      "El problema final",
+      "El italiano",
+      "La isla de la mujer dormida",
+      "La hipótesis más peligrosa"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://cadenaser.com/nacional/2026/11/02/arturo-perez-reverte-escritor-la-indiferencia-es-la-forma-mas-eficaz-de-soportar-el-dolor-cadena-ser/",
+    "explicacion": "La nova novel·la es va publicar a l’octubre de 2026 i tracta d’un viatge pel Mediterrani."
+  },
+  "P-003947": {
+    "pregunta": "Quin dirigent estudiantil del Moviment del 22 de Març va esdevenir una figura destacada del Maig francès de 1968?",
+    "opciones": [
+      "Daniel Cohn-Bendit",
+      "Honoré de Balzac",
+      "Gérard Depardieu",
+      "Emmanuel Macron"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.charles-de-gaulle.org/lhomme/biographies/daniel-cohn-bendit/",
+    "explicacion": "Cohn-Bendit va ser un dels dirigents del moviment estudiantil, no l’únic protagonista de les mobilitzacions."
+  },
+  "P-003962": {
+    "pregunta": "Quin municipi va ser designat Capital de la Cultura Catalana 2025?",
+    "opciones": [
+      "Manresa",
+      "Salou",
+      "Sabadell",
+      "Vic"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.salou.cat/es/noticies/firma-del-acuerdo-que-oficializa-a-salou-como-capital-de-la-cultura-catalana-2025",
+    "explicacion": "Salou va rebre el títol per al 2025, després de Sabadell."
+  },
+  "P-004143": {
+    "pregunta": "Quin artista va publicar Tití Me Preguntó dins l’àlbum Un Verano Sin Ti el 2022?",
+    "opciones": [
+      "Ozuna",
+      "Chimbala",
+      "Bad Bunny",
+      "Manuel Turizo"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://music.apple.com/us/album/tit%C3%AD-me-pregunt%C3%B3/1622045624",
+    "explicacion": "La cançó forma part del disc de Bad Bunny. No cal reproduir-ne la lletra."
+  },
+  "P-004182": {
+    "pregunta": "Quin d’aquests títols forma part de l’àlbum Un Verano Sin Ti de Bad Bunny del 2022?",
+    "opciones": [
+      "Despacito",
+      "TQG",
+      "Coti x Coti",
+      "Moscow Mule"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://open.spotify.com/embed/album/3RQQmkQEvNCY4prGKE6oc5",
+    "explicacion": "Moscow Mule és una de les peces de l’àlbum."
+  },
+  "P-004830": {
+    "pregunta": "A quina ciutat de la Segarra se celebra la festa popular de l’Aquelarre, celebrada també l’agost de 2026?",
+    "opciones": [
+      "Cervera",
+      "Tàrrega",
+      "Lleida",
+      "Figueres"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.aquelarre.cat/",
+    "explicacion": "L’Aquelarre és una festa de foc i cultura popular de Cervera."
+  },
+  "P-005141": {
+    "pregunta": "En quines províncies es va desenvolupar l’operació contra el narcotràfic anunciada pel Ministeri de l’Interior en relació amb els fets d’Isla Mayor?",
+    "opciones": [
+      "Còrdova i Jaén",
+      "Sevilla i Màlaga",
+      "Almeria i Granada",
+      "Cadis i Huelva"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.interior.gob.es/opencms/eu/detalle/articulo/La-Policia-Nacional-detiene-a-los-presuntos-autores-del-tiroteo-contra-agentes-en-Isla-Mayor/",
+    "explicacion": "El comunicat oficial identifica Sevilla i Màlaga com les províncies de l’operació."
+  },
+  "P-005208": {
+    "pregunta": "Qui va succeir Elisabet II com a monarca del Regne Unit el setembre de 2022?",
+    "opciones": [
+      "Guillem V",
+      "Jordi VII",
+      "Carles III",
+      "Enric IX"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://news.sky.com/story/queen-elizabeth-ii-has-died-aged-96-buckingham-palace-announces-12692823",
+    "explicacion": "Carles III va succeir la seva mare Elisabet II."
+  },
+  "P-005236": {
+    "pregunta": "Quina candidatura va obtenir onze regidors a Maçanet de la Selva a les eleccions municipals de 2023?",
+    "opciones": [
+      "PSC",
+      "MésXMaçanet",
+      "Ciutadans",
+      "SOM Maçanet"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.xn--maanetdelaselva-fmb.cat/resultats-eleccions-municipals-2023-a-macanet-de-la-selva-11-regidors-per-som-macanet-1-per-mesxmacanet-i-1-per-psc",
+    "explicacion": "SOM Maçanet va obtenir onze escons, i les altres dues candidatures representades, un cadascuna."
+  },
+  "P-005238": {
+    "pregunta": "Qui va ser reelegida alcaldessa de Maçanet de la Selva en la constitució del consistori de juny de 2023?",
+    "opciones": [
+      "Natàlia Figueras Pagès",
+      "Marta de Egea",
+      "Maria Rosa Casas",
+      "Natàlia Ruscalleda"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.xn--maanetdelaselva-fmb.cat/ajuntament-constituit-i-natalia-figueras-de-nou-alcaldessa-de-macanet-de-la-selva",
+    "explicacion": "Natàlia Figueras va ser reelegida per al mandat 2023-2027."
+  },
+  "P-005239": {
+    "pregunta": "Quants regidors integren el ple de Maçanet de la Selva del mandat 2023-2027 segons el cartipàs municipal?",
+    "opciones": [
+      "11",
+      "13",
+      "15",
+      "9"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.xn--maanetdelaselva-fmb.cat/el-cartipas-municipal-i-pla-de-mandat-2023-2027-de-macanet-de-la-selva",
+    "explicacion": "El consistori té tretze regidors; onze formen l’equip de govern."
+  },
+  "P-005244": {
+    "pregunta": "Quins dos centres públics d’educació infantil i primària identifica el directori municipal de Maçanet de la Selva?",
+    "opciones": [
+      "Sant Jordi i Montserrat",
+      "Les Arrels i Sant Esteve",
+      "Sant Jordi i Les Arrels",
+      "Sant Miquel i La Roureda"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.massanetdelaselva.cat/serveis-a-les-persones/educacio/centres-educatius",
+    "explicacion": "El directori municipal inclou les escoles Sant Jordi i Les Arrels."
+  },
+  "P-005294": {
+    "pregunta": "De quin país va esdevenir primera ministra Sanna Marin el desembre de 2019, amb 34 anys?",
+    "opciones": [
+      "Noruega",
+      "Suècia",
+      "Islàndia",
+      "Finlàndia"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.guinnessworldrecords.com/world-records/608849-youngest-serving-prime-minister",
+    "explicacion": "Marin va assumir el càrrec el desembre de 2019; no es presenta com l’actual primera ministra."
+  },
+  "P-005296": {
+    "pregunta": "Qui va presidir la Generalitat de Catalunya entre 2003 i 2006?",
+    "opciones": [
+      "Pasqual Maragall",
+      "José Montilla",
+      "Jordi Pujol",
+      "Artur Mas"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.parlament.cat/web/composicio/diputats-fitxa/index.html?p_codi=140&p_legislatura=7",
+    "explicacion": "Maragall va presidir el Govern català durant la setena legislatura."
+  },
+  "P-005307": {
+    "pregunta": "Per a quina franja d’edat pediàtrica va recomanar l’EMA l’ampliació de la indicació de Comirnaty el novembre de 2021?",
+    "opciones": [
+      "De 7 a 14 anys",
+      "De 5 a 11 anys",
+      "De 12 a 17 anys",
+      "De 2 a 4 anys"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.aemps.gob.es/informa/la-ema-aprueba-la-primera-vacuna-pediatrica-frente-a-la-covid-19/",
+    "explicacion": "L’AEMPS va publicar la recomanació històrica per a infants de cinc a onze anys."
+  },
+  "P-005376": {
+    "pregunta": "Quin investigador va ser finalista del Premi Vanguardia de la Ciència 2019 pel desenvolupament d’implants de grafè per registrar activitat cerebral?",
+    "opciones": [
+      "Joan Massagué",
+      "Valentí Fuster",
+      "Anton Guimerà-Brunet",
+      "Pedro Duque"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lavanguardia.com/ciencia/20200126/473088817129/premio-vanguardia-de-la-ciencia.html?facet=amp",
+    "explicacion": "Guimerà-Brunet i Jose Garrido van ser finalistes per aquesta recerca."
+  },
+  "P-005386": {
+    "pregunta": "Quin periodista va rebre la Medalla d’Or al Mèrit Esportiu de Barcelona l’abril de 2019?",
+    "opciones": [
+      "Mònica Terribas",
+      "Carles Francino",
+      "Josep Cuní",
+      "Joaquim Maria Puyal"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://elpais.com/ccaa/2019/04/01/catalunya/1554146663_895505.html",
+    "explicacion": "Puyal va ser distingit per la seva trajectòria de periodisme esportiu."
+  },
+  "P-005424": {
+    "pregunta": "Quin actor escocès, primer James Bond de la saga cinematogràfica oficial, va morir l’octubre de 2020?",
+    "opciones": [
+      "Sean Connery",
+      "Pierce Brosnan",
+      "Timothy Dalton",
+      "Daniel Craig"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.itv.com/news/2020-10-31/james-bond-actor-sir-sean-connery-dies-aged-90",
+    "explicacion": "Connery va debutar com a Bond a Dr. No el 1962."
+  },
+  "P-005431": {
+    "pregunta": "Contra quines mesures es va convocar una manifestació a Barcelona el 30 d’octubre de 2020?",
+    "opciones": [
+      "Reforma de la llei electoral",
+      "Restriccions per contenir la COVID-19",
+      "Canvi de la moneda oficial",
+      "Reforma de les pensions"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20201030/covid-disturbios-barcelona/2051171.shtml",
+    "explicacion": "La protesta es dirigia contra les restriccions sanitàries de la Generalitat."
+  },
+  "P-005433": {
+    "pregunta": "Quina figura jurídica va declarar el Govern espanyol mitjançant el Reial decret 926/2020 per contenir la COVID-19?",
+    "opciones": [
+      "Estat d’excepció",
+      "Estat de setge",
+      "Estat d’alarma",
+      "Estat de guerra"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/rd/2020/10/25/926/con",
+    "explicacion": "El Reial decret 926/2020 va declarar l’estat d’alarma."
+  },
+  "P-005434": {
+    "pregunta": "Quin tipus d’IVA s’aplica a les entrades de concerts musicals segons el criteri publicat per l’Agència Tributària el maig de 2026?",
+    "opciones": [
+      "4 %",
+      "21 %",
+      "0 %",
+      "10 %"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www3.agenciatributaria.gob.es/Sede/iva/novedades-iva/novedades-publicadas-informa-2026/novedades-publicadas-informa-mes-mayo.html",
+    "explicacion": "L’AEAT indica que els concerts tributen al tipus reduït del 10 %, també aplicable a les despeses accessòries d’emissió."
+  },
+  "P-005443": {
+    "pregunta": "Quina causa de salut promou la campanya solidària Recicla vidrio por ellas d’Ecovidrio i la Fundació Sandra Ibarra?",
+    "opciones": [
+      "Prevenció del càncer de mama",
+      "Prevenció de la grip",
+      "Recerca sobre l’ELA",
+      "Prevenció de les al·lèrgies"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://elmolar.org/noticias/ecovidrio-y-el-ayuntamiento-de-el-molar-presentan-la-campana-solidaria-recicla-vidrio-por-ellas-en-colaboracion-con-la-fundacion-sandra-ibarra-2/",
+    "explicacion": "La campanya utilitza contenidors roses per fomentar el reciclatge i la sensibilització sobre el càncer de mama."
+  },
+  "P-005445": {
+    "pregunta": "Quines dues persones protagonitzen la conversa del documental Eso que tú me das, estrenat el 2020?",
+    "opciones": [
+      "Jordi Basté i Pau Gasol",
+      "Jordi Évole i Pau Donés",
+      "Carles Porta i Joan Manuel Serrat",
+      "Albert Om i David Bisbal"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://infoicaa.mcu.es/CatalogoICAA/es-es/Peliculas/Detalle?pelicula=146620&q=true",
+    "explicacion": "El documental recull una conversa entre el periodista i el cantant de Jarabe de Palo."
+  },
+  "P-005674": {
+    "pregunta": "Quin mineral s’extreia a la mina d’Amasra, a Turquia, on es va produir un accident greu l’octubre de 2022?",
+    "opciones": [
+      "Coure",
+      "Plom",
+      "Carbó",
+      "Urani"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20221015/muertos-mina-turquia/2406056.shtml",
+    "explicacion": "L’accident es va produir en una explotació de carbó."
+  },
+  "P-006039": {
+    "pregunta": "Segons la disposició addicional segona de la Llei orgànica 2/2006 d’educació, quin règim té l’ensenyament de religió catòlica als nivells corresponents?",
+    "opciones": [
+      "Obligatori per a tot l’alumnat",
+      "Prohibit als centres públics",
+      "Optatiu per als centres i obligatori per a l’alumnat",
+      "Oferta obligatòria per als centres i elecció voluntària per a l’alumnat"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-7899",
+    "explicacion": "La LOE distingeix l’obligació d’oferir l’assignatura de la llibertat de cursar-la."
+  },
+  "P-006045": {
+    "pregunta": "Quina ciutat nord-americana va ser objecte d’una investigació del Departament de Justícia sobre la seva policia després de la mort de George Floyd el 2020?",
+    "opciones": [
+      "Minneapolis",
+      "Chicago",
+      "Portland",
+      "Indianapolis"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.minneapolismn.gov/resident-services/public-safety/police-public-safety/investigations-settlement-agreement/investigations/doj/",
+    "explicacion": "El Departament de Justícia va investigar la ciutat i el departament policial de Minneapolis."
+  },
+  "P-006152": {
+    "pregunta": "En quin país va caure el govern de Bashar al-Assad el desembre de 2024?",
+    "opciones": [
+      "Jordània",
+      "Síria",
+      "Egipte",
+      "Líban"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20241208/siria-conflicto-rebeldes-islamicos-ultima-hora-directo/16363219.shtml",
+    "explicacion": "La caiguda del govern d’Al-Assad es va produir a Síria."
+  },
+  "P-006222": {
+    "pregunta": "Quin escriptor va publicar La ciudad de los prodigios el 1986, novel·la ambientada a Barcelona?",
+    "opciones": [
+      "Arturo Pérez-Reverte",
+      "Juan Goytisolo",
+      "Eduardo Mendoza",
+      "Manuel Vázquez Montalbán"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://books.google.com/books/about/La_ciudad_de_los_prodigios.html?hl=es&id=2iFfAAAAMAAJ",
+    "explicacion": "L’obra d’Eduardo Mendoza transcorre entre les exposicions de Barcelona de 1888 i 1929."
+  },
+  "P-006309": {
+    "pregunta": "Quin projecte de llei té previst sotmetre a debat i votació final el Parlament de Catalunya el desembre de 2026 per impulsar una economia centrada en les persones?",
+    "opciones": [
+      "Projecte de llei de l’economia exclusivament financera",
+      "Projecte de llei de la moneda catalana",
+      "Projecte de llei de privatització de cooperatives",
+      "Projecte de llei de l’economia social i solidària"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.parlament.cat/web/actualitat/noticies/index.html?p_id=433814653",
+    "explicacion": "El Parlament va anunciar el debat final; a 11 de desembre encara no es pressuposa l’aprovació."
+  },
+  "P-006356": {
+    "pregunta": "Quina llei orgànica espanyola regula l’eutanàsia des de 2021?",
+    "opciones": [
+      "Llei orgànica 3/2021",
+      "Llei orgànica 4/2015",
+      "Llei orgànica 2/1986",
+      "Llei orgànica 10/1995"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/lo/2021/03/24/3/con",
+    "explicacion": "La Llei orgànica 3/2021 regula aquesta prestació sota els requisits legals establerts."
+  },
+  "P-006362": {
+    "pregunta": "Segons les xifres de població municipal referides a l’1 de gener de 2026, quin municipi espanyol ocupa el tercer lloc per població, darrere de Madrid i Barcelona?",
+    "opciones": [
+      "Sevilla",
+      "València",
+      "Saragossa",
+      "Bilbao"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://inestats.es/rankings/municipios-mas-poblados",
+    "explicacion": "La classificació basada en les dades de l’INE situa València en tercer lloc."
+  },
+  "P-006367": {
+    "pregunta": "Quin equip ciclista va ser objecte de protestes durant La Vuelta 2025?",
+    "opciones": [
+      "UAE Team Emirates",
+      "Movistar Team",
+      "Israel-Premier Tech",
+      "INEOS Grenadiers"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.reuters.com/sports/vuelta-director-vows-finish-race-madrid-labels-protests-illegal-2025-09-09/",
+    "explicacion": "Les protestes es van centrar en la participació de l’equip Israel-Premier Tech."
+  },
+  "P-006384": {
+    "pregunta": "De quin país és l’activista Greta Thunberg, que va participar en una flotilla humanitària amb sortida de Barcelona el 2025?",
+    "opciones": [
+      "Suïssa",
+      "Noruega",
+      "Dinamarca",
+      "Suècia"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.investing.com/news/world-news/greta-thunberg-joins-flotilla-heading-for-gaza-with-aid-4217623",
+    "explicacion": "Reuters identifica Thunberg com a activista sueca."
+  },
+  "P-006405": {
+    "pregunta": "Quin compositor va escriure la música del ballet El llac dels cignes?",
+    "opciones": [
+      "Piotr Ilitx Txaikovski",
+      "Johann Sebastian Bach",
+      "Franz Schubert",
+      "Manuel de Falla"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rohcollections.org.uk/work.aspx?work=1890",
+    "explicacion": "El catàleg del Royal Ballet identifica Txaikovski com a compositor de l’opus 20."
+  },
+  "P-006408": {
+    "pregunta": "Quin tipus aranzelari de referència es va acordar en el marc comercial EUA-UE anunciat l’agost de 2025, amb excepcions i regles específiques?",
+    "opciones": [
+      "10 %",
+      "15 %",
+      "20 %",
+      "50 %"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.whitehouse.gov/briefings-statements/2025/08/joint-statement-on-a-united-states-european-union-framework-on-an-agreement-on-reciprocal-fair-and-balanced-trade/?cst=&stream=top",
+    "explicacion": "La declaració conjunta establia un tipus de referència del 15 % per a molts béns, amb excepcions. No s’afirma que sigui el tipus vigent el desembre de 2026."
+  },
+  "P-006639": {
+    "pregunta": "Quina moneda té la condició de curs legal com a moneda única dels estats de la zona euro?",
+    "opciones": [
+      "Bitcoin",
+      "Ether",
+      "Euro",
+      "Dòlar nord-americà"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://economy-finance.ec.europa.eu/euro/use-euro/euro-legal-tender_en",
+    "explicacion": "La Comissió Europea explica que l’euro és la moneda única dels països que l’han adoptat."
+  },
+  "P-006689": {
+    "pregunta": "A quin tema social es va dedicar una trobada del papa Lleó XIV a Espanya el 12 de juny de 2026?",
+    "opciones": [
+      "Regulació de la intel·ligència artificial",
+      "Fiscalitat municipal",
+      "Urbanisme residencial",
+      "Integració de les persones migrants"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2026/06/12/120626b.html",
+    "explicacion": "La Santa Seu documenta la trobada amb iniciatives d’integració de migrants durant el viatge apostòlic."
   }
 }
