@@ -7616,5 +7616,460 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.consilium.europa.eu/en/meetings/european-council/2026/03/19/",
     "explicacion": "Els caps d’estat o de govern es van reunir al Consell Europeu de Brussel·les."
+  },
+  "P-001898": {
+    "pregunta": "Qui va rebre el Premi Internacional Catalunya corresponent a 2025, lliurat el 15 de gener de 2026?",
+    "opciones": [
+      "Joseph Stiglitz",
+      "Yael Admi i Reem Alhajajra",
+      "Amin Maalouf",
+      "Judith Butler"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://web.gencat.cat/ca/generalitat/accio-govern/premis/premi-internacional-catalunya/guardonats-premi-internacional-catalunya",
+    "explicacion": "Les dues activistes van ser distingides per la seva tasca conjunta en favor de la pau. Es precisa l’edició del guardó."
+  },
+  "P-001903": {
+    "pregunta": "Quin model de turisme va liderar les matriculacions a Espanya en l’acumulat de gener a novembre de 2026?",
+    "opciones": [
+      "Dacia Sandero",
+      "SEAT Ibiza",
+      "Toyota Corolla",
+      "MG ZS"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.km77.com/revista/ventas-de-coches/datos-ventas-de-coches-en-espana-noviembre-2026/",
+    "explicacion": "El Sandero acumulava 31.728 matriculacions; el MG ZS va liderar només el novembre."
+  },
+  "P-001906": {
+    "pregunta": "Quin fundador d’una plataforma de criptomonedes es va declarar culpable als EUA el novembre de 2023 de no mantenir un programa eficaç de prevenció del blanqueig?",
+    "opciones": [
+      "Stani Kulechov",
+      "Brian Armstrong",
+      "Vitalik Buterin",
+      "Changpeng Zhao"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.justice.gov/criminal/case/united-states-v-changpeng-zhao",
+    "explicacion": "El fundador de Binance va admetre la infracció de la Bank Secrecy Act; no es confon amb una declaració de culpabilitat per blanqueig pròpiament dit."
+  },
+  "P-001911": {
+    "pregunta": "Quina pel·lícula de Walt Disney Animation Studios es va estrenar a Espanya el 27 de novembre de 2026?",
+    "opciones": [
+      "Wish: El poder de los deseos",
+      "Vaiana 2",
+      "Hechizo: Bienvenidos a Hexe",
+      "Raya y el último dragón"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.disney.es/peliculas/hechizo-bienvenidos-a-hexe",
+    "explicacion": "El títol original és Hexed."
+  },
+  "P-001916": {
+    "pregunta": "Com s’anomena el pla dels Mossos d’Esquadra contra la multireincidència iniciat el 2025 i ampliat a Catalunya el 2026?",
+    "opciones": [
+      "Delta",
+      "Kanpai",
+      "Omega",
+      "Grèvol"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/un-any-de-plans-kanpai-613-multireincidents-detinguts-i-delictes-en-augment-fora-de-barcelona/noticia-amp/3400089/",
+    "explicacion": "El pla va començar a l’àrea metropolitana l’abril de 2025 i es va ampliar territorialment."
+  },
+  "P-001972": {
+    "pregunta": "Qui va fer el pregó de les festes de la Mercè de Barcelona de 2026?",
+    "opciones": [
+      "Toni i Meritxell Falgueras",
+      "Emma Vilarasau",
+      "Juanjo Puigcorbé",
+      "Joel Joan"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://beteve.cat/agenda/programa-merce-barcelona/",
+    "explicacion": "Pare i filla, vinculats al Celler Gelida de Sants, van ser escollits com a homenatge al comerç local."
+  },
+  "P-001976": {
+    "pregunta": "Quin entrenador de Badalona dirigia els Brooklyn Nets de l’NBA l’11 de desembre de 2026?",
+    "opciones": [
+      "Jordi Villacampa",
+      "Quim Costa",
+      "Rafa Jofresa",
+      "Jordi Fernández"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nba.com/team/1610612751/roster",
+    "explicacion": "El web oficial de l’NBA identifica Jordi Fernández com a entrenador principal."
+  },
+  "P-001989": {
+    "pregunta": "A quina edat va morir l’actor i director Robert Redford el 16 de setembre de 2025?",
+    "opciones": [
+      "82 anys",
+      "85 anys",
+      "89 anys",
+      "79 anys"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20250916/muere-robert-redford-89-anos-edad/16731206.shtml",
+    "explicacion": "Redford també fou un impulsor del cinema independent a través de Sundance."
+  },
+  "P-002011": {
+    "pregunta": "Quina actriu, icona del cinema italià, va morir el 23 de setembre de 2025 als 87 anys?",
+    "opciones": [
+      "Sophia Loren",
+      "Claudia Cardinale",
+      "Ornella Muti",
+      "Monica Bellucci"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20250923/muere-87-anos-actriz-claudia-cardinale/16741587.shtml",
+    "explicacion": "La notícia va ser publicada el mateix dia de la seva mort."
+  },
+  "P-002025": {
+    "pregunta": "Davant de quina institució judicial va declarar José Luis Rodríguez Zapatero com a investigat en el cas Plus Ultra el juny de 2026?",
+    "opciones": [
+      "Audiència Nacional",
+      "Tribunal Constitucional",
+      "Tribunal de Justícia de la UE",
+      "Tribunal de Comptes"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20260618/juez-calama-acuerda-investigar-a-hijas-zapatero-a-su-secretaria-por-caso-plus-ultra/17121258.shtml",
+    "explicacion": "Va declarar davant l’Audiència Nacional i va negar haver influït en el rescat. Una investigació no equival a una condemna."
+  },
+  "P-002030": {
+    "pregunta": "Quina va ser la causa de la suspensió temporal de l’accés als models Claude Fable 5 i Mythos 5 el juny de 2026?",
+    "opciones": [
+      "Una demanda per drets d’autor",
+      "Una vaga general de treballadors",
+      "La retirada voluntària definitiva dels models",
+      "Controls d’exportació imposats pel Govern dels EUA"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.anthropic.com/news/redeploying-fable-5",
+    "explicacion": "Anthropic va confirmar la directiva del 12 de juny i la posterior reactivació de Fable 5."
+  },
+  "P-002040": {
+    "pregunta": "Quina aerolínia està vinculada a la investigació judicial sobre el rescat públic de 2021 en què figura com a investigat José Luis Rodríguez Zapatero?",
+    "opciones": [
+      "Iberia",
+      "Air Europa",
+      "Plus Ultra",
+      "Vueling"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20261106/juez-rechaza-investigar-zapatero-malversacion-como-pedia-fiscalia/17303126.shtml",
+    "explicacion": "El jutjat investiga presumptes irregularitats en relació amb el préstec. Es manté la presumpció d’innocència."
+  },
+  "P-002050": {
+    "pregunta": "Quin actor protagonitza amb Renate Reinsve la pel·lícula Fjord, Palma d’Or de Canes 2026?",
+    "opciones": [
+      "Gael García Bernal",
+      "Sebastian Stan",
+      "Xavier Dolan",
+      "Joaquin Phoenix"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.festival-cannes.com/en/2026/fjord-by-cristian-mungiu-a-matter-of-perspective/",
+    "explicacion": "Fjord va ser dirigida per Cristian Mungiu."
+  },
+  "P-002094": {
+    "pregunta": "En quina data es va iniciar el conflicte de 2026 entre els Estats Units, Israel i l’Iran amb els atacs contra l’Iran?",
+    "opciones": [
+      "28 de febrer de 2026",
+      "15 de gener de 2026",
+      "1 d’abril de 2026",
+      "12 de maig de 2026"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/mundo/2026-02-28/iran-ataque-eeuu-israel-muertos-lider-supremo-ali-jamenei/",
+    "explicacion": "Els atacs i la mort del líder suprem iranià es van confirmar el 28 de febrer."
+  },
+  "P-002415": {
+    "pregunta": "Quina cronologia correspon als dos accidents ferroviaris espanyols de gener de 2026 objecte del Reial decret llei 1/2026?",
+    "opciones": [
+      "18 de gener: Gelida; 20 de gener: Adamuz",
+      "18 de gener: Santiago; 20 de gener: Gelida",
+      "18 de gener: Adamuz; 20 de gener: Santiago",
+      "18 de gener: Adamuz; 20 de gener: Gelida"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://sede.transportes.gob.es/areas-actividad/ferroviario/proc-concesion-ayudas-victimas-accidentes-ferroviarios?facet=app&mode=dark",
+    "explicacion": "Adamuz és a Còrdova i Gelida a Barcelona; les ajudes es van establir el 27 de gener."
+  },
+  "P-002418": {
+    "pregunta": "Quin líder suprem de l’Iran va morir el 28 de febrer de 2026 durant els atacs dels EUA i Israel?",
+    "opciones": [
+      "Masoud Pezeshkian",
+      "Mohammad Baqer Qalibaf",
+      "Ali Jamenei",
+      "Ali Larijani"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/mundo/2026-02-28/iran-ataque-eeuu-israel-muertos-lider-supremo-ali-jamenei/",
+    "explicacion": "Jamenei era el líder suprem, no el president de la República. Es corregeix l’error de l’enunciat original."
+  },
+  "P-002423": {
+    "pregunta": "En quines dates es va desplegar el dispositiu especial de trànsit per la Segona Pasqua a Catalunya el 2026?",
+    "opciones": [
+      "Del 6 al 9 de juny",
+      "Del 22 al 25 de maig",
+      "Del 10 al 13 de juliol",
+      "Del 15 al 18 d’agost"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.eixdiari.cat/territori/doc/121996/transit-activa-un-dispositiu-especial-per-la-segona-pasqua-amb-una-previsio-de-600000-vehicles.html",
+    "explicacion": "El dispositiu de l’SCT i els Mossos va començar divendres 22 i va acabar dilluns 25."
+  },
+  "P-002571": {
+    "pregunta": "Quina llei catalana de 29 de desembre de 2025 va introduir mesures en matèria d’habitatge i urbanisme?",
+    "opciones": [
+      "Llei 11/2025",
+      "Llei 4/2022",
+      "Llei 16/1991",
+      "Llei 10/1994"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://boe.es/diario_boe/txt.php?id=BOE-A-2026-5547",
+    "explicacion": "La norma modifica la legislació d’habitatge i urbanisme, inclosa la regulació de determinats lloguers."
+  },
+  "P-002579": {
+    "pregunta": "Quin és l’horitzó temporal de neutralitat climàtica del sistema energètic català que orienta la PROENCAT?",
+    "opciones": [
+      "2030",
+      "2040",
+      "2070",
+      "2050"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://icaen.gencat.cat/ca/l_icaen/prospectiva_planificacio/que-es-i-quina-finalitat-te-la-proencat-2050/",
+    "explicacion": "La Prospectiva Energètica de Catalunya 2050 defineix escenaris per a la transició energètica."
+  },
+  "P-002580": {
+    "pregunta": "Quina matèria regula la Llei catalana 11/2025, de 29 de desembre?",
+    "opciones": [
+      "Policia local i trànsit",
+      "Sistema electoral",
+      "Habitatge i urbanisme",
+      "Educació universitària"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://boe.es/diario_boe/txt.php?id=BOE-A-2026-5547",
+    "explicacion": "Aquesta norma modifica diverses disposicions relatives al dret a l’habitatge i el règim urbanístic."
+  },
+  "P-003272": {
+    "pregunta": "Quin poeta va ser homenatjat amb una moneda de col·lecció de 10 euros emesa el 2025 pel 150è aniversari del seu naixement?",
+    "opciones": [
+      "Federico García Lorca",
+      "Antonio Machado",
+      "Miguel de Unamuno",
+      "José de Espronceda"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://boe.es/diario_boe/txt.php?id=BOE-A-2025-11893",
+    "explicacion": "L’Ordre ECM/609/2025 va autoritzar l’emissió de la moneda de col·lecció."
+  },
+  "P-005978": {
+    "pregunta": "Qui va ser designat Persona de l’Any 2026 per la revista TIME el 10 de desembre?",
+    "opciones": [
+      "Dario Amodei",
+      "Elon Musk",
+      "Sam Altman",
+      "Mark Zuckerberg"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+    "explicacion": "TIME va escollir el cofundador i director executiu d’Anthropic."
+  },
+  "P-005995": {
+    "pregunta": "Com s’anomena la campanya dels Bancs dels Aliments de Catalunya que va celebrar la seva 18a edició el novembre de 2026?",
+    "opciones": [
+      "La Marató",
+      "Cap Infant Sense Joguina",
+      "Mulla’t",
+      "Gran Recapte"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3cat/catalunya-nit-de-22-a-23-h-12112026/audio/1297412/",
+    "explicacion": "La recollida física es va celebrar els dies 13 i 14 de novembre; les donacions econòmiques es van allargar fins al 29."
+  },
+  "P-006008": {
+    "pregunta": "Quantes validacions permet el títol unipersonal T-casual de l’ATM de Barcelona?",
+    "opciones": [
+      "8",
+      "20",
+      "10",
+      "30"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.tmb.cat/es/tarifas-metro-bus-barcelona/t-casual",
+    "explicacion": "La T-casual permet deu viatges; no és vàlida a les estacions Aeroport T1 i T2 de l’L9 Sud."
+  },
+  "P-006135": {
+    "pregunta": "Quin equip va guanyar la 37a Copa Amèrica de vela, celebrada a Barcelona el 2024?",
+    "opciones": [
+      "INEOS Britannia",
+      "Emirates Team New Zealand",
+      "Alinghi Red Bull Racing",
+      "NYCC American Magic"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://emirates-team-new-zealand.americascup.com/en/history.html",
+    "explicacion": "L’equip neozelandès va guanyar el trofeu per tercera vegada consecutiva."
+  },
+  "P-006287": {
+    "pregunta": "Quin museu barceloní va celebrar el 30è aniversari amb l’exposició Com una dansa d’estornells el 2025?",
+    "opciones": [
+      "MACBA",
+      "MNAC",
+      "CCCB",
+      "Museu Picasso"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://agenda500.barcelona.cat/ca/detall/exposicio-com-una-dansa-destornells-col-leccio-macba-trenta-anys-i-infinites-formes-de-ser_99400760996.html",
+    "explicacion": "L’exposició commemorava els trenta anys del Museu d’Art Contemporani de Barcelona."
+  },
+  "P-006297": {
+    "pregunta": "Quina actriu i cantant va ser distingida amb una Palma d’Or honorífica a la cerimònia de clausura de Canes 2026?",
+    "opciones": [
+      "Meryl Streep",
+      "Juliette Binoche",
+      "Nicole Kidman",
+      "Barbra Streisand"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.festival-cannes.com/en/press/press-releases/the-closing-ceremony-of-the-79th-festival-de-cannes/",
+    "explicacion": "La cerimònia de clausura va incloure aquest reconeixement honorífic."
+  },
+  "P-006304": {
+    "pregunta": "Quina entitat va llançar una OPA sobre el Banc Sabadell que va fracassar l’octubre de 2025?",
+    "opciones": [
+      "CaixaBank",
+      "Banco Santander",
+      "BBVA",
+      "Bankinter"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20251016/opa-bbva-sabadell-fracasa/16774204.shtml",
+    "explicacion": "La CNMV va comunicar que només l’havia acceptada el 25,33% de les accions."
+  },
+  "P-006314": {
+    "pregunta": "Quin nom va adoptar l’empresa matriu de Facebook l’octubre de 2021?",
+    "opciones": [
+      "Alphabet",
+      "Meta",
+      "Microsoft",
+      "Apple"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.meta.com/about/leadership/mark-zuckerberg/",
+    "explicacion": "El canvi de marca corporativa no va eliminar el nom de la xarxa social Facebook."
+  },
+  "P-006317": {
+    "pregunta": "Quina presentadora del concurs Un, dos, tres... de TVE va morir el 13 d’octubre de 2024?",
+    "opciones": [
+      "Mayra Gómez Kemp",
+      "Leticia Sabater",
+      "Ana Rosa Quintana",
+      "Susana Griso"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20241013/muere-mayra-gomez-kemp-presentadora-concurso-un-dos-tres/16285906.shtml",
+    "explicacion": "Mayra Gómez Kemp va ser una de les figures més representatives de la televisió espanyola."
+  },
+  "P-006320": {
+    "pregunta": "On es van celebrar els Jocs Paralímpics d’Hivern de març de 2026?",
+    "opciones": [
+      "París, França",
+      "Oslo, Noruega",
+      "Sapporo, Japó",
+      "Milà-Cortina, Itàlia"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.paralympic.org/news/milano-cortina-2026-opening-ceremony",
+    "explicacion": "Els Jocs es van celebrar del 6 al 15 de març de 2026."
+  },
+  "P-006340": {
+    "pregunta": "En quin àmbit de la cultura popular era especialment reconegut el periodista de TV3 Agustí Forné, mort el 16 d’octubre de 2024?",
+    "opciones": [
+      "El cinema internacional",
+      "Les notícies meteorològiques",
+      "El món casteller",
+      "La música electrònica"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/mor-el-periodista-agusti-forne-referent-del-mon-casteller-a-tv3/noticia-amp/3316697/",
+    "explicacion": "Forné fou un referent del periodisme casteller."
+  },
+  "P-006388": {
+    "pregunta": "Quin programa de RTVE presenta David Broncano durant la temporada 2026-2027?",
+    "opciones": [
+      "El Hormiguero",
+      "La Revuelta",
+      "First Dates",
+      "Supervivientes"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/play/noticias/20261209/revuelta-broncano-invitado-directo-programa-completo-9-diciembre/17349844.shtml",
+    "explicacion": "RTVE va publicar la informació de l’emissió del 9 de desembre de 2026."
+  },
+  "P-006396": {
+    "pregunta": "Quin equip va guanyar el Mundial de Clubs de la FIFA de 2025, celebrat als Estats Units?",
+    "opciones": [
+      "Chelsea",
+      "Paris Saint-Germain",
+      "Manchester City",
+      "Reial Madrid"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fifa.com/en/tournaments/mens/club-world-cup/usa-2025/articles/knockout-stage-bracket-play-offs-match-schedule",
+    "explicacion": "El Chelsea va guanyar el PSG per 3-0 a la final."
+  },
+  "P-006541": {
+    "pregunta": "Quin percentatge del capital del Banc Sabadell va acceptar l’OPA del BBVA, segons el resultat publicat l’octubre de 2025?",
+    "opciones": [
+      "50,01%",
+      "75,00%",
+      "90,00%",
+      "25,33%"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20251016/opa-bbva-sabadell-fracasa/16774204.shtml",
+    "explicacion": "El 25,33% de les accions equivalia al 25,47% dels drets de vot. L’oferta va fracassar."
   }
 }
