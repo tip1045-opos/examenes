@@ -8071,5 +8071,408 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.rtve.es/noticias/20251016/opa-bbva-sabadell-fracasa/16774204.shtml",
     "explicacion": "El 25,33% de les accions equivalia al 25,47% dels drets de vot. L’oferta va fracassar."
+  },
+  "P-001891": {
+    "pregunta": "Quin periodista va anunciar Mediaset el novembre de 2023 com a nou presentador de l’informatiu nocturn de Telecinco?",
+    "opciones": [
+      "Ana Blanco",
+      "Carlos Franganillo",
+      "Iñaki López",
+      "Lídia Heredia"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.mediaset.es/comunicacion/television/20231120/carlos-franganillo-mediaset-informativos-telecinco_18_011016558.html?amp=true",
+    "explicacion": "La cadena va anunciar la incorporació de Franganillo el 20 de novembre de 2023."
+  },
+  "P-001892": {
+    "pregunta": "Quina cadena francesa de moda va anunciar el tancament de totes les seves botigues espanyoles el novembre de 2023?",
+    "opciones": [
+      "Pimkie",
+      "Pepco",
+      "Punto Blanco",
+      "Sqrups"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.europapress.es/economia/noticia-cadena-moda-pimkie-cierra-tiendas-espana-20231122174007.html",
+    "explicacion": "La notícia va ser publicada el 22 de novembre de 2023; es tracta d’un fet històric, no d’una novetat de 2026."
+  },
+  "P-001893": {
+    "pregunta": "Quines dues artistes van publicar conjuntament el senzill benèfic Oral el novembre de 2023?",
+    "opciones": [
+      "Chenoa i Rosa López",
+      "Shakira i Karol G",
+      "Madonna i Lady Gaga",
+      "Rosalía i Björk"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20231121/oral-nueva-cancion-rosalia-bjork/2461536.shtml",
+    "explicacion": "La col·laboració es va publicar el 21 de novembre de 2023."
+  },
+  "P-001895": {
+    "pregunta": "Quin actor interpreta Napoleó Bonaparte a la pel·lícula Napoleon de Ridley Scott, estrenada el 2023?",
+    "opciones": [
+      "Russell Crowe",
+      "Michael Fassbender",
+      "Joaquin Phoenix",
+      "Tom Cruise"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.sonypictures.com/movies/napoleon",
+    "explicacion": "Phoenix interpreta l’emperador francès en aquesta producció dirigida per Ridley Scott."
+  },
+  "P-001899": {
+    "pregunta": "Quin expresident de Canàries i exministre d’Educació i Ciència va morir el 21 de novembre de 2023?",
+    "opciones": [
+      "Alfredo Pérez Rubalcaba",
+      "Jerónimo Saavedra",
+      "José Antonio Alonso",
+      "Eduardo Martín Toval"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20231121/muere-jeronimo-saavedra/2461472.shtml",
+    "explicacion": "Saavedra va ser ministre d’Educació i Ciència entre 1995 i 1996."
+  },
+  "P-001904": {
+    "pregunta": "Quina actriu interpreta Teresa de Jesús adulta a la pel·lícula Teresa (2023), dirigida per Paula Ortiz?",
+    "opciones": [
+      "Blanca Portillo",
+      "Concha Velasco",
+      "Belén Rueda",
+      "Paz Vega"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?pelicula=152420",
+    "explicacion": "La fitxa de l’ICAA identifica Blanca Portillo en el paper de Teresa."
+  },
+  "P-001913": {
+    "pregunta": "Quin expresident del Tribunal Constitucional figurava com a candidat a conseller de MAPFRE Vida a la convocatòria publicada al BORME el novembre de 2023?",
+    "opciones": [
+      "Cándido Conde-Pumpido",
+      "Inmaculada Montalbán",
+      "Ricardo Enríquez",
+      "Pedro González-Trevijano"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2023-6821",
+    "explicacion": "La convocatòria de la junta incloïa el nomenament de Pedro José González-Trevijano Sánchez."
+  },
+  "P-001918": {
+    "pregunta": "Què va descobrir la Fundació Joan Miró sota l’obra Pintura (1925-1927), segons l’anunci de març de 2025?",
+    "opciones": [
+      "Un manuscrit de Salvador Dalí",
+      "Una escultura de Picasso",
+      "Un retrat de la mare de Joan Miró",
+      "Una obra de Velázquez"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fmirobcn.org/ca/actualitat/2/descobrim-el-secret-de-miro",
+    "explicacion": "El retrat ocult representava Dolors Ferrà i Oromí, mare de l’artista."
+  },
+  "P-002003": {
+    "pregunta": "Quin país va derrotar Espanya a la final de la Copa Davis de tennis de 2026?",
+    "opciones": [
+      "França",
+      "Itàlia",
+      "Austràlia",
+      "Alemanya"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.daviscup.com/es/noticias/italia-gana-la-copa-davis-por-cuarta-vez-consecutiva",
+    "explicacion": "Itàlia va guanyar la final per 2-1 i va aconseguir el quart títol consecutiu."
+  },
+  "P-002103": {
+    "pregunta": "Quin dels grups següents presenta una vulnerabilitat especialment elevada davant les onades de calor, segons Canal Salut?",
+    "opciones": [
+      "Les persones grans amb malalties cròniques",
+      "Els adults sans sense exposició a la calor",
+      "Els esportistes que entrenen en instal·lacions climatitzades",
+      "Els treballadors d’oficina en entorns climatitzats"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://canalsalut.gencat.cat/ca/vida-saludable/consells-estacionals/estiu/calor/especial-precaucio-persones-mes-vulnerables/index.html",
+    "explicacion": "L’edat avançada i les malalties cròniques incrementen el risc associat a la calor."
+  },
+  "P-002105": {
+    "pregunta": "Quin jugador va anunciar l’RCD Espanyol el 2 de juliol de 2026 com a primer fitxatge del mercat d’estiu?",
+    "opciones": [
+      "Gabriel Moscardó",
+      "Quilindschy Hartman",
+      "Nico Williams",
+      "Àlex Calatrava"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://campaigns.rcdespanyol.com/ca/noticia/alex-calatrava%2C-primer-fitxatge/20421",
+    "explicacion": "Calatrava va arribar procedent del CD Castellón."
+  },
+  "P-002572": {
+    "pregunta": "Quin creixement interanual va registrar l’ocupació del sector TIC de Catalunya durant el tercer trimestre de 2026, segons Idescat?",
+    "opciones": [
+      "1,2%",
+      "9,2%",
+      "7,1%",
+      "4,7%"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://idescat.cat/novetats/?id=5740&lang=es",
+    "explicacion": "El sector ocupava 186.700 persones, el 4,7% de l’ocupació total; el creixement trimestral era del 9,2%."
+  },
+  "P-002573": {
+    "pregunta": "Quin període abasta l’Estratègia de lluita contra la pobresa infantil impulsada per la Generalitat de Catalunya?",
+    "opciones": [
+      "2023-2025",
+      "2025-2030",
+      "2026-2035",
+      "2027-2040"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://web.gencat.cat/ca/generalitat/com-ens-organitzem/departaments/drets-socials/planificacio-estrategica/pobresa-infantil",
+    "explicacion": "L’estratègia pretén combatre la pobresa infantil i la transmissió intergeneracional de la pobresa."
+  },
+  "P-002578": {
+    "pregunta": "Quin programa d’ACCIÓ ofereix instruments de suport financer específicament orientats a empreses emergents?",
+    "opciones": [
+      "Startup Capital",
+      "Erasmus+",
+      "Pla MOVES",
+      "Frontex"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.accio.gencat.cat/es/serveis/innovacio/serveis-per-a-startups/ajuts-startup-capital/index.html",
+    "explicacion": "Startup Capital és una línia d’ajuts vinculada a les empreses emergents."
+  },
+  "P-002766": {
+    "pregunta": "Quin aniversari relacionat amb Jaume I es va commemorar el 27 de juliol de 2026?",
+    "opciones": [
+      "700è aniversari del seu naixement",
+      "800è aniversari de la conquesta de València",
+      "500è aniversari de la seva coronació",
+      "750è aniversari de la seva mort"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.consorcimuseus.gva.es/centro-del-carmen/actividades/l-art-liric-dels-trobadors-recital/",
+    "explicacion": "Jaume I va morir el 27 de juliol de 1276."
+  },
+  "P-003274": {
+    "pregunta": "Quin festival de recreació històrica romana de Lugo té prevista l’edició de 2027 del 17 al 20 de juny?",
+    "opciones": [
+      "Festival de Mérida",
+      "San Fermín",
+      "Arde Lucus",
+      "Festival del Cante de las Minas"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://concellodelugo.gal/es/noticias/el-ayuntamiento-impulsa-un-nuevo-marco-de-colaboracion-con-las-entidades-del-arde-lucus-con",
+    "explicacion": "L’Ajuntament de Lugo va anunciar aquestes dates per al 2027. La celebració de 2026 va tenir lloc del 18 al 21 de juny."
+  },
+  "P-003524": {
+    "pregunta": "Quin festival català de música clàssica, òpera i dansa va celebrar la 40a edició d’estiu el 2026?",
+    "opciones": [
+      "Festival Cap Roig",
+      "Festival Castell de Peralada",
+      "Festival Porta Ferrada",
+      "Festival de Cambrils"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.festivalperalada.com/index.php/noticies/700/emocionant-inauguracio/",
+    "explicacion": "La 40a edició d’estiu va iniciar-se el juliol de 2026."
+  },
+  "P-005979": {
+    "pregunta": "Quina cuinera de Sant Pol de Mar va arribar a acumular set estrelles Michelin durant la seva trajectòria professional?",
+    "opciones": [
+      "Carme Ruscalleda",
+      "Fina Puigdevall",
+      "Isabel Juncà",
+      "Roser Gumà"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://web.ub.edu/es/web/actualitat/w/acte_honoris_causa_carme_ruscadella",
+    "explicacion": "La Universitat de Barcelona destaca les set estrelles assolides; no són necessàriament estrelles en actiu."
+  },
+  "P-005983": {
+    "pregunta": "A quina línia de metro de TMB pertany l’estació Ciutat de la Justícia?",
+    "opciones": [
+      "L1",
+      "L3",
+      "L9 Nord",
+      "L10 Sud"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.tmb.cat/ca/transport-barcelona/serveis-estacions-metro",
+    "explicacion": "L’estació de Ciutat de la Justícia forma part de la línia automàtica L10 Sud."
+  },
+  "P-006036": {
+    "pregunta": "Quina borrasca va provocar un episodi excepcional de nevades a Espanya el gener de 2021?",
+    "opciones": [
+      "Gloria",
+      "Justine",
+      "Filomena",
+      "Ignacio"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.aemet.es/ca/conocermas/borrascas/2020-2021/estudios_e_impactos/filomena",
+    "explicacion": "AEMET va assignar el nom Filomena el 5 de gener de 2021."
+  },
+  "P-006133": {
+    "pregunta": "Quina catedral europea va celebrar la cerimònia de reobertura el 7 de desembre de 2024 després de la restauració per un incendi?",
+    "opciones": [
+      "Catedral de Colònia",
+      "Notre-Dame de París",
+      "Sacré-Cœur de París",
+      "Duomo de Milà"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.notredamedeparis.fr/en/reopening-ceremonies/",
+    "explicacion": "La primera missa a la catedral restaurada es va celebrar el 8 de desembre."
+  },
+  "P-006142": {
+    "pregunta": "En el marc de quina commemoració es va obrir al públic per primera vegada l’estació fantasma de Correus del metro de Barcelona el 2025?",
+    "opciones": [
+      "Centenari del metro de Barcelona",
+      "Jocs Olímpics de Barcelona",
+      "Fòrum de les Cultures",
+      "Any Gaudí"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://noticies.tmb.cat/sala-de-premsa/tmb-obre-public-primera-vegada-lestacio-fantasma-de-correus",
+    "explicacion": "La visita va formar part de les activitats del centenari del metro."
+  },
+  "P-006143": {
+    "pregunta": "Quin va ser un objectiu de la reforma de la Via Laietana de Barcelona, finalitzada el 2025?",
+    "opciones": [
+      "Crear un centre comercial subterrani",
+      "Construir un peatge urbà",
+      "Ampliar preferentment l’espai de circulació dels cotxes particulars",
+      "Millorar la connexió entre barris i donar més espai a vianants, transport públic i bicicletes"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://ajuntament.barcelona.cat/pla-accio-govern2023-2027/ca/actuacio/reforma-de-la-laietana_493",
+    "explicacion": "El projecte va prioritzar la connexió entre el Gòtic i Sant Pere, Santa Caterina i la Ribera."
+  },
+  "P-006278": {
+    "pregunta": "Quina dona va renunciar a l’anonimat en el judici francès per violència sexual conegut internacionalment com a cas Pelicot?",
+    "opciones": [
+      "Marie Pelicot",
+      "Lucie Pelicot",
+      "Gisèle Pelicot",
+      "Dominique Pelicot"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.reuters.com/world/french-court-rejects-appeal-man-convicted-raping-gisele-pelicot-increases-2025-10-09/",
+    "explicacion": "Gisèle Pelicot va defensar públicament els drets de les víctimes durant el procés judicial."
+  },
+  "P-006295": {
+    "pregunta": "Quin tennista italià va acceptar una suspensió de tres mesos en virtut d’un acord amb l’Agència Mundial Antidopatge el febrer de 2025?",
+    "opciones": [
+      "Carlos Alcaraz",
+      "Jannik Sinner",
+      "Alexander Zverev",
+      "Casper Ruud"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.atptour.com/en/news/jannik-sinner-and-wada-statement-february-2025",
+    "explicacion": "L’acord va fixar un període d’inhabilitació entre febrer i maig de 2025."
+  },
+  "P-006308": {
+    "pregunta": "Quina directora catalana va competir a la secció oficial de Canes 2025 amb Romería?",
+    "opciones": [
+      "Carla Simón",
+      "Isabel Coixet",
+      "Mar Coll",
+      "Neus Ballús"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.festival-cannes.com/en/f/romeria/",
+    "explicacion": "Romería va participar en la competició oficial del festival de 2025."
+  },
+  "P-006334": {
+    "pregunta": "Quina marca va liderar les matriculacions de turismes elèctrics purs a Espanya el novembre de 2026, segons les dades de la DGT recopilades per ElecTrips?",
+    "opciones": [
+      "BMW",
+      "Ford",
+      "Volkswagen",
+      "Tesla"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://observatorio.electrips.es/matriculaciones-coches-electricos/noviembre-2026",
+    "explicacion": "Tesla va registrar 3.197 matriculacions de turismes elèctrics purs durant aquell mes."
+  },
+  "P-006410": {
+    "pregunta": "A quina comunitat autònoma pertany el monestir de Sixena, al qual s’ha ordenat judicialment retornar les pintures murals exposades al MNAC?",
+    "opciones": [
+      "Navarra",
+      "Comunitat Valenciana",
+      "Aragó",
+      "Madrid"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20261028/sijena-pinturas-supremo-exige-devolucion-mayo-2027/17284984.shtml",
+    "explicacion": "El monestir és a Osca; la resolució judicial d’octubre de 2026 fixa el maig de 2027 com a límit per al retorn."
+  },
+  "P-006415": {
+    "pregunta": "Com s’anomena el programa conjunt de Salut i Educació que promou la salut dels adolescents i l’atenció precoç de problemes de salut mental als centres de secundària catalans?",
+    "opciones": [
+      "Pla MOVES",
+      "Salut i Escola",
+      "Erasmus+",
+      "PROENCAT"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://salutpublica.gencat.cat/ca/ambits/promocio/salut-escola/",
+    "explicacion": "És un programa transversal de promoció de la salut i prevenció de riscos a secundària; no es presenta com una creació del curs 2024-2025."
+  },
+  "P-006539": {
+    "pregunta": "Qui encapçalava l’índex Bloomberg de les fortunes mundials segons la classificació consultada el 8 de desembre de 2026?",
+    "opciones": [
+      "Elon Musk",
+      "Jeff Bezos",
+      "Larry Ellison",
+      "Warren Buffett"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://bloomberg.com/billionaires/latest",
+    "explicacion": "El rànquing és variable; el lideratge correspon a la data de consulta, no a una classificació permanent."
+  },
+  "P-006684": {
+    "pregunta": "Quina llei va posar fi a la pròrroga pressupostària de la Generalitat de Catalunya per a l’any 2026?",
+    "opciones": [
+      "Llei 11/2025, de 29 de desembre",
+      "Llei 16/1991, de 10 de juliol",
+      "Llei 10/1994, d’11 de juliol",
+      "Llei 10/2026, de 9 de juliol"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://web.gencat.cat/ca/generalitat/accio-govern/pressupostos/actuals",
+    "explicacion": "El Parlament va aprovar els pressupostos el 2 de juliol de 2026."
   }
 }
