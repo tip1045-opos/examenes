@@ -2780,5 +2780,317 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.congreso.es/es/presidentes-del-congreso-de-los-diputados?codigo=200014&tipoHistorico=0",
     "explicacion": "Armengol va presidir el Congrés des de l’agost de 2023. Abans havia presidit el Govern de les Illes Balears entre 2015 i 2023."
+  },
+  "P-001869": {
+    "pregunta": "Quina formació va obtenir més vots a escala nacional en les eleccions legislatives argentines del 26 d’octubre de 2025?",
+    "opciones": [
+      "Fuerza Patria",
+      "Provincias Unidas",
+      "Frente de Izquierda y de Trabajadores",
+      "La Libertad Avanza"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://chequeado.com/el-explicador/calendario-electoral-2025-que-se-vota-cuando-y-donde/",
+    "explicacion": "La Libertad Avanza va ser la força més votada; Fuerza Patria va quedar segona. No s’han de confondre els comicis legislatius de 2025 amb els presidencials de 2023."
+  },
+  "P-003638": {
+    "pregunta": "Quin polític va assumir la presidència de Xile l’11 de març de 2026, en substitució de Gabriel Boric?",
+    "opciones": [
+      "Marco Enríquez-Ominami",
+      "Sebastián Sichel",
+      "José Antonio Kast",
+      "Evelyn Matthei"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.onar.gob.cl/jose-antonio-kast-asume-como-nuevo-presidente-de-la-republica-de-chile/",
+    "explicacion": "José Antonio Kast va assumir la presidència l’11 de març de 2026."
+  },
+  "P-003762": {
+    "pregunta": "Qui va guanyar la segona volta de les eleccions presidencials del Brasil del 25 d’octubre de 2026?",
+    "opciones": [
+      "Jair Bolsonaro",
+      "Tarcísio de Freitas",
+      "Luiz Inácio Lula da Silva",
+      "Flávio Bolsonaro"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20261025/elecciones-brasil-2026-resultados-ultima-hora-ganador-cronica/17282786.shtml",
+    "explicacion": "Lula va guanyar amb el 51,79% davant Flávio Bolsonaro, amb el 48,21%."
+  },
+  "P-003941": {
+    "pregunta": "Qui va encapçalar la candidatura d’ERC a la presidència de la Generalitat en les eleccions del 12 de maig de 2024?",
+    "opciones": [
+      "Oriol Junqueras i Vies",
+      "Roger Torrent i Ramió",
+      "Marta Rovira i Vergés",
+      "Pere Aragonès i Garcia"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.esquerra.cat/esquerra-erc-aragones-candidat-esquerra-republicana-eleccions-12-maig/",
+    "explicacion": "ERC va proclamar Pere Aragonès candidat a les eleccions del 12 de maig de 2024."
+  },
+  "P-003955": {
+    "pregunta": "Qui va obtenir més vots en les eleccions presidencials russes del març de 2024, segons els resultats oficials anunciats?",
+    "opciones": [
+      "Leonid Slutski",
+      "Vladímir Putin",
+      "Nikolai Kharitónov",
+      "Vladislav Davankov"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.reuters.com/world/europe/putin-wins-russian-presidential-election-with-8797-vote-first-official-results-2024-03-17/",
+    "explicacion": "Segons els resultats oficials anunciats, Putin va guanyar els comicis de març de 2024. La pregunta es refereix als resultats publicats, no a la qualitat democràtica del procés."
+  },
+  "P-003956": {
+    "pregunta": "Quina formació va obtenir el percentatge de vot més alt al Senat italià en les eleccions generals del 25 de setembre de 2022?",
+    "opciones": [
+      "Fratelli d’Italia",
+      "Partito Democratico",
+      "Movimento 5 Stelle",
+      "Lega"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.parlamento.it/leg/19/Elettorale/riepilogo.htm",
+    "explicacion": "Fratelli d’Italia, encapçalat per Giorgia Meloni, va obtenir el 26,04% dels vots al Senat."
+  },
+  "P-004008": {
+    "pregunta": "Quin partit va obtenir més escons a la Lok Sabha en les eleccions generals índies de 2024?",
+    "opciones": [
+      "Bharatiya Janata Party (BJP)",
+      "Indian National Congress (INC)",
+      "Samajwadi Party (SP)",
+      "All India Trinamool Congress (AITC)"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.everycrsreport.com/reports/IF12686.html",
+    "explicacion": "El BJP va aconseguir 240 escons, per sota dels 272 de la majoria absoluta; el Congrés Nacional Indi en va obtenir 99."
+  },
+  "P-001708": {
+    "pregunta": "Quin projecte europeu es van comprometre a explorar conjuntament Espanya i Portugal en la cimera bilateral del 6 de març de 2026?",
+    "opciones": [
+      "Una candidatura per acollir una gigafactoria d’intel·ligència artificial",
+      "Una candidatura per acollir la seu del Banc Central Europeu",
+      "Una candidatura per acollir la seu d’Europol",
+      "Una candidatura per acollir el Centre Europeu de Prevenció i Control de Malalties"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lamoncloa.gob.es/lang/en/gobierno/news/Paginas/2026/20260306-spain-portugal-ai-cooperation.aspx",
+    "explicacion": "La cimera de La Rábida va incloure un memoràndum per explorar una candidatura conjunta a una gigafactoria europea d’IA."
+  },
+  "P-001855": {
+    "pregunta": "Quina ciutat xinesa va acollir la reunió de líders de l’APEC els dies 18 i 19 de novembre de 2026?",
+    "opciones": [
+      "Guangzhou",
+      "Shenzhen",
+      "Pequín",
+      "Xangai"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.apec.org/meeting-papers/leaders-declarations/2026/2026-apec-leaders-declaration",
+    "explicacion": "La declaració oficial de l’APEC identifica Shenzhen com a seu de la reunió de líders de novembre de 2026."
+  },
+  "P-002695": {
+    "pregunta": "Quin objectiu global d’inversió anual en defensa i seguretat per al 2035 van acordar els aliats de l’OTAN a la cimera de la Haia de 2025?",
+    "opciones": [
+      "2% del PIB",
+      "5% del PIB",
+      "3,5% del PIB",
+      "4% del PIB"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+    "explicacion": "L’objectiu global és del 5%: almenys 3,5% per a defensa estricta i fins a 1,5% per a àmbits relacionats amb defensa i seguretat. No s’ha de confondre amb l’objectiu anterior del 2% ni amb la posició particular d’Espanya."
+  },
+  "P-002081": {
+    "pregunta": "A quin pas marítim va demanar l’OTAN que l’Iran respectés plenament la llibertat de navegació en la Declaració d’Ankara del 8 de juliol de 2026?",
+    "opciones": [
+      "Estret de Bab al-Màndab",
+      "Estret de Malacca",
+      "Estret de Gibraltar",
+      "Estret d’Ormuz"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+    "explicacion": "La Declaració d’Ankara fa referència expressa a l’estret d’Ormuz, entre el golf Pèrsic i el golf d’Oman."
+  },
+  "P-006685": {
+    "pregunta": "Quina mesura en matèria migratòria va aprovar el Govern espanyol l’abril de 2026?",
+    "opciones": [
+      "Una regularització exclusiva de treballadors temporers contractats a l’origen",
+      "Una autorització automàtica de residència per a tots els nous sol·licitants d’asil",
+      "Una ampliació general del període de residència turística a 180 dies",
+      "Una regularització administrativa extraordinària de persones migrants que ja residien a Espanya"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://ciudadaniaexterior.inclusion.gob.es/web/guest/w/el-gobierno-aprueba-la-regularizacion-administrativa-extraordinaria-de-personas-migrantes-que-ya-residen-en-espana",
+    "explicacion": "La mesura era una regularització extraordinària per a persones que complissin els requisits, inclosa la presència a Espanya anterior a l’1 de gener de 2026."
+  },
+  "P-003057": {
+    "pregunta": "Qui exerceix la vicepresidència primera del Govern espanyol en funcions a 11 de desembre de 2026?",
+    "opciones": [
+      "Yolanda Díaz Pérez",
+      "Sara Aagesen Muñoz",
+      "Félix Bolaños García",
+      "Carlos Cuerpo Caballero"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx",
+    "explicacion": "Carlos Cuerpo va assumir la vicepresidència primera el març de 2026; Díaz ocupa la segona i Aagesen la tercera."
+  },
+  "P-005649": {
+    "pregunta": "Qui ocupa el Ministeri d’Hisenda del Govern espanyol en funcions a 11 de desembre de 2026?",
+    "opciones": [
+      "Carlos Cuerpo Caballero",
+      "María Jesús Montero Cuadrado",
+      "Óscar López Águeda",
+      "Arcadi España García"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx",
+    "explicacion": "Arcadi España va substituir María Jesús Montero el març de 2026. Funció Pública és una cartera diferenciada."
+  },
+  "P-005446": {
+    "pregunta": "Quantes vicepresidències té el Govern espanyol en funcions a 11 de desembre de 2026?",
+    "opciones": [
+      "Quatre: Carlos Cuerpo, Yolanda Díaz, Sara Aagesen i Félix Bolaños",
+      "Dues: Carlos Cuerpo i Yolanda Díaz",
+      "Tres: Carlos Cuerpo, Yolanda Díaz i Sara Aagesen",
+      "Tres: Carlos Cuerpo, Yolanda Díaz i María Jesús Montero"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx",
+    "explicacion": "La composició oficial identifica tres vicepresidències: Cuerpo, Díaz i Aagesen."
+  },
+  "P-003952": {
+    "pregunta": "Qui ocupa el Ministeri de la Presidència, Justícia i Relacions amb les Corts en funcions a 11 de desembre de 2026?",
+    "opciones": [
+      "Félix Bolaños García",
+      "Fernando Grande-Marlaska Gómez",
+      "José Manuel Albares Bueno",
+      "Ángel Víctor Torres Pérez"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx",
+    "explicacion": "Bolaños ocupa la cartera de Presidència i Justícia; els altres són titulars d’Interior, Exteriors i Política Territorial, respectivament."
+  },
+  "P-003648": {
+    "pregunta": "Qui ocupa el càrrec de primer ministre del Regne Unit a 11 de desembre de 2026?",
+    "opciones": [
+      "Andy Burnham",
+      "Keir Starmer",
+      "Rishi Sunak",
+      "Kemi Badenoch"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.gov.uk/government/ministers/prime-minister",
+    "explicacion": "Burnham va assumir el càrrec el 20 de juliol de 2026."
+  },
+  "P-003759": {
+    "pregunta": "Qui exerceix la cancelleria federal d’Alemanya a 11 de desembre de 2026?",
+    "opciones": [
+      "Lars Klingbeil",
+      "Friedrich Merz",
+      "Olaf Scholz",
+      "Frank-Walter Steinmeier"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.auswaertiges-amt.de/en/aussenpolitik/laenderinformationen/deutschland-node",
+    "explicacion": "Friedrich Merz és canceller des del maig de 2025; Scholz és el seu predecessor i Steinmeier és el president federal."
+  },
+  "P-003753": {
+    "pregunta": "Qui exerceix la presidència de Síria a 11 de desembre de 2026?",
+    "opciones": [
+      "Bashar al-Assad",
+      "Mohammed al-Bashir",
+      "Asaad al-Shaibani",
+      "Ahmad al-Sharaa"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://sana.sy/en/presidency/",
+    "explicacion": "Ahmad al-Sharaa exerceix la presidència de Síria, segons les comunicacions oficials de desembre de 2026."
+  },
+  "P-004137": {
+    "pregunta": "Qui exerceix la presidència del Consell de Ministres d’Itàlia a 11 de desembre de 2026?",
+    "opciones": [
+      "Matteo Salvini",
+      "Antonio Tajani",
+      "Mario Draghi",
+      "Giorgia Meloni"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://presidenza.governo.it/AmministrazioneTrasparente/Organizzazione/OrganiIndirizzoPolitico/GovernoMeloni/Pres_Meloni.html",
+    "explicacion": "Meloni ocupa el càrrec des del 22 d’octubre de 2022."
+  },
+  "P-004214": {
+    "pregunta": "Quin estat europeu va proclamar Guillem com a gran duc el 3 d’octubre de 2025, després de l’abdicació del seu pare?",
+    "opciones": [
+      "Bèlgica",
+      "Països Baixos",
+      "Luxemburg",
+      "Liechtenstein"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://monarchie.lu/en/grand-ducal-family/hrh-grand-duke-0",
+    "explicacion": "Guillem va succeir el gran duc Enric a Luxemburg el 3 d’octubre de 2025."
+  },
+  "P-002741": {
+    "pregunta": "Quina ciutat va ser declarada capital de Guinea Equatorial mitjançant el Decret llei 1/2026, de 2 de gener?",
+    "opciones": [
+      "Malabo",
+      "Bata",
+      "Mongomo",
+      "Ciudad de la Paz (Djibloho)"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.guineaecuatorialpress.com/noticias/decreto_ley_por_el_que_se_declara_la_ciudad_de_la_paz_djibloho_capital_de_la_republica_de_guinea_ecuatorial",
+    "explicacion": "El decret va declarar Ciudad de la Paz la nova capital, en substitució de Malabo."
+  },
+  "P-001723": {
+    "pregunta": "Qui ocupa el càrrec de Síndic o Síndica de Greuges de Catalunya a 11 de desembre de 2026?",
+    "opciones": [
+      "Mercè Caso Señal",
+      "Esther Giménez-Salinas i Colomer",
+      "Rafael Ribó i Massó",
+      "Ángel Gabilondo Pujol"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.sindic.cat/ES/page.asp?id=620",
+    "explicacion": "Giménez-Salinas és síndica des del 14 de juliol de 2022; Ribó va ser el predecessor."
+  },
+  "P-001731": {
+    "pregunta": "Quin tribunal internacional tramita el cas Mèxic contra Equador relatiu a l’ambaixada mexicana a Quito, iniciat l’abril de 2024?",
+    "opciones": [
+      "Tribunal Permanent d’Arbitratge",
+      "Tribunal Internacional de Justícia",
+      "Tribunal Penal Internacional",
+      "Cort Interamericana de Drets Humans"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://icj-web.leman.un-icc.cloud/case/194",
+    "explicacion": "Mèxic va iniciar el procediment davant el Tribunal Internacional de Justícia l’11 d’abril de 2024; el cas figura al registre del tribunal."
   }
 }
