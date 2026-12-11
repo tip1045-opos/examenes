@@ -10567,5 +10567,252 @@
     "fecha": "2026-12-11",
     "fuente": "https://prod.millercenter.org/president/biden",
     "explicacion": "Joe Biden va ser el 46è president dels Estats Units, durant el mandat 2021-2025."
+  },
+  "P-000119": {
+    "pregunta": "Quin expresident de la Generalitat va quedar exclòs del procediment penal del cas Pujol per problemes de comprensió que afectaven el seu dret de defensa, segons la resolució coneguda el 30 de novembre de 2026?",
+    "opciones": [
+      "Jordi Pujol i Soley",
+      "Pere Aragonès i Garcia",
+      "Carles Puigdemont i Casamajó",
+      "José Montilla i Aguilera"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20261130/audiencia-nacional-condena-16-jordi-pujol-ferrusola-anos/17337377.shtml",
+    "explicacion": "La causa es va arxivar respecte de l’expresident per la seva situació cognitiva; no se’l va condemnar en aquesta sentència."
+  },
+  "P-001179": {
+    "pregunta": "Quin magistrat va ser el ponent de la sentència del Tribunal Suprem del 14 d’octubre de 2019 en el judici del procés?",
+    "opciones": [
+      "Pablo Llarena",
+      "Manuel Marchena",
+      "Carmen Lamela",
+      "Carlos Lesmes"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lavanguardia.com/politica/20191014/47904291566/sentencia-proces-caso-1o-manuel-marchena.html",
+    "explicacion": "Manuel Marchena va presidir el tribunal i va redactar la ponència de la sentència."
+  },
+  "P-001459": {
+    "pregunta": "Quina vicepresidenta de la Generalitat Valenciana va anunciar la seva dimissió el 21 de juny de 2022?",
+    "opciones": [
+      "Yolanda Díaz",
+      "Irene Montero",
+      "Mònica Oltra",
+      "Gabriela Bravo"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20220621/oltra-dimite-vicepresidenta-generalitat-valenciana/2385004.shtml",
+    "explicacion": "Mònica Oltra va dimitir el juny de 2022. La pregunta es refereix a la dimissió i no pressuposa culpabilitat penal."
+  },
+  "P-001506": {
+    "pregunta": "Qui va substituir Itamar Ben Gvir al capdavant del Ministeri de Seguretat Nacional d’Israel en el nou govern de Gadi Eisenkot del 10 de desembre de 2026?",
+    "opciones": [
+      "Benjamin Netanyahu",
+      "Yair Lapid",
+      "Avigdor Lieberman",
+      "Yair Golan"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/mundo/2026-12-10/composicion-gobierno-eisenkot-israel-presentacion-parlamento/",
+    "explicacion": "Yair Golan va assumir la cartera de Seguretat Nacional amb el canvi de govern. La investidura d’Eisenkot del 10 de desembre està confirmada a https://agenciaajn.com/noticia/gadi-eisenkot-asumio-como-primer-ministro-de-israel-tras-la-aprobacion-del-gobierno-numero-38-318503."
+  },
+  "P-001690": {
+    "pregunta": "Quin incident va protagonitzar un manifestant durant la visita de Carles III a York el 9 de novembre de 2022?",
+    "opciones": [
+      "Va llançar ous en direcció al monarca",
+      "Va interrompre un discurs al Parlament",
+      "Va ocupar un edifici municipal",
+      "Va bloquejar una estació ferroviària"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/play/videos/informativo-24h/lanzan-huevos-rey-inglaterra-carlos-iii/6732200/",
+    "explicacion": "La policia de York va detenir un home que havia intentat llançar ous al rei."
+  },
+  "P-001695": {
+    "pregunta": "A quin cos pertanyia l’agent condemnat el novembre de 2022 per difondre un vídeo fals a les xarxes socials per estigmatitzar menors migrants?",
+    "opciones": [
+      "Policia Nacional",
+      "Guàrdia Civil",
+      "Mossos d’Esquadra",
+      "Policia Local"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20221108/quince-meses-carcel-primer-condenado-por-fake-news-contra-menores-migrantes/2408320.shtml",
+    "explicacion": "L’agent de la Guàrdia Civil va acceptar una condemna per un delicte contra els drets fonamentals."
+  },
+  "P-001697": {
+    "pregunta": "Quina cambra del Congrés dels Estats Units va renovar els seus 435 escons en les eleccions legislatives de mig mandat del novembre de 2022?",
+    "opciones": [
+      "Senat",
+      "Cambra dels Lords",
+      "Cambra de Representants",
+      "Assemblea Nacional"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/elecciones-legislativas-estados-unidos-2022/",
+    "explicacion": "La Cambra de Representants es renova íntegrament cada dos anys; el Senat ho fa parcialment."
+  },
+  "P-001710": {
+    "pregunta": "Quina jurisdicció va rebutjar el 6 d’octubre de 2023 la demanda civil de Corinna Larsen contra Joan Carles I per manca de competència jurisdiccional?",
+    "opciones": [
+      "Justícia espanyola",
+      "Justícia francesa",
+      "Justícia alemanya",
+      "Justícia d’Anglaterra i Gal·les"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/espana/2023-10-06/justicia-britanica-juan-carlos-corinna/",
+    "explicacion": "El Tribunal Superior d’Anglaterra i Gal·les va considerar que no tenia jurisdicció per conèixer la demanda."
+  },
+  "P-001728": {
+    "pregunta": "Quin raper va ingressar voluntàriament a la presó de Brians 2 l’abril de 2024 per complir una condemna de sis mesos per conducció temerària?",
+    "opciones": [
+      "Morad",
+      "Alejandro Sanz",
+      "Pablo Hasél",
+      "C. Tangana"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/cultura/2024-04-09/rapero-morad-ingresa-prision-condena-seis-meses-por-conduccion-temeraria/",
+    "explicacion": "EFE va informar del seu ingrés voluntari per complir la condemna corresponent a fets de 2022."
+  },
+  "P-003370": {
+    "pregunta": "Quina pena de presó va imposar el Tribunal Suprem a José Luis Ábalos en la sentència del cas Mascaretes del 22 de juny de 2026?",
+    "opciones": [
+      "19 anys i 8 mesos",
+      "24 anys i 3 mesos",
+      "16 anys i 6 mesos",
+      "4 anys i 6 mesos"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/espana/2026-06-22/abalos-condenado-carcel-koldo-mascarillas/",
+    "explicacion": "La pena imposada és de 24 anys i 3 mesos, amb un màxim de compliment de 16 anys i mig. No s’han de confondre els dos conceptes."
+  },
+  "P-003749": {
+    "pregunta": "Quin mandat presidencial va iniciar Vladímir Putin a Rússia el 7 de maig de 2024?",
+    "opciones": [
+      "Tercer",
+      "Quart",
+      "Cinquè",
+      "Sisè"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20240507/vladimir-putin-investidura-presidente-rusia-guerra-en-ucrania/16092345.shtml",
+    "explicacion": "La investidura de maig de 2024 va donar inici al cinquè mandat presidencial de Putin."
+  },
+  "P-003818": {
+    "pregunta": "En quin país es va produir un intent de cop d’estat militar el juliol de 2016 contra el govern presidit per Recep Tayyip Erdogan?",
+    "opciones": [
+      "Líbia",
+      "Síria",
+      "Mali",
+      "Turquia"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://exteriores.gob.es/es/Comunicacion/Comunicados/Paginas/2016_COMUNICADOS/20160716_COMU203.aspx",
+    "explicacion": "El Govern d’Espanya va condemnar l’intent de cop a Turquia en el comunicat del 16 de juliol de 2016."
+  },
+  "P-003935": {
+    "pregunta": "Quin conseller de Justícia de la Generalitat va certificar el tancament definitiu de la presó Model de Barcelona el 8 de juny de 2017?",
+    "opciones": [
+      "Carles Mundó",
+      "Ramon Espadaler",
+      "Rafael Catalá",
+      "Pablo Llarena"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.europapress.es/sociedad/noticia-carcel-modelo-cierra-centro-penitenciario-abrira-publico-julio-26-noviembre-20170608151604.html",
+    "explicacion": "Carles Mundó era el conseller de Justícia quan la Model va deixar de funcionar com a centre penitenciari."
+  },
+  "P-003943": {
+    "pregunta": "Quina mesura va considerar constitucionalment adequada el Tribunal Constitucional en la STC 58/2018 sobre el dret a l’oblit en una hemeroteca digital?",
+    "opciones": [
+      "Eliminar obligatòriament totes les notícies antigues",
+      "Limitar la indexació dels noms i cognoms en el cercador intern en el cas concret",
+      "Prohibir totes les hemeroteques digitals",
+      "Permetre sempre la indexació sense cap ponderació"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-9534",
+    "explicacion": "La sentència pondera el dret a la informació amb l’honor, la intimitat i la protecció de dades; no estableix una prohibició general de cercar noms."
+  },
+  "P-003954": {
+    "pregunta": "Quin país va aixecar la prohibició general que impedia a les dones conduir automòbils el juny de 2018?",
+    "opciones": [
+      "Iran",
+      "Marroc",
+      "Aràbia Saudita",
+      "Egipte"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20180623/mujeres-ya-pueden-conducir-arabia-saudi/1755061.shtml",
+    "explicacion": "L’Aràbia Saudita va permetre legalment la conducció a les dones el juny de 2018."
+  },
+  "P-005761": {
+    "pregunta": "Qui va ser escollida Defensora de la Ciutadania de Mataró pel Ple municipal del 3 de juliol de 2025 i figura al web municipal consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Esther Giménez-Salinas",
+      "Rafael Ribó",
+      "Núria Moreno",
+      "Núria Calpe i Marquet"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://capitaleconomiasocial.mataro.cat/ca/lajuntament/defensoria-de-la-ciutadania",
+    "explicacion": "El web de l’Ajuntament confirma l’elecció de Núria Calpe i Marquet el juliol de 2025."
+  },
+  "P-006153": {
+    "pregunta": "Quina actriu, presidenta de l’Acadèmia de Cinema entre 2000 i 2003 i guardonada amb el Goya d’Honor el 2018, va morir el 17 de desembre de 2024?",
+    "opciones": [
+      "Marisa Paredes",
+      "Concha Velasco",
+      "Victoria Abril",
+      "Carmen Maura"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.academiadecine.com/2024/12/17/fallece-marisa-paredes/",
+    "explicacion": "L’Acadèmia de Cinema va comunicar la defunció de la seva expresidenta."
+  },
+  "P-006284": {
+    "pregunta": "A quantes hores setmanals pretenia reduir la jornada ordinària màxima el projecte de llei aprovat pel Consell de Ministres el 6 de maig de 2025, retornat al Govern pel Congrés el setembre del mateix any?",
+    "opciones": [
+      "35 hores",
+      "37,5 hores",
+      "38 hores",
+      "39 hores"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2025/060525-rueda-de-prensa-ministros.aspx",
+    "explicacion": "El projecte proposava 37,5 hores, però el Congrés en va acordar la devolució el 10 de setembre de 2025: https://www.congreso.es/eu/busqueda-de-publicaciones?_publicaciones_id_texto=BOCG-15-A-58-3.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal. No s’ha de confondre la proposta amb una llei aprovada."
+  },
+  "P-006322": {
+    "pregunta": "Quin candidat opositor veneçolà que es va presentar a les eleccions presidencials de 2024 va rebre asil polític a Espanya el desembre de 2024?",
+    "opciones": [
+      "Nicolás Maduro",
+      "Gustavo Petro",
+      "Edmundo González Urrutia",
+      "Juan Guaidó"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20241220/espana-concede-asilo-opositor-venezolano-edmundo-gonzalez/16381900.shtml",
+    "explicacion": "El ministre espanyol d’Afers Exteriors va confirmar la concessió d’asil el 20 de desembre de 2024."
   }
 }
