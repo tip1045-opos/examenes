@@ -9007,5 +9007,343 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-8872",
     "explicacion": "El Reial decret 326/2026 regula el Pla Estatal d’Habitatge 2026-2030 i identifica el desequilibri estructural de l’oferta."
+  },
+  "P-001729": {
+    "pregunta": "En quins tres equipaments de Castelldefels es van finalitzar les instal·lacions fotovoltaiques anunciades el 8 d’abril de 2024?",
+    "opciones": [
+      "Prefectura de Policia Local, Biblioteca Ramon Fernàndez Jurado i Pista Poliesportiva de Can Roca",
+      "Ajuntament, CAP El Castell i estació de tren",
+      "Biblioteca, mercat municipal i CAP Can Bou",
+      "Tots els edificis municipals"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castelldefels.org/ca/actualitat/elcastell/noticies/mesures-d2019estalvi-energetic-i-de-reduccio-d2019emissions-contaminants-en-3-equipaments-municipals",
+    "explicacion": "L’Ajuntament va anunciar la finalització de les tres instal·lacions el 8 d’abril de 2024."
+  },
+  "P-001775": {
+    "pregunta": "¿Qué centros de atención primaria de Castelldefels fueron seleccionados para implantar el modelo CSIR en 2025?",
+    "opciones": [
+      "CAP Can Bou únicamente",
+      "CAP El Castell y CASAP Can Bou",
+      "CAP El Castell únicamente",
+      "CAP El Castell y CAP de Gavà"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castelldefels.org/es/actualidad/el-castell/noticias/centros-atencion-primaria-de-castelldefels-escogidos-para-seguir-el-nuevo-modelo-sanitario",
+    "explicacion": "El Ayuntamiento confirmó la selección de los dos equipos en 2025."
+  },
+  "P-001780": {
+    "pregunta": "¿Qué colegio de Castelldefels figura en la lista Forbes de los 100 mejores colegios de España de 2026?",
+    "opciones": [
+      "Colegio Torre Barona",
+      "Lycée International Barcelona-Bon Soley",
+      "The British School of Barcelona",
+      "Escola Garigot"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://forbes.es/listas/885405/lista-forbes-los-100-mejores-colegios-2026/",
+    "explicacion": "La edición de 2026 de Forbes incluye The British School of Barcelona."
+  },
+  "P-005989": {
+    "pregunta": "Quin és l’horari ordinari de restricció de la ZBE Rondes de Barcelona els dies laborables de dilluns a divendres?",
+    "opciones": [
+      "De 6 a 22 h",
+      "De 9 a 17 h",
+      "Les 24 hores",
+      "De 7 a 20 h"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.amb.cat/es/web/mobilitat/mobilitat-sostenible/zbe/zones-baixes-emissions/vehicles-afectats",
+    "explicacion": "L’AMB fixa l’horari ordinari de 7 a 20 h, sens perjudici de les excepcions i autoritzacions."
+  },
+  "P-005991": {
+    "pregunta": "Com s’anomena el programa municipal de Barcelona que reserva temporalment espais viaris per a vianants durant els caps de setmana?",
+    "opciones": [
+      "Obrim Carrers",
+      "Barcelona, posa’t guapa",
+      "Carrers sense fum",
+      "Camins escolars"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.barcelona.cat/mobilitat/es/obrim-carrers",
+    "explicacion": "Obrim Carrers és una iniciativa municipal de recuperació temporal de l’espai viari."
+  },
+  "P-006007": {
+    "pregunta": "Amb quina plaça de Barcelona es relaciona el projecte d’ampliació del MACBA iniciat el 2025?",
+    "opciones": [
+      "Plaça de les Glòries",
+      "Plaça dels Àngels",
+      "Plaça del Rei",
+      "Pla de Palau"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.macba.cat/ca/projecte-dampliacio/",
+    "explicacion": "L’ampliació al Convent dels Àngels s’emmarca en la reordenació de la plaça dels Àngels."
+  },
+  "P-006043": {
+    "pregunta": "Des de quina data es prohibeix fumar amb caràcter general a les platges de Barcelona, amb l’excepció dels espais ocupats per les guinguetes-bar de temporada?",
+    "opciones": [
+      "1 de gener de 2020",
+      "26 de març de 2021",
+      "30 de juliol de 2022",
+      "1 de gener de 2024"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://guia.barcelona.cat/ca/detall/platja-de-sant-sebastia_92086030398.html",
+    "explicacion": "La prohibició general va entrar en vigor el 30 de juliol de 2022; el 2021 hi havia una prova pilot limitada."
+  },
+  "P-006055": {
+    "pregunta": "Com s’anomena el funicular que connecta la plaça del Doctor Andreu amb el cim del Tibidabo?",
+    "opciones": [
+      "La Talaia",
+      "El Giradabo",
+      "Tibidabo Express",
+      "Cuca de Llum"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://tibidabo.cat/es/funicular/cuca-de-llum",
+    "explicacion": "Cuca de Llum és el nom del funicular renovat del Tibidabo."
+  },
+  "P-006132": {
+    "pregunta": "A quin barri de Barcelona està vinculada la reivindicació veïnal de l’autobús 47 protagonitzada per Manolo Vital el 1978?",
+    "opciones": [
+      "Torre Baró",
+      "El Carmel",
+      "Vallbona",
+      "La Guineueta"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://guia.barcelona.cat/ca/detall/itinerari-mes-enlla-del-47_99400730985.html",
+    "explicacion": "L’itinerari municipal del 47 recupera la memòria de Torre Baró i els seus veïns."
+  },
+  "P-006313": {
+    "pregunta": "Quina és la denominació oficial de l’aeroport de Barcelona-El Prat des de l’1 de març de 2019?",
+    "opciones": [
+      "Barcelona-El Prat Adolfo Suárez",
+      "Josep Tarradellas Barcelona-El Prat",
+      "Barcelona-El Prat Jordi Pujol",
+      "Barcelona-El Prat Francesc Macià"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.aena.es/es/josep-tarradellas-barcelona-el-prat/conocenos/historia.html",
+    "explicacion": "Aena situa el canvi de denominació oficial l’1 de març de 2019."
+  },
+  "P-004495": {
+    "pregunta": "Quins municipis connecta el corredor BRCAT objecte de la reforma integral del transport públic entre Girona i Salt?",
+    "opciones": [
+      "Salt i Bescanó",
+      "Girona i Sarrià de Ter",
+      "Girona i Salt",
+      "Girona i Figueres"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://territori.gencat.cat/ca/detalls/Article/brt-girona-salt",
+    "explicacion": "El corredor BRCAT Girona-Salt prioritza i millora el servei d’autobús entre els dos municipis."
+  },
+  "P-000587": {
+    "pregunta": "Quantes línies formen la xarxa de Mataró Bus segons la informació municipal consultada l’11 de desembre de 2026?",
+    "opciones": [
+      "5",
+      "6",
+      "10",
+      "8"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.mataro.cat/ca/temes/mobilitat-i-transports/transport-public/mataro-bus",
+    "explicacion": "La xarxa municipal consta de vuit línies."
+  },
+  "P-000730": {
+    "pregunta": "A quina platja de Mataró hi ha l’espai habilitat per a gossos durant la temporada de bany, segons la informació municipal consultada el desembre de 2026?",
+    "opciones": [
+      "Ponent",
+      "Callao",
+      "Sant Simó",
+      "Varador"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.mataro.cat/ca/temes/benestar-animal/preguntes-frequents/benestar-animal",
+    "explicacion": "L’espai habilitat ocupa part de la platja de Ponent."
+  },
+  "P-005741": {
+    "pregunta": "Qui és l’alcalde de Mataró segons la convocatòria municipal del 5 de novembre de 2026?",
+    "opciones": [
+      "Alfons Canela Serrano",
+      "David Bote Paz",
+      "Anna Salicrú i Maltas",
+      "Núria Moreno Romero"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://capitaleconomiasocial.mataro.cat/ca/lajuntament/ple/ordres-del-dia-de-laudiencia-previa-al-ple/audiencia-previa-al-ple-municipal-doctubre-01-10-2026-1",
+    "explicacion": "La convocatòria del 5 de novembre identifica David Bote com a alcalde."
+  },
+  "P-000017": {
+    "pregunta": "Qui era el regidor d’Esports de Roses en la presentació del MICFootball 2026?",
+    "opciones": [
+      "Joan Plana Sagué",
+      "Ester Navas Hernández",
+      "Miguel Ángel Muñoz",
+      "Joana Pérez González"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.roses.cat/noticies/roses-acollira-44-partits-del-micfootball-2026",
+    "explicacion": "La notícia municipal identifica Miguel Ángel Muñoz com a regidor d’Esports."
+  },
+  "P-000122": {
+    "pregunta": "Qui era l’alcalde de Roses en la presentació municipal del MICFootball 2026?",
+    "opciones": [
+      "Joan Plana Sagué",
+      "Sílvia Ripoll Cayuela",
+      "Juan Manuel Fernández Martínez",
+      "Josep Maria Martínez Chinchilla"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.roses.cat/noticies/roses-acollira-44-partits-del-micfootball-2026",
+    "explicacion": "La notícia de presentació identifica Josep Maria Martínez com a alcalde."
+  },
+  "P-001308": {
+    "pregunta": "Qui ocupa l’alcaldia de Castelló d’Empúries segons el web municipal consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Anna Massot Font",
+      "Cristina Bech Paola",
+      "Salvi Güell Bohigas",
+      "Elena Solana Cazorla"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/ajuntament/alcaldessa/",
+    "explicacion": "El web municipal identifica Anna Massot Font com a alcaldessa."
+  },
+  "P-001365": {
+    "pregunta": "Qui és l’alcaldessa de Castelló d’Empúries a 11 de desembre de 2026, segons el web municipal?",
+    "opciones": [
+      "Núria Parlon Gil",
+      "Anna Massot Font",
+      "Agnès Lladó Saus",
+      "Montse de la Llave"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/ajuntament/alcaldessa/",
+    "explicacion": "El web municipal identifica Anna Massot Font com a alcaldessa."
+  },
+  "P-001462": {
+    "pregunta": "Qui ocupa l’alcaldia de Castelló d’Empúries en la data de consulta, 11 de desembre de 2026?",
+    "opciones": [
+      "Santiago Vila i Vicente",
+      "Joan Basí",
+      "Anna Massot Font",
+      "Salvi Güell Bohigas"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/ajuntament/alcaldessa/",
+    "explicacion": "La titular de l’alcaldia indicada al web municipal és Anna Massot Font."
+  },
+  "P-002682": {
+    "pregunta": "Qui té atribuïda l’àrea de Seguretat Ciutadana a Sant Fruitós de Bages segons l’equip de govern consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Joan Carles Batanés",
+      "Carme Cruz",
+      "Xavier Racero",
+      "Núria Clarella Amenedo"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.santfruitos.cat/ajuntament/consistori/equip-de-govern",
+    "explicacion": "Núria Clarella té atribuïda l’àrea de Seguretat Ciutadana."
+  },
+  "P-002738": {
+    "pregunta": "Qui ocupa la tercera tinença d’alcaldia de Sant Fruitós de Bages a 11 de desembre de 2026 segons el web municipal?",
+    "opciones": [
+      "Núria Clarella Amenedo",
+      "Xavier Racero Esquius",
+      "Carme Cruz Sánchez",
+      "Albert Planas Feixó"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.santfruitos.cat/ajuntament/consistori/equip-de-govern",
+    "explicacion": "El web identifica Núria Clarella com a tercera tinenta d’alcalde."
+  },
+  "P-002811": {
+    "pregunta": "Qui ocupa l’alcaldia de Sant Fruitós de Bages segons el web municipal consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Núria Clarella",
+      "Joan Carles Batanés Subirana",
+      "Carme Cruz",
+      "Xavier Racero"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.santfruitos.cat/ajuntament/consistori/equip-de-govern",
+    "explicacion": "L’alcalde que figura a l’equip de govern és Joan Carles Batanés."
+  },
+  "P-002855": {
+    "pregunta": "Qui és l’alcalde de Sant Fruitós de Bages a 11 de desembre de 2026 segons el web municipal?",
+    "opciones": [
+      "Núria Parlon",
+      "David Serrano",
+      "Joan Carles Batanés Subirana",
+      "Núria Clarella"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.santfruitos.cat/ajuntament/consistori/equip-de-govern",
+    "explicacion": "Joan Carles Batanés figura com a alcalde."
+  },
+  "P-002881": {
+    "pregunta": "Qui encapçala l’equip de govern de Sant Fruitós de Bages en qualitat d’alcalde a 11 de desembre de 2026?",
+    "opciones": [
+      "Carme Cruz Sánchez",
+      "Àdria Mazcuñan Claret",
+      "Felip Echarri Gil",
+      "Joan Carles Batanés Subirana"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.santfruitos.cat/ajuntament/consistori/equip-de-govern",
+    "explicacion": "El web municipal confirma Joan Carles Batanés com a alcalde."
+  },
+  "P-004399": {
+    "pregunta": "Qui ocupa l’alcaldia de Palafrugell segons el web municipal consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Laura Millán Morales",
+      "Xavier Rangel",
+      "Margarita Mauri",
+      "Judit Zaragoza"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.palafrugell.cat/l-ajuntament/govern/equip-de-govern",
+    "explicacion": "Laura Millán és alcaldessa des de l’octubre de 2024."
+  },
+  "P-004696": {
+    "pregunta": "Qui ocupa l’alcaldia de Premià de Mar segons el web municipal consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Damià del Clot i Trias",
+      "Rafael Navarro Álvarez",
+      "Josep Triadó i Bergés",
+      "Carola Llauró i Sastre"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://premiademar.cat/area.php?id=47",
+    "explicacion": "El Gabinet d’Alcaldia identifica Rafa Navarro com a alcalde."
   }
 }
