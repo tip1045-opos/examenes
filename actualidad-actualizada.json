@@ -3950,5 +3950,642 @@
     "fecha": "2026-12-11",
     "fuente": "https://worldathletics.org/news/press-releases/ratified-world-records-sawe-ehammer-charlton-mcrae-yan-duplantis-assefa",
     "explicacion": "Sawe va córrer en 1:59:30. El rècord va ser ratificat per World Athletics; el repte de Kipchoge de 2019 no era homologable."
+  },
+  "P-000018": {
+    "pregunta": "Quina campiona olímpica de bàdminton a Rio 2016 va anunciar la retirada professional el 26 de març de 2026?",
+    "opciones": [
+      "Carolina Marín",
+      "Mireia Belmonte",
+      "Lydia Valentín",
+      "Arantxa Sánchez Vicario"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.badminton.es/news/163011/Carolina-Marin-anuncia-su-retirada-del-badminton",
+    "explicacion": "Carolina Marín va anunciar la retirada el 26 de març de 2026."
+  },
+  "P-000313": {
+    "pregunta": "De quin club va ser inhabilitat com a director Roman Abramóvitx per la Premier League el març de 2022?",
+    "opciones": [
+      "Arsenal",
+      "Chelsea",
+      "Manchester City",
+      "Tottenham"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.premierleague.com/en/news/2527612?sf254422036=1",
+    "explicacion": "La Premier League va inhabilitar-lo com a director del Chelsea, no com a president."
+  },
+  "P-000693": {
+    "pregunta": "Quina futbolista va guanyar la Pilota d’Or del Mundial femení de la FIFA de 2023?",
+    "opciones": [
+      "Olga Carmona",
+      "Salma Paralluelo",
+      "Aitana Bonmatí",
+      "Jennifer Hermoso"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/every-fifa-womens-world-cup-golden-ball-winner",
+    "explicacion": "Aitana fou la millor jugadora; Paralluelo, la millor jove."
+  },
+  "P-000951": {
+    "pregunta": "Quina campiona olímpica espanyola de bàdminton es va perdre els Jocs de Tòquio 2020, disputats el 2021, per una lesió?",
+    "opciones": [
+      "Ana Peleteiro",
+      "Mireia Belmonte",
+      "Lydia Valentín",
+      "Carolina Marín"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/deportes/20260326/carolina-marin-legado-mejor-jugadora-europea-badminton-historia/16998538.shtml",
+    "explicacion": "Marín no hi va participar per una lesió de genoll; no per la COVID-19."
+  },
+  "P-001159": {
+    "pregunta": "En quin país es va disputar el Mundial d’atletisme de Doha 2019?",
+    "opciones": [
+      "Qatar",
+      "Aràbia Saudita",
+      "Iemen",
+      "Emirats Àrabs Units"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://worldathletics.org/results/world-athletics-championships",
+    "explicacion": "Doha és la capital de Qatar."
+  },
+  "P-001214": {
+    "pregunta": "A prop de quina ciutat suïssa va patir un accident de bicicleta Fernando Alonso el febrer de 2021?",
+    "opciones": [
+      "Zuric",
+      "Lugano",
+      "Ginebra",
+      "Berna"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/deportes/20210211/fernando-alonso-atropello-lugano/2075125.shtml",
+    "explicacion": "L’accident es va produir als voltants de Lugano."
+  },
+  "P-001262": {
+    "pregunta": "Quin d’aquests esports no forma part del programa olímpic de Los Angeles 2028?",
+    "opciones": [
+      "Rugbi a set",
+      "Tennis de taula",
+      "Pàdel",
+      "Lluita lliure"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://padel.how/blog/is-padel-an-olympic-sport/",
+    "explicacion": "El pàdel no està inclòs en el programa de LA28."
+  },
+  "P-001321": {
+    "pregunta": "Quines seleccions van disputar la final de la Copa Amèrica de futbol de 2024?",
+    "opciones": [
+      "Brasil i Argentina",
+      "Uruguai i Colòmbia",
+      "Brasil i Uruguai",
+      "Argentina i Colòmbia"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/1O5w7HVy0XgT7zTcGD1qLYVPEPvBMZGy0/view#page=9",
+    "explicacion": "Argentina va guanyar la final contra Colòmbia. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-001700": {
+    "pregunta": "Quin futbolista del FC Barcelona va anunciar la retirada del futbol professional el novembre de 2022?",
+    "opciones": [
+      "Gerard Piqué",
+      "Pablo Torre",
+      "Raphinha",
+      "Pedri"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/1QV4rkLlTRkd3bbfAzMr27-ja2hnAF7gf/view#page=5",
+    "explicacion": "Gerard Piqué va deixar el futbol professional el novembre de 2022. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-001762": {
+    "pregunta": "A 11 de diciembre de 2026, ¿quién es el entrenador del primer equipo masculino del FC Barcelona?",
+    "opciones": [
+      "Jagoba Arrasate",
+      "Hansi Flick",
+      "Carlos Corberán",
+      "Xavi Hernández"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fcbarcelona.com/en/news/4620786/hansi-flick-i-am-proud-of-the-team",
+    "explicacion": "Flick sigue al frente del equipo; renovó hasta 2028."
+  },
+  "P-001763": {
+    "pregunta": "¿Quién es la primera capitana del FC Barcelona femenino en la temporada 2026-2027?",
+    "opciones": [
+      "Marta Torrejón",
+      "Irene Paredes",
+      "Patri Guijarro",
+      "Aitana Bonmatí"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fcbarcelona.es/es/noticias/4563272/el-barca-femeni-define-su-nuevo-grupo-de-capitanas",
+    "explicacion": "Patri Guijarro es la primera capitana tras la salida de Alexia Putellas."
+  },
+  "P-002689": {
+    "pregunta": "Quina selecció va guanyar el Mundial femení de futbol de 2023?",
+    "opciones": [
+      "Anglaterra",
+      "Alemanya",
+      "Austràlia",
+      "Espanya"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://inside.fifa.com/official-documents/annual-report/2023/2023-at-a-glance/fifa-womens-world-cup-summary",
+    "explicacion": "Espanya va guanyar la final contra Anglaterra."
+  },
+  "P-002739": {
+    "pregunta": "A data d’11 de desembre de 2026, qui és el seleccionador espanyol masculí de futbol?",
+    "opciones": [
+      "Luis de la Fuente",
+      "Carlo Ancelotti",
+      "Robert Moreno",
+      "Julen Lopetegui"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://rfef.es/es/noticias/la-historia-continua-luis-de-la-fuente-2032",
+    "explicacion": "La RFEF va renovar Luis de la Fuente fins al 2032."
+  },
+  "P-002740": {
+    "pregunta": "Qui va guanyar la Volta Ciclista a Catalunya femenina de 2026?",
+    "opciones": [
+      "Célia Gery",
+      "Paula Blasi",
+      "Marianne Vos",
+      "Sidney Swierenga"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.voltacatalunya.cat/ca/volta-femenina",
+    "explicacion": "Paula Blasi va guanyar la tercera edició per etapes."
+  },
+  "P-003223": {
+    "pregunta": "Quin equip va superar el Girona FC a la final del play-off d’ascens a Primera Divisió de juny de 2022?",
+    "opciones": [
+      "SD Eibar",
+      "UD Las Palmas",
+      "CD Tenerife",
+      "UD Almería"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.laliga.com/noticias/el-ascenso-del-girona-fc-un-premio-a-la-insistencia",
+    "explicacion": "El Girona va obtenir l’ascens després de guanyar el Tenerife."
+  },
+  "P-003273": {
+    "pregunta": "Quines medalles va obtenir Espanya en les proves femenines dels World Athletics Relays de Guangzhou 2025?",
+    "opciones": [
+      "Un or",
+      "Dos ors i una plata",
+      "Una plata",
+      "Un or i una plata"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://atletismorfea.es/federacion/communication-hub/noticias/los-relevos-femeninos-hacen-historia-en-guangzhou",
+    "explicacion": "Or en 4 × 400 m i plata en 4 × 100 m."
+  },
+  "P-003277": {
+    "pregunta": "Quants títols individuals de Grand Slam havia guanyat Carlos Alcaraz en acabar la temporada 2026?",
+    "opciones": [
+      "Set",
+      "Sis",
+      "Vuit",
+      "Nou"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.atptour.com/en/news/alcaraz-australian-open-2026-career-grand-slam",
+    "explicacion": "L’Open d’Austràlia 2026 fou el seu setè major; Zverev i Sinner guanyaren els altres tres tornejos."
+  },
+  "P-003375": {
+    "pregunta": "Quina atleta va establir el rècord mundial femení de salt d’alçada de 2,10 m el juliol de 2024?",
+    "opciones": [
+      "Nicola Olyslagers",
+      "Yaroslava Mahuchikh",
+      "Maria Lasitskene",
+      "Blanka Vlašić"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://worldathletics.org/news/press-releases/ratified-world-records-mahuchikh-eisa-hibbert-yan",
+    "explicacion": "Mahuchikh va superar l’anterior rècord de Stefka Kostadinova."
+  },
+  "P-003382": {
+    "pregunta": "Quantes medalles va obtenir Espanya als Jocs Olímpics de París 2024?",
+    "opciones": [
+      "17",
+      "16",
+      "18",
+      "19"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.coe.es/noticias/detalle-noticia/NEW-53f1c74a-c5f0-43fd-87d5-6b03dcb368e8/espana-cierra-paris-2024-con-18-medallas-y-51-diplomas/",
+    "explicacion": "Cinc ors, quatre plates i nou bronzes."
+  },
+  "P-003388": {
+    "pregunta": "Quin entrenador del Hiopos Lleida va renovar el seu contracte fins al 2029 l’abril de 2026?",
+    "opciones": [
+      "Ibon Navarro",
+      "Carles Duran",
+      "Salva Camps",
+      "Gerard Encuentra"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.acb.com/es/liga/noticias/gerard-encuentra-prolonga-su-idilio-con-hiopos-lleida-hasta-2029-144766",
+    "explicacion": "L’ACB va anunciar la renovació de Gerard Encuentra."
+  },
+  "P-003390": {
+    "pregunta": "Quina edició de la Copa Amèrica de vela està prevista a Nàpols l’any 2027?",
+    "opciones": [
+      "38a",
+      "37a",
+      "36a",
+      "39a"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.americascup.com/38th-americascup",
+    "explicacion": "Barcelona va acollir la 37a edició el 2024; Nàpols acollirà la 38a."
+  },
+  "P-003398": {
+    "pregunta": "Quin futbolista tenia el rècord de gols en seleccions masculines absolutes segons la UEFA a 11 de desembre de 2026?",
+    "opciones": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Pelé",
+      "Ali Daei"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/news/026a-1297500e1b34-a17bbbcad258-1000--ronaldo-sets-new-world-record/",
+    "explicacion": "La UEFA registra 146 gols amb Portugal fins a la seva retirada internacional el novembre de 2026."
+  },
+  "P-003402": {
+    "pregunta": "Quantes medalles olímpiques acumulava Saúl Craviotto després dels Jocs de París 2024?",
+    "opciones": [
+      "Cinc",
+      "Set",
+      "Sis",
+      "Vuit"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.coe.es/noticias/detalle-noticia/NEW-eb3a1d3c-9254-4a69-bdd4-fe566264e06e/saul-craviotto-se-convierte-en-el-maximo-medallista-olimpico-espanol/",
+    "explicacion": "Amb la sisena medalla va superar el palmarès de David Cal."
+  },
+  "P-003633": {
+    "pregunta": "Qui va obtenir el premi UEFA a la millor jugadora de l’any de la temporada 2022-2023?",
+    "opciones": [
+      "Alexia Putellas",
+      "Olga Carmona",
+      "Sam Kerr",
+      "Aitana Bonmatí"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.uefa.com/womenschampionsleague/news/0284-18de51d7c87f-ecb5dfba5e6b-1000--aitana-bonmati-named-2022-23-uefa-women-s-player-of-the-year/",
+    "explicacion": "Cal distingir aquest guardó dels premis de millor jugadora de la Champions i la Pilota d’Or."
+  },
+  "P-003649": {
+    "pregunta": "Quin Grand Slam de tennis va acabar el 13 de setembre de 2026 amb el triomf masculí d’Alexander Zverev?",
+    "opciones": [
+      "US Open",
+      "Wimbledon",
+      "Roland Garros",
+      "Open d’Austràlia"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.usopen.org/amp/en_US/news/articles/2026-09-13/alexander_zverev_vs_ben_shelton_2026_us_open_mens_singles_final.html",
+    "explicacion": "Zverev va derrotar Ben Shelton a la final de Nova York."
+  },
+  "P-003822": {
+    "pregunta": "Quina selecció va guanyar la darrera Eurocopa masculina de futbol, disputada el 2024?",
+    "opciones": [
+      "Anglaterra",
+      "Espanya",
+      "França",
+      "Portugal"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://rfef.es/es/noticias/luis-de-la-fuente-nominado-al-balon-de-oro-como-mejor-entrenador-de-2026",
+    "explicacion": "Espanya va guanyar l’Eurocopa 2024; la següent està prevista el 2028."
+  },
+  "P-003995": {
+    "pregunta": "Amb quin nom comercial competeix el Bàsquet Manresa en la temporada 2026-2027?",
+    "opciones": [
+      "TDK Manresa",
+      "ICL Manresa",
+      "BAXI Manresa",
+      "Assignia Manresa"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://viu.basquetmanresa.com/partits/",
+    "explicacion": "El calendari oficial del club identifica l’equip com a BAXI Manresa."
+  },
+  "P-004007": {
+    "pregunta": "Quin pilot espanyol formava part del Toyota guanyador de les 24 Hores de Le Mans de 2019?",
+    "opciones": [
+      "Carlos Sainz",
+      "Lewis Hamilton",
+      "Sebastian Vettel",
+      "Fernando Alonso"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/1jB_3iZTPgkhIjnU9vg-I4RMwPeK8JL-x/view#page=7",
+    "explicacion": "Fernando Alonso va formar equip amb Sébastien Buemi i Kazuki Nakajima. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-004011": {
+    "pregunta": "Quin esportista va obtenir el reconeixement de la Nit de l’Esportista de Manresa de 2019, segons el solucionari de la convocatòria original?",
+    "opciones": [
+      "Thierno Boubacar Diallo",
+      "Mar Juárez",
+      "Mònica Clemente",
+      "Saúl Craviotto"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/1jB_3iZTPgkhIjnU9vg-I4RMwPeK8JL-x/view#page=7",
+    "explicacion": "Es manté com a dada històrica local segons la plantilla oficial de l’examen, no com a premi vigent. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-004109": {
+    "pregunta": "Quins països acullen l’Europeu femení d’handbol de desembre de 2026?",
+    "opciones": [
+      "Eslovènia, Montenegro i Macedònia del Nord",
+      "Polònia, Romania, Txèquia, Eslovàquia i Turquia",
+      "Noruega, Dinamarca i Suècia",
+      "França, Espanya i Portugal"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://ehfeuro.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-in-antalya-schedule-teams-and-tickets/",
+    "explicacion": "L’EHF Euro 2026 es disputa del 3 al 20 de desembre en cinc països."
+  },
+  "P-004176": {
+    "pregunta": "Amb quin esport està relacionada la Kings League?",
+    "opciones": [
+      "Bàsquet",
+      "Beisbol",
+      "Futbol",
+      "Boxa"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/1XVFH32Y03vOWrnsSyQAFDdrZEGvD2Dxn/view#page=3",
+    "explicacion": "És una competició de futbol amb format i regles pròpies. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-004207": {
+    "pregunta": "A data d’11 de desembre de 2026, qui és l’entrenador del primer equip masculí del Girona FC?",
+    "opciones": [
+      "Míchel Sánchez",
+      "Sergio González",
+      "Francisco Rodríguez",
+      "Quique Álvarez"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.gironafc.cat/es/primer-equipo-masculino?category=coach",
+    "explicacion": "Enrique Álvarez Sanjuán, conegut com Quique Álvarez, va substituir Míchel l’estiu de 2026."
+  },
+  "P-004208": {
+    "pregunta": "Quina ciutat acollirà la 38a Copa Amèrica de vela, prevista per al 2027?",
+    "opciones": [
+      "Nàpols",
+      "Barcelona",
+      "València",
+      "San Francisco"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.americascup.com/38th-americascup",
+    "explicacion": "Nàpols és la seu prevista després de Barcelona 2024."
+  },
+  "P-004503": {
+    "pregunta": "Quantes medalles d’or va guanyar Iris Tió als Mundials de natació artística de Singapur 2025?",
+    "opciones": [
+      "Dues",
+      "Tres",
+      "Quatre",
+      "Sis"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.worldaquatics.com/news/4417528/tio-casas-and-maltsev-named-2025-artistic-swimming-athletes-of-the-year",
+    "explicacion": "Va obtenir tres ors; no s’han de confondre amb les sis medalles totals."
+  },
+  "P-004642": {
+    "pregunta": "Quina ciutat va acollir els XVIII Jocs Mediterranis de 2018?",
+    "opciones": [
+      "Barcelona",
+      "Roma",
+      "Tarragona",
+      "Venècia"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/10ZLGxNbacu0PPKN3Q9ZyzUDr7TW0fSIc/view#page=2",
+    "explicacion": "Els Jocs Mediterranis de 2018 es van celebrar a Tarragona. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-004819": {
+    "pregunta": "Quants anys es van complir el juliol de 2026 de la inauguració dels Jocs Olímpics de Barcelona 1992?",
+    "opciones": [
+      "30",
+      "35",
+      "33",
+      "34"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/19Cfs3xd4RvyIUIW8G8UaFTXLUas81r1P/view#page=3",
+    "explicacion": "2026 − 1992 = 34; es van inaugurar el 25 de juliol de 1992. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-004849": {
+    "pregunta": "Quin club català va debutar a Primera Divisió de futbol en la temporada 2017-2018?",
+    "opciones": [
+      "Girona FC",
+      "CE Sabadell",
+      "Gimnàstic de Tarragona",
+      "CE Europa"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/19Cfs3xd4RvyIUIW8G8UaFTXLUas81r1P/view#page=7",
+    "explicacion": "El Girona va debutar a la màxima categoria la temporada 2017-2018. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-005052": {
+    "pregunta": "Quin tenista va guanyar l’or olímpic individual masculí a París 2024?",
+    "opciones": [
+      "Carlos Alcaraz",
+      "Novak Djokovic",
+      "Alexander Zverev",
+      "Rafael Nadal"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/1ngCv9oQMQptVVP8ni-kRFk8I6ZEKndhX/view#page=3",
+    "explicacion": "Djokovic va derrotar Alcaraz a la final olímpica. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-005161": {
+    "pregunta": "Fins a quin any està acordada la continuïtat del Gran Premi de Catalunya de MotoGP a Montmeló?",
+    "opciones": [
+      "2027",
+      "2030",
+      "2031",
+      "2035"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.circuitcat.com/es/noticias/motogp/el-circuit-seguira-acogiendo-el-mundial-de-motogp-hasta-el-2031/",
+    "explicacion": "L’acord cobreix el període 2027-2031."
+  },
+  "P-005162": {
+    "pregunta": "Quina atleta va batre el rècord mundial femení de salt d’alçada a París el 7 de juliol de 2024?",
+    "opciones": [
+      "Nicola Olyslagers",
+      "Blanka Vlašić",
+      "Stefka Kostadinova",
+      "Yaroslava Mahuchikh"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://worldathletics.org/news/press-releases/ratified-world-records-mahuchikh-eisa-hibbert-yan",
+    "explicacion": "World Athletics va ratificar la marca de 2,10 m de Mahuchikh."
+  },
+  "P-005612": {
+    "pregunta": "Quin pilot català va arribar als 40 títols mundials de trial l’any 2026?",
+    "opciones": [
+      "Toni Bou",
+      "Marc Freixa",
+      "Albert Cabestany",
+      "Jordi Tarrés"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fim-moto.com/en/news/news-detail/article/toni-bou-makes-history-the-40-time-world-champion",
+    "explicacion": "Toni Bou suma vint títols de TrialGP i vint d’X-Trial."
+  },
+  "P-005840": {
+    "pregunta": "Quina jugadora va rebre el petó no consentit de Luis Rubiales durant la cerimònia del Mundial femení de futbol de 2023?",
+    "opciones": [
+      "Alexia Putellas",
+      "Jennifer Hermoso",
+      "Aitana Bonmatí",
+      "Olga Carmona"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/193CxZytY0nWRE_jUjJp-qTYNi8A5PxTi/view",
+    "explicacion": "La jugadora era Jennifer Hermoso; Rubiales presidia la RFEF. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-005982": {
+    "pregunta": "Quin exjugador de l’NBA va morir en un accident d’helicòpter a Califòrnia el 26 de gener de 2020?",
+    "opciones": [
+      "Magic Johnson",
+      "Shaquille O’Neal",
+      "Kobe Bryant",
+      "LeBron James"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/1Z9PEdU4LtmASFJJWOelrLps2nBQPm5Rm/view",
+    "explicacion": "Kobe Bryant va morir en aquell accident d’helicòpter. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-005990": {
+    "pregunta": "Quina sèrie de TV3 estrenada el 2019 narra la lluita d’un equip femení d’hoquei per mantenir la seva secció?",
+    "opciones": [
+      "Merlí",
+      "Polseres vermelles",
+      "Com si fos ahir",
+      "Les de l’hoquei"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/1Z9PEdU4LtmASFJJWOelrLps2nBQPm5Rm/view",
+    "explicacion": "És una pregunta de cultura audiovisual amb temàtica esportiva. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-006136": {
+    "pregunta": "Quin tenista espanyol va posar fi a la carrera professional el novembre de 2024 durant la Copa Davis?",
+    "opciones": [
+      "Rafael Nadal",
+      "Carlos Alcaraz",
+      "Roberto Bautista",
+      "Feliciano López"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/1cLwMcMDk9F0M_RL9VnfJWaGUMf_Bl0S9/view",
+    "explicacion": "Nadal va disputar el seu últim torneig professional a la Copa Davis 2024. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-006230": {
+    "pregunta": "Quina futbolista va anunciar el maig de 2026 que deixaria el Barça femení al final de la temporada?",
+    "opciones": [
+      "Aitana Bonmatí",
+      "Alexia Putellas",
+      "Mariona Caldentey",
+      "Cata Coll"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fcbarcelona.com/en/football/womens-football/news/4509823/alexia-to-leave-bara-at-the-end-of-the-season",
+    "explicacion": "Va anunciar la sortida del club, no necessàriament la retirada del futbol professional."
+  },
+  "P-006234": {
+    "pregunta": "Quins equips van disputar la final de l’Eurolliga masculina de bàsquet de 2026?",
+    "opciones": [
+      "Maccabi i AS Monaco",
+      "Panathinaikos i FC Barcelona",
+      "Olympiacos i Real Madrid",
+      "Dubai Basketball i Anadolu Efes"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://mediacentre.euroleague.net/en/app/2/communication/communication/preview/24306",
+    "explicacion": "Olympiacos va derrotar el Real Madrid per 92-85."
+  },
+  "P-006349": {
+    "pregunta": "Quin tenista espanyol va anunciar l’octubre de 2024 que es retiraria després de la Copa Davis?",
+    "opciones": [
+      "Carlos Alcaraz",
+      "Roberto Bautista",
+      "Albert Ramos",
+      "Rafael Nadal"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://drive.google.com/file/d/17BoN0PByzc22qbf_ytu0fr5KyJ6-4K7A/view",
+    "explicacion": "Nadal va anunciar la retirada l’octubre i va acabar la carrera el novembre de 2024. Font: solucionari original registrat al banc; no verificació externa nova."
+  },
+  "P-006632": {
+    "pregunta": "Quin club català de futbol va adquirir Lionel Messi l’abril de 2026?",
+    "opciones": [
+      "UE Cornellà",
+      "CE L’Hospitalet",
+      "Girona FC",
+      "CF Gavà"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/deportes/20260416/leo-messi-nuevo-propietario-cornella-club/17027486.shtml",
+    "explicacion": "L’adquisició de la UE Cornellà es va anunciar el 16 d’abril de 2026."
   }
 }
