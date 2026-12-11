@@ -9709,5 +9709,408 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.mollerussa.cat/mollerussa-inicia-la-renovacio-de-lenllumenat-public-en-quatre-carrers-amb-tecnologia-led-per-millorar-leficiencia/",
     "explicacion": "L’Ajuntament va anunciar l’inici de les obres en quatre carrers, dins la renovació de la xarxa municipal."
+  },
+  "P-001224": {
+    "pregunta": "Quina empresa mixta de Castelló d’Empúries presta el servei de neteja viària segons el directori municipal?",
+    "opciones": [
+      "Castelló.net Ecoempuriabrava (Cenet)",
+      "TEVECA",
+      "Aqualia",
+      "Endesa"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/empreses-municipals/",
+    "explicacion": "El directori municipal identifica Cenet com a prestadora del servei de neteja viària."
+  },
+  "P-001456": {
+    "pregunta": "Quina empresa mixta municipal de Castelló d’Empúries està vinculada a la neteja viària i a la gestió de residus?",
+    "opciones": [
+      "Aqualia",
+      "Cenet",
+      "TEVECA",
+      "Ferrocarrils de la Generalitat"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/empreses-municipals/",
+    "explicacion": "Castelló.net Ecoempuriabrava (Cenet) té participació pública i privada."
+  },
+  "P-001375": {
+    "pregunta": "Quants centres imparteixen educació primària a Castelló d’Empúries en el curs 2026-2027, comptant les escoles i l’institut-escola?",
+    "opciones": [
+      "2",
+      "4",
+      "3",
+      "6"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/inicia-el-curs-escolar-2026-2027/",
+    "explicacion": "L’oferta educativa consta de dues escoles de primària i un institut-escola."
+  },
+  "P-001709": {
+    "pregunta": "En quin municipi es va produir la troballa de material explosiu antic del 31 d’octubre de 2022, segons la notícia municipal?",
+    "opciones": [
+      "Viladecans",
+      "El Prat de Llobregat",
+      "Gavà",
+      "Castelldefels"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castelldefels.org/es/actualidad/el-castell/noticias/17019",
+    "explicacion": "L’Ajuntament de Castelldefels va informar de la troballa a l’octubre de 2022."
+  },
+  "P-001738": {
+    "pregunta": "En quin municipi de l’Alt Empordà es van localitzar els cossos d’una mare i el seu fill el 3 d’abril de 2024?",
+    "opciones": [
+      "Roses",
+      "Figueres",
+      "Cadaqués",
+      "L’Escala"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/troben-momificats-des-del-2018-els-cossos-duna-dona-i-el-fill-en-un-apartament-a-roses/noticia/3286471/",
+    "explicacion": "La notícia publicada el 10 d’abril de 2024 identifica Roses com el municipi de la troballa."
+  },
+  "P-001740": {
+    "pregunta": "Com es deia el gos rescatat del maltractament que la Policia Local de Sant Boi valorava incorporar a la unitat canina l’abril de 2024?",
+    "opciones": [
+      "Gustau",
+      "Fènix",
+      "Milu",
+      "Eris"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.santboi.cat/actualitat/fenix",
+    "explicacion": "El consistori va presentar Fènix com a candidat a integrar-se a la unitat canina."
+  },
+  "P-003233": {
+    "pregunta": "Quin jaciment arqueològic de Blanes conserva restes de l’antiga ciutat romana de Blandae i va ser objecte de noves troballes anunciades el març de 2026?",
+    "opciones": [
+      "Sa Palomera",
+      "Cala Forcanera",
+      "Penya dels Padrets",
+      "Castell de Sant Joan"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.blanes.cat/docweb/2026-03-10-padrets",
+    "explicacion": "Les excavacions van identificar un edifici de diverses estances a la Penya dels Padrets."
+  },
+  "P-003266": {
+    "pregunta": "En quina plaça es va celebrar el Toc d’Inici de la Festa Major de Santa Anna de Blanes el juliol de 2026?",
+    "opciones": [
+      "Plaça Catalunya",
+      "Plaça dels Dies Feiners",
+      "Plaça d’Espanya",
+      "Plaça 11 de Setembre"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.blanes.cat/docweb/2026-07-23-festa1",
+    "explicacion": "L’acte inaugural es va traslladar a la plaça 11 de Setembre; el pregó previst es va ajornar."
+  },
+  "P-003268": {
+    "pregunta": "Quin agrupament escolta de Blanes va commemorar el seu 60è aniversari l’any 2025?",
+    "opciones": [
+      "Agrupament Escolta i Guia Pinya de Rosa",
+      "Associació Batibull",
+      "Consell Local de Joventut",
+      "Associació de Joves de Sa Palomera"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.blanescostabrava.cat/es/events/celebracion-del-60-o-aniversario-aeig-pinya-de-rosa/",
+    "explicacion": "El calendari turístic municipal recull la celebració del 60è aniversari de l’entitat."
+  },
+  "P-003359": {
+    "pregunta": "Quin regidor de Blanes va passar a la condició de no adscrit en el ple del 25 de juny de 2026?",
+    "opciones": [
+      "Jordi Urgell",
+      "Àngel Canosa",
+      "Mario Ros",
+      "Rosa Aladern"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.blanes.cat/docweb/2026-06-26-ple",
+    "explicacion": "El ple va donar compte de la renúncia d’Àngel Canosa a formar part del grup d’ERC."
+  },
+  "P-003363": {
+    "pregunta": "Quin element patrimonial de Blanes es va obrir al públic per fer-hi visites a partir del 23 de juny de 2026?",
+    "opciones": [
+      "Gruta de les Caves Mont-Ferrant",
+      "Jaciment dels Padrets",
+      "Torre del Castell de Sant Joan",
+      "Espai natural del Volcà"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://larutadelscabrera.cat/actualitat/obertura-de-la-torre-del-castell-de-sant-joan-de-blanes/",
+    "explicacion": "L’Arxiu Municipal va impulsar actuacions per obrir la torre al públic."
+  },
+  "P-003420": {
+    "pregunta": "En quin equipament de Lleida es va inaugurar el primer espai dedicat al bonsai de les terres de Lleida?",
+    "opciones": [
+      "Parc de la Mitjana",
+      "Parc dels Camps Elisis",
+      "Parc de les Basses",
+      "Arborètum Dr. Pius Font i Quer"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://parcagrobiotech.com/sinaugura-el-segon-espai-bonsai-de-catalunya-a-larboretum-de-lleida/",
+    "explicacion": "L’espai es va inaugurar el 2023 i és el segon de Catalunya."
+  },
+  "P-003511": {
+    "pregunta": "Quin nom va recuperar la terrassa de la Llotja de Lleida en la reobertura anunciada el juliol de 2026?",
+    "opciones": [
+      "Da Moon",
+      "Alombra",
+      "Sàhara",
+      "Yeida"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.segre.com/es/lleida/260715/mirador-dels-camps-elisis-lleida-reabre-restaurante-buffet-coreano_1275615.html",
+    "explicacion": "La nova etapa recupera la denominació que havia tingut del 2010 al 2017."
+  },
+  "P-003514": {
+    "pregunta": "Quina companyia va presentar l’espectacle de fusió Possê a la Festa Major de l’Institut d’Estudis Ilerdencs del juliol de 2026?",
+    "opciones": [
+      "La Baldufa",
+      "Sound de Secà",
+      "Zum Zum Teatre",
+      "Campi Qui Pugui"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.iei.cat/ca/administracio/fpiei/blog/festa-major-de-liei-26/57084.html",
+    "explicacion": "El programa de l’IEI atribueix l’espectacle Possê a Sound de Secà."
+  },
+  "P-003519": {
+    "pregunta": "Com es diu el projecte artístic estrenat el setembre de 2026 a Lleida que alterna amb el Concurs Internacional de Piano Ricard Viñes?",
+    "opciones": [
+      "Gran Premi Ricard Viñes",
+      "Ricard Viñes Festival",
+      "La Viñenale",
+      "Biennal Viñes"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://agenda.cultura.gencat.cat/content/agenda/ca/activitat.html.html/2026081900004/la-vinenale-2026-dos-primers-premis-un-talent-emergent",
+    "explicacion": "La Viñenale se celebra els anys alterns al concurs internacional."
+  },
+  "P-003522": {
+    "pregunta": "Quin restaurant de Lleida va anunciar que oferiria el darrer servei el 31 de juliol de 2026, després de 44 anys?",
+    "opciones": [
+      "L’Indret",
+      "Ferreruela",
+      "L’Espurna",
+      "El Xalet Suís"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.elnacional.cat/es/gourmeteria/articulos/cierra-restaurantes-mas-miticos-lleida-despues-44-anos-servicio_1668770_102.html",
+    "explicacion": "El Xalet Suís havia obert el 1982; la notícia de juliol de 2026 va anunciar el seu tancament."
+  },
+  "P-003601": {
+    "pregunta": "En quin mes es va celebrar la Festa Major d’estiu d’Esparreguera de 2022?",
+    "opciones": [
+      "Juliol",
+      "Juny",
+      "Agost",
+      "Setembre"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.esparreguera.cat/actualitat/esparreguera-celebra-del-6-a-l-11-de-juliol-la-seva-festa-major-d-estiu/",
+    "explicacion": "El programa municipal fixava les celebracions del 6 a l’11 de juliol de 2022."
+  },
+  "P-004012": {
+    "pregunta": "Quins dos polítics van compartir l’alcaldia de Manresa en aplicació del pacte de govern del mandat 2019-2023?",
+    "opciones": [
+      "Dionís Guiteras i Marc Aloy",
+      "Valentí Junyent i Marc Aloy",
+      "David Saldoni i Valentí Junyent",
+      "Joan Calmet i Felip González"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://web.manresa.cat/web/noticies/8033-el-ple-d-eleccio-de-marc-aloy-com-a-alcalde-de-manresa-en-substitucio-de-valenti-junyent-tindra-lloc-el-27-de-juny-al-teatre-kursaal",
+    "explicacion": "El pacte preveia un any d’alcaldia de Junyent i el relleu per Aloy el 2020."
+  },
+  "P-004482": {
+    "pregunta": "Qui era el cap de la Policia Local de Salt quan el cos va rebre el Premi Meninas 2026?",
+    "opciones": [
+      "Xavier Bautista",
+      "Jesús Noceda",
+      "Jaume Hernández",
+      "Margarida Gallardo"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://sicpol.cat/la-policia-local-de-salt-rep-el-premi-meninas-2026-per-la-seva-lluita-contra-la-violencia-masclista/",
+    "explicacion": "SICPOL identifica Jaume Hernández com a cap del cos en la felicitació pel guardó."
+  },
+  "P-004489": {
+    "pregunta": "Quina colla va fer el pregó de la Festa Major de Salt de 2026, coincidint amb el seu 30è aniversari?",
+    "opciones": [
+      "Adrià Puntí",
+      "Manel Vidal",
+      "Josep Cuní",
+      "Marrecs de Salt"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://arxiumunicipaldesalt.wordpress.com/salt/festes/festa-major/pregoners-de-la-festa-major/",
+    "explicacion": "L’Arxiu Municipal registra els Marrecs de Salt com a pregoners de 2026."
+  },
+  "P-004498": {
+    "pregunta": "Quina entitat va rebre el Premi Tres de Març de Salt l’any 2025?",
+    "opciones": [
+      "Club Piragüisme Salt-Ter",
+      "Associació de Protecció Civil de Salt",
+      "Marrecs de Salt",
+      "Donants de Salt"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://totsalt.cat/el-club-piraguisme-salt-ter-rep-el-premi-tres-de-marc/",
+    "explicacion": "El guardó municipal va reconèixer la tasca de l’entitat esportiva el 3 de març de 2025."
+  },
+  "P-005149": {
+    "pregunta": "Quin regidor de Blanes va renunciar al càrrec per motius professionals en el ple del 28 d’agost de 2025?",
+    "opciones": [
+      "Jordi Hernández",
+      "Jordi Calvet San José",
+      "Javier López",
+      "María Gloria Agudo"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.blanes.cat/docweb/2025-08-29-ple",
+    "explicacion": "La crònica municipal del ple confirma la renúncia de Jordi Calvet."
+  },
+  "P-005436": {
+    "pregunta": "Quina substància va comissar la Policia Local de Castelldefels en l’actuació anunciada per l’Ajuntament el 27 d’octubre de 2020?",
+    "opciones": [
+      "Cocaïna",
+      "Heroïna",
+      "Haixix",
+      "Metamfetamina"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castelldefels.org/es/actualidad/el-castell/noticias/14981",
+    "explicacion": "L’Ajuntament va anunciar un comís de 300 kg d’haixix."
+  },
+  "P-006006": {
+    "pregunta": "Quina escultura d’Antoni Llena situada a la Vila Olímpica de Barcelona va caure durant el temporal Gloria del gener de 2020?",
+    "opciones": [
+      "Peix",
+      "El poder de la paraula",
+      "Cara de Barcelona",
+      "David i Goliat"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://beteve.cat/la-familia-barris/escultures-art-public-barcelona-qui-decideix-quines-es-posen-i-treuen/",
+    "explicacion": "David i Goliat va caure a conseqüència del temporal i posteriorment es va tornar a instal·lar."
+  },
+  "P-006050": {
+    "pregunta": "Quin monument de Barcelona va oferir 27.000 entrades del programa Hora Barcelona per als caps de setmana d’octubre de 2020?",
+    "opciones": [
+      "Sagrada Família",
+      "Zoo de Barcelona",
+      "Tibidabo",
+      "Museu Picasso"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://sagradafamilia.org/es/-/esgotades-les-entrades-hora-barcelona-per-visitar-el-temple-durant-el-mes-d-octubre?redirect=%2Fes%2Fhome",
+    "explicacion": "La basílica va comunicar que les 27.000 entrades es van esgotar el dia que es van oferir."
+  },
+  "P-006062": {
+    "pregunta": "Quina obra va estrenar El Terrat al Teatre Coliseum de Barcelona a principis de 2021 per commemorar els 30 anys de la productora?",
+    "opciones": [
+      "Winnipeg",
+      "L’Èxit de la Temporada",
+      "Justícia",
+      "Solitud"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://elterrat.com/noticia/estrena-de-lexit-de-la-temporada-al-teatre-coliseum/",
+    "explicacion": "La productora va anunciar el muntatge commemoratiu amb aquest títol."
+  },
+  "P-006403": {
+    "pregunta": "Com s’anomenen les dues colles tradicionals que participen en la Festa Major de Canovelles, també en l’edició de 2026?",
+    "opciones": [
+      "Blancs i Blaus",
+      "Sol i Lluna",
+      "Cans i Ovelles",
+      "Pares i Mares"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.canovelles.cat/actualitat/noticies/tot-a-punt-per-a-la-festa-major-dels-cans-i-les-ovelles.html",
+    "explicacion": "La programació municipal de 2026 manté les dues colles tradicionals."
+  },
+  "P-006628": {
+    "pregunta": "Quin aniversari va celebrar el centre obert La Klau de Santa Coloma de Cervelló el maig de 2026?",
+    "opciones": [
+      "10 anys",
+      "15 anys",
+      "25 anys",
+      "20 anys"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.santacolomadecervello.cat/actualitat/noticies/la-klau-20-anys-acompanyant-per-a-creixer.html",
+    "explicacion": "El centre socioeducatiu va commemorar dues dècades de trajectòria."
+  },
+  "P-006633": {
+    "pregunta": "Quina festa de Santa Coloma de Cervelló va celebrar la seva 41a edició el maig de 2026?",
+    "opciones": [
+      "Festa de la Cirera i l’Agricultura",
+      "Festa de la Sardana",
+      "Festa del Modernisme",
+      "Festa solidària de la Cervesa"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.santacolomadecervello.cat/actualitat/lactualitat/lactualitat-maig-2026-num-152.html?lang=ca",
+    "explicacion": "El butlletí municipal de maig de 2026 anuncia la 41a edició."
+  },
+  "P-006634": {
+    "pregunta": "Quina zona humida del delta del Llobregat es podria veure afectada pel projecte d’ampliació de la tercera pista de l’aeroport de Barcelona-El Prat?",
+    "opciones": [
+      "Parc de Collserola",
+      "La Ricarda",
+      "La Morella",
+      "Pantà de Vallvidrera"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/catalunya/noticies/20260908/ampliacio-laeroport-barcelona-salenteix-mentre-consolida-loposicio-local/17217188.shtml",
+    "explicacion": "La Ricarda és una llacuna del delta afectada pel projecte; la notícia de setembre de 2026 descriu l’oposició a l’ampliació."
+  },
+  "P-006635": {
+    "pregunta": "Qui figura com a regidor del Departament de Convivència i Seguretat Ciutadana de Santa Coloma de Cervelló al web municipal consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Jordi Bartolomé",
+      "Maria Pau",
+      "David Quilabert Aguilà",
+      "Jessica Muñoz"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.santacolomadecervello.cat/ajuntament/govern/arees-de-govern/departament-de-convivencia-i-seguretat-ciutadana.html",
+    "explicacion": "La pàgina del departament identifica David Quilabert Aguilà com a regidor."
   }
 }
