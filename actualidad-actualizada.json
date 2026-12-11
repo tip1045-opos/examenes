@@ -11516,5 +11516,265 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.dagolldagom.com/es/final-maricel",
     "explicacion": "La darrera funció de Mar i cel al Teatre Victòria va ser el 13 de juliol de 2025."
+  },
+  "P-003639": {
+    "pregunta": "Quina pel·lícula protagonitzada per Tom Cruise i dirigida per Alejandro González Iñárritu es va estrenar la tardor de 2026?",
+    "opciones": [
+      "Digger",
+      "Top Gun: Maverick",
+      "Mission: Impossible – The Final Reckoning",
+      "Edge of Tomorrow"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.diggerthemovie.com/",
+    "explicacion": "Warner Bros. situa l’estrena internacional de Digger a partir del 30 de setembre de 2026."
+  },
+  "P-003752": {
+    "pregunta": "Quina artista va establir el rècord de 49 Billboard Music Awards el desembre de 2024?",
+    "opciones": [
+      "Adele",
+      "Taylor Swift",
+      "Beyoncé",
+      "Rihanna"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.guinnessworldrecords.com/world-records/473557-most-billboard-music-awards-won",
+    "explicacion": "Taylor Swift va arribar als 49 guardons després de sumar-ne deu el 2024."
+  },
+  "P-003950": {
+    "pregunta": "Quin àlbum dels Beatles va commemorar el seu cinquantè aniversari amb una edició especial el 2017?",
+    "opciones": [
+      "Abbey Road",
+      "Revolver",
+      "Sgt. Pepper’s Lonely Hearts Club Band",
+      "Let It Be"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.thebeatles.com/beatles-celebrate-anniversary-sgt-peppers-lonely-hearts-club-band-special-edition-release",
+    "explicacion": "El disc es va publicar el 1967."
+  },
+  "P-004396": {
+    "pregunta": "Quin actor interpreta José Juan Martínez Gómez a la minisèrie Asalto al Banco Central, estrenada el 2024?",
+    "opciones": [
+      "Hovik Keuchkerian",
+      "Isak Férriz",
+      "Álvaro Morte",
+      "Miguel Herrán"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.youtube.com/watch?v=lYwRrU_Zd0Y",
+    "explicacion": "El vídeo oficial de Netflix identifica Miguel Herrán amb aquest personatge."
+  },
+  "P-001452": {
+    "pregunta": "Quina és la capital del Kazakhstan, que va recuperar el seu nom anterior el setembre de 2022?",
+    "opciones": [
+      "Astana",
+      "Almaty",
+      "Taixkent",
+      "Bixkek"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.gov.kz/article/19305?lang=en",
+    "explicacion": "La capital es va anomenar Nur-Sultan entre 2019 i 2022."
+  },
+  "P-001732": {
+    "pregunta": "Quina organització humanitària dedicada a l’assistència alimentària va perdre membres del seu equip a Gaza l’abril de 2024?",
+    "opciones": [
+      "Metges Sense Fronteres",
+      "World Central Kitchen",
+      "Amnistia Internacional",
+      "Greenpeace"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://wck.org/news/gaza-team-update/",
+    "explicacion": "L’organització va confirmar públicament la mort de membres del seu equip."
+  },
+  "P-001734": {
+    "pregunta": "En quin país es va commemorar el 32è aniversari del genocidi contra els tutsis el 7 d’abril de 2026?",
+    "opciones": [
+      "Burundi",
+      "Uganda",
+      "Ruanda",
+      "Kenya"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/en/preventgenocide/rwanda/commemorations-2026.shtml",
+    "explicacion": "L’ONU commemora anualment el genocidi de 1994 el 7 d’abril."
+  },
+  "P-004000": {
+    "pregunta": "Quin museu espanyol va commemorar el bicentenari de la seva inauguració el 2019?",
+    "opciones": [
+      "Museu Reina Sofia",
+      "Museu Guggenheim Bilbao",
+      "Museu Thyssen-Bornemisza",
+      "Museu Nacional del Prado"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://admin.accioncultural.es/es/bicentenario-del-museo-del-prado-2019",
+    "explicacion": "El Prado va obrir al públic el 1819."
+  },
+  "P-004224": {
+    "pregunta": "Quin és l’import màxim per beneficiari del Bo Cultural Jove regulat pel Reial decret 401/2026?",
+    "opciones": [
+      "400 euros",
+      "200 euros",
+      "500 euros",
+      "600 euros"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/eli/es/rd/2026/05/20/401",
+    "explicacion": "El decret de 20 de maig de 2026 fixa l’import màxim en 400 euros."
+  },
+  "P-005150": {
+    "pregunta": "Quina paraula va ser elegida neologisme català de l’any 2025?",
+    "opciones": [
+      "Dana",
+      "Vespreig",
+      "Birra",
+      "Negacionisme"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.iec.cat/noticia/?id_noticia=24190",
+    "explicacion": "Vespreig va guanyar la votació del 2025; dana havia guanyat el 2024."
+  },
+  "P-005233": {
+    "pregunta": "En quins anys va guanyar Fernando Alonso els seus dos mundials de pilots de Fórmula 1?",
+    "opciones": [
+      "2006 i 2007",
+      "2004 i 2005",
+      "2005 i 2006",
+      "2007 i 2008"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.formula1.com/en/latest/article/from-schumacher-to-hamilton-and-martini-which-f1-drivers-have-spent-the-most.6BAVW8LYGYpGpXdimq2PQm",
+    "explicacion": "Alonso va guanyar els dos títols amb Renault."
+  },
+  "P-005305": {
+    "pregunta": "Quina torre de la Sagrada Família va culminar amb la col·locació del braç superior de la creu el febrer de 2026?",
+    "opciones": [
+      "Torre de la Mare de Déu",
+      "Torre de Sant Marc",
+      "Torre de Sant Lluc",
+      "Torre de Jesucrist"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://sagradafamilia.org/historia-del-temple",
+    "explicacion": "La creu de la torre de Jesucrist es va completar el 20 de febrer de 2026."
+  },
+  "P-005308": {
+    "pregunta": "Quantes estrelles té el restaurant ABaC de Barcelona a la Guia Michelin 2027, presentada el desembre de 2026?",
+    "opciones": [
+      "Tres",
+      "Una",
+      "Dues",
+      "Cap"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://guide.michelin.com/es/es/articulo/dining-out/todas-las-estrellas-michelin-de-barcelona/",
+    "explicacion": "ABaC va revalidar les tres estrelles a la selecció 2027."
+  },
+  "P-005382": {
+    "pregunta": "En quina ciutat es van notificar a l’OMS els primers casos coneguts de pneumònia vinculats a la COVID-19 el desembre de 2019?",
+    "opciones": [
+      "Pequín",
+      "Wuhan",
+      "Xangai",
+      "Hong Kong"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.who.int/es/emergencies/diseases/novel-coronavirus-2019",
+    "explicacion": "L’OMS situa la primera notificació a Wuhan el 31 de desembre de 2019; no es pressuposa l’origen exacte del virus."
+  },
+  "P-005387": {
+    "pregunta": "En quin any es va inaugurar el Museu Nacional del Prado, que va celebrar el bicentenari el 2019?",
+    "opciones": [
+      "1719",
+      "1859",
+      "1819",
+      "1919"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://admin.accioncultural.es/es/bicentenario-del-museo-del-prado-2019",
+    "explicacion": "La commemoració correspon als dos-cents anys de l’obertura del museu."
+  },
+  "P-005654": {
+    "pregunta": "Quin país va ser el convidat d’honor de la Fira del Llibre de Frankfurt el 2026?",
+    "opciones": [
+      "Espanya",
+      "Canadà",
+      "Filipines",
+      "Txèquia"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.buchmesse.de/en/press/press-releases/2026-10-11-frankfurter-buchmesse-2026-where-industry-shapes-its-future",
+    "explicacion": "Txèquia va presentar la seva literatura a la 78a edició de la fira."
+  },
+  "P-005971": {
+    "pregunta": "Quin és el nom secular del papa Lleó XIV, elegit el 8 de maig de 2025?",
+    "opciones": [
+      "Robert Francis Prevost",
+      "Jorge Mario Bergoglio",
+      "Joseph Ratzinger",
+      "Karol Wojtyła"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.vatican.va/content/leo-xiv/es/biography/documents/biografia_leone-xiv.html",
+    "explicacion": "Robert Francis Prevost va succeir el papa Francesc i va adoptar el nom de Lleó XIV."
+  },
+  "P-005977": {
+    "pregunta": "De quin esdeveniment es va commemorar el 37è aniversari el 9 de novembre de 2026?",
+    "opciones": [
+      "Reunificació alemanya",
+      "Caiguda del Mur de Berlín",
+      "Dissolució de l’URSS",
+      "Creació de la Unió Europea"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.bundesregierung.de/breg-en/service/the-day-the-berlin-wall-fell-in-november-1989-404490",
+    "explicacion": "El Mur de Berlín va caure el 9 de novembre de 1989."
+  },
+  "P-006385": {
+    "pregunta": "Quin país no va participar a Eurovisió 2026, després d’haver estat representat per Melody el 2025?",
+    "opciones": [
+      "França",
+      "Portugal",
+      "Espanya",
+      "Alemanya"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.eurovision.com/eurovision-song-contest/vienna-2026/",
+    "explicacion": "Espanya va ser una de les cinc televisions que no van participar a Viena."
+  },
+  "P-006501": {
+    "pregunta": "Quina fundació artística barcelonina va celebrar el seu cinquantè aniversari el 10 de juny de 2025?",
+    "opciones": [
+      "Fundació Antoni Tàpies",
+      "Fundació Gala-Salvador Dalí",
+      "Fundació Picasso",
+      "Fundació Joan Miró"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fmirobcn.org/ca/50aniversari-fundaciomiro/activitats/",
+    "explicacion": "La Fundació Joan Miró es va inaugurar el 10 de juny de 1975."
   }
 }
