@@ -9345,5 +9345,369 @@
     "fecha": "2026-12-11",
     "fuente": "https://premiademar.cat/area.php?id=47",
     "explicacion": "El Gabinet d’Alcaldia identifica Rafa Navarro com a alcalde."
+  },
+  "P-000678": {
+    "pregunta": "Qui és la regidora delegada de Mataró Segura, segons el cartipàs municipal consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Núria Moreno Romero",
+      "Heidi Pérez Pérez",
+      "David Bote Paz",
+      "Juan Carlos Jerez Antequera"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.mataro.cat/ca/lajuntament/organitzacio/organs-de-govern/regidors-i-regidores-delegats-des/seguretat-publica",
+    "explicacion": "El cartipàs municipal atribueix Mataró Segura a Núria Moreno Romero."
+  },
+  "P-001056": {
+    "pregunta": "Qui té atribuïda la regidoria de Mataró Segura a 11 de desembre de 2026?",
+    "opciones": [
+      "Miquel Àngel Vadell Torres",
+      "Núria Moreno Romero",
+      "Juan Carlos Jerez Antequera",
+      "Núria Calpe Marquet"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.mataro.cat/ca/lajuntament/organitzacio/organs-de-govern/regidors-i-regidores-delegats-des/seguretat-publica",
+    "explicacion": "La delegació municipal de seguretat correspon a Núria Moreno Romero."
+  },
+  "P-001215": {
+    "pregunta": "Amb quin nom va acordar l’Ajuntament de Castelló d’Empúries substituir la denominació de l’avinguda Joan Carles I?",
+    "opciones": [
+      "Avinguda de l’1 d’Octubre",
+      "Avinguda de Catalunya",
+      "Avinguda de la República Catalana",
+      "Avinguda de Felip VI"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/comissio-del-nomenclator/",
+    "explicacion": "L’acord municipal de nomenclàtor estableix la denominació Avinguda de la República Catalana."
+  },
+  "P-001412": {
+    "pregunta": "Quina denominació va aprovar el consistori de Castelló d’Empúries per a l’antiga avinguda Joan Carles I?",
+    "opciones": [
+      "Avinguda de la República",
+      "Avinguda de Felip V",
+      "Avinguda Onze de Setembre",
+      "Avinguda de la República Catalana"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.castello.cat/comissio-del-nomenclator/",
+    "explicacion": "La Comissió del Nomenclàtor recull el canvi acordat pel consistori."
+  },
+  "P-002852": {
+    "pregunta": "Qui va ser la pregonera jove de la Festa Major d’Hivern de Sant Fruitós de Bages de 2026?",
+    "opciones": [
+      "Erola Jons",
+      "Marina Altimira",
+      "Gisela Jons",
+      "Alba Nadal"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://m.manresadiari.cat/noticies/detail.php?id=84744",
+    "explicacion": "La cantant Erola Jons va ser anunciada com a pregonera jove de l’edició de gener de 2026."
+  },
+  "P-003004": {
+    "pregunta": "Qui ocupa l’alcaldia de Sils segons el web municipal consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "M. Remei Puig Freixas",
+      "Eduard Colomé Ribas",
+      "Martí Nogué Selva",
+      "Anna M. Anoro Lloveras"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://sils.cat/lajuntament/alcaldia/salutacio-de-lalcalde/",
+    "explicacion": "La salutació institucional identifica Eduard Colomé Ribas com a alcalde."
+  },
+  "P-003285": {
+    "pregunta": "Quina edició del Concurs Internacional de Focs d’Artifici de Blanes es va celebrar el juliol de 2026?",
+    "opciones": [
+      "53a",
+      "50a",
+      "54a",
+      "45a"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.blanes.cat/docweb/2026-07-28-focs",
+    "explicacion": "L’Ajuntament informa que la Pirotècnia Valenciana va guanyar la 54a edició de 2026."
+  },
+  "P-003355": {
+    "pregunta": "Com es diu la gossa del primer binomi de la unitat canina K-9 de la Policia Local de Blanes, presentada el juliol de 2025?",
+    "opciones": [
+      "Liwa",
+      "Lluna",
+      "Nala",
+      "Eris"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.blanes.cat/docweb/2025-07-05-k9",
+    "explicacion": "La presentació municipal identifica el primer binomi com l’agent Juanma i l’Eris."
+  },
+  "P-003360": {
+    "pregunta": "Qui va presidir la Junta Local de Seguretat de Blanes de l’1 de juliol de 2026 com a alcalde i responsable polític de seguretat i emergències?",
+    "opciones": [
+      "Jordi Hernández",
+      "Enrique Pérez",
+      "Jordi Calvet",
+      "María Gloria Agudo"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.blanes.cat/docweb/2026-07-01-seguretat",
+    "explicacion": "La notícia municipal identifica Jordi Hernández com a alcalde i responsable polític de seguretat."
+  },
+  "P-003518": {
+    "pregunta": "Quina infraestructura de transport de Lleida va iniciar la seva entrada en servei progressiva el 2 de març de 2026?",
+    "opciones": [
+      "Estació ferroviària Lleida-Pirineus",
+      "Nova estació d’autobusos",
+      "Aeroport Lleida-Alguaire",
+      "Estació de mercaderies"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://atmlleida.cat/entrada-en-servei-nova-estacio-autobusos-lleida/",
+    "explicacion": "L’ATM va informar del trasllat progressiu de les línies a la nova estació d’autobusos."
+  },
+  "P-003526": {
+    "pregunta": "Qui és la rectora de la Universitat de Lleida a 11 de desembre de 2026?",
+    "opciones": [
+      "Roberto Fernández",
+      "Jaume Puy",
+      "Maria Àngels Balsells Bailón",
+      "Maria Vicenta Mestre"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://udl.cat/ca/serveis/oficina/Noticies/Balsells-vol-situar-la-UdL-com-una-universitat-europea-de-quarta-generacio/",
+    "explicacion": "El balanç institucional del 4 de desembre de 2026 confirma la rectora Maria Àngels Balsells."
+  },
+  "P-003863": {
+    "pregunta": "Quines formacions van signar el pacte de govern de Manresa per al mandat municipal 2023-2027?",
+    "opciones": [
+      "Junts i ERC",
+      "ERC i PSC",
+      "PSC i Fem Manresa",
+      "ERC, PSC i Impulsem Manresa"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://web.manresa.cat/transparencia/menu/16561-pla-de-govern-2023-2027",
+    "explicacion": "El pacte municipal del 15 de juny de 2023 va reunir tres formacions."
+  },
+  "P-003960": {
+    "pregunta": "Quantes formacions integren el govern municipal de Manresa segons el ple del 19 de novembre de 2026?",
+    "opciones": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://web.manresa.cat/web/noticies/14501-cronica-del-ple-ordinari-de-l-ajuntament-de-manresa-del-dia-19-de-novembre-de-2026",
+    "explicacion": "El govern està integrat per ERC, PSC i Impulsem."
+  },
+  "P-003864": {
+    "pregunta": "Quina efemèride va commemorar el projecte Manresa 2022?",
+    "opciones": [
+      "Els 500 anys del naixement de Sant Ignasi",
+      "Els 500 anys de l’arribada de Sant Ignasi a Manresa",
+      "Els 500 anys de la mort de Sant Ignasi",
+      "Els 500 anys de la construcció de la cova"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://naciodigital.cat/manresa/cultura-i-mitjans/manresa-2022-els-500-anys-de-larribada-de-sant-ignasi-a-la-ciutat.html",
+    "explicacion": "El projecte va commemorar cinc segles de l’arribada d’Ignasi de Loiola a Manresa el 1522."
+  },
+  "P-004179": {
+    "pregunta": "Qui és l’alcaldessa de Maçanet de la Selva segons el perfil institucional consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Antoni Guinó",
+      "Joan Luengo",
+      "Natàlia Figueras i Pagès",
+      "Josep Maria Ciurana"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://seu.ddgi.cat/web/nivell/7371/s-/natalia-figueras-i-pages",
+    "explicacion": "La Diputació de Girona identifica Natàlia Figueras i Pagès com a alcaldessa de Maçanet de la Selva."
+  },
+  "P-004196": {
+    "pregunta": "Quina delegació ocupa Natàlia Figueras i Pagès a la Diputació de Girona segons el perfil institucional consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Medi Ambient",
+      "Esports",
+      "Cultura",
+      "Recursos Humans i Habitatge"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://seu.ddgi.cat/web/nivell/7371/s-/natalia-figueras-i-pages",
+    "explicacion": "El perfil oficial confirma la delegació de Recursos Humans i Habitatge."
+  },
+  "P-004434": {
+    "pregunta": "Quina candidatura va obtenir més vots a Salt en les eleccions municipals del 28 de maig de 2023?",
+    "opciones": [
+      "ERC-AM",
+      "PSC-CP",
+      "Junts per Salt-CM",
+      "IPS-CUP"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/eleccions-municipals-28m-2023/salt/09172015500/",
+    "explicacion": "ERC va ser la primera força de Salt el 2023, amb sis representants."
+  },
+  "P-004459": {
+    "pregunta": "Qui té atribuïda la regidoria d’Acció Social i Ciutadania de Salt segons el cartipàs consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Margarida Gallardo Palau",
+      "Fanny Carabellido Bruns",
+      "Àlex Barceló i Llauger",
+      "Antoni Vidal i Sastre"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.viladesalt.cat/ajuntament/consistori/arees-i-regidories/",
+    "explicacion": "El cartipàs atribueix Acció Social i Ciutadania a Fanny Carabellido."
+  },
+  "P-004481": {
+    "pregunta": "Qui ocupa l’alcaldia de Salt segons el cartipàs municipal consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Jordi Viñas Xifra",
+      "Antoni Vidal i Sastre",
+      "Cristina Alarcón i Piedra",
+      "Margarida Gallardo Palau"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.viladesalt.cat/ajuntament/consistori/arees-i-regidories/",
+    "explicacion": "El web municipal identifica Cristina Alarcón i Piedra com a alcaldessa, en substitució de Jordi Viñas."
+  },
+  "P-004484": {
+    "pregunta": "Qui ocupa la regidoria de Seguretat Ciutadana i Protecció Civil de Salt a 11 de desembre de 2026?",
+    "opciones": [
+      "Àlex Barceló",
+      "Judit Dalmau",
+      "Fanny Carabellido",
+      "Margarida Gallardo Palau"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.viladesalt.cat/ajuntament/consistori/arees-i-regidories/",
+    "explicacion": "El cartipàs municipal assigna aquesta regidoria a Margarida Gallardo; no s’ha de confondre amb la direcció de l’àrea."
+  },
+  "P-004486": {
+    "pregunta": "Quants càrrecs electes té ERC-AM al Ple de Salt segons el registre municipal consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://seu-e.cat/es/web/salt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "explicacion": "El registre municipal enumera sis càrrecs electes d’ERC-AM."
+  },
+  "P-004499": {
+    "pregunta": "Quina formació no té representació al Ple municipal de Salt segons el registre consultat l’11 de desembre de 2026?",
+    "opciones": [
+      "Vox",
+      "Partit Popular",
+      "PSC-CP",
+      "IPS-CUP"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://seu-e.cat/es/web/salt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "explicacion": "El registre inclou ERC, Junts, Vox, PSC i IPS-CUP; no hi figura el PP."
+  },
+  "P-004588": {
+    "pregunta": "Quina candidatura va obtenir més vots a Premià de Mar en les eleccions municipals del 28 de maig de 2023?",
+    "opciones": [
+      "PSC-CP",
+      "ERC-AM",
+      "Estimem Premià de Mar - Junts - Compromís Municipal",
+      "Crida Premià de Mar"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/eleccions-municipals-28m-2023/premia-de-mar/09082117200/",
+    "explicacion": "Junts, amb Rafa Navarro al capdavant, va ser la primera força en les municipals de 2023."
+  },
+  "P-005146": {
+    "pregunta": "Quina ubicació preveu el projecte de nova comissaria de Policia Local i Protecció Civil de Blanes licitat l’agost de 2026?",
+    "opciones": [
+      "Carretera de Malgrat",
+      "Avinguda Joan Carles I",
+      "Antic pavelló municipal",
+      "Pla Parcial Costa Brava, amb accés per l’avinguda del Parlament"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://internet.blanes.cat/docweb/2026-08-28-ple",
+    "explicacion": "El projecte té dos accessos: l’avinguda del Parlament i la carretera d’accés a la Costa Brava."
+  },
+  "P-005986": {
+    "pregunta": "A quin barri de Barcelona es va celebrar el festival internacional d’arts lumíniques Llum BCN del 6 al 8 de febrer de 2026?",
+    "opciones": [
+      "El Poblenou",
+      "Montjuïc",
+      "Vallvidrera",
+      "La Vila de Gràcia"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://beteve.cat/agenda/llum-bcn-poblenou/",
+    "explicacion": "L’edició 2026 del festival es va celebrar al Poblenou."
+  },
+  "P-006060": {
+    "pregunta": "Qui és la primera tinenta d’alcaldia de Barcelona responsable de l’àrea d’Urbanisme, Acció Climàtica, Mobilitat, Pla de Barris i Serveis Urbans a 11 de desembre de 2026?",
+    "opciones": [
+      "Janet Sanz",
+      "Laia Bonet Rull",
+      "Maria Eugènia Gay",
+      "Marta Villanueva"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://ajuntament.barcelona.cat/ca/organitzacio-municipal/equip-de-govern",
+    "explicacion": "L’organització municipal atribueix aquesta àrea a Laia Bonet, primera tinenta d’alcaldia."
+  },
+  "P-006207": {
+    "pregunta": "Quina capitalitat esportiva va assumir Mollerussa el 31 de gener de 2026?",
+    "opciones": [
+      "Capital de la Sardana",
+      "Capital Europea de la Joventut",
+      "Ciutat del Bàsquet Català",
+      "Ciutat Gegantera de Catalunya"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.mollerussa.cat/mollerussa-sestrena-com-ciutat-del-basquet-catala-2026/",
+    "explicacion": "L’acte inaugural del 31 de gener va oficialitzar Mollerussa com a Ciutat del Bàsquet Català 2026."
+  },
+  "P-006216": {
+    "pregunta": "Quina actuació municipal va començar a executar Mollerussa l’1 de desembre de 2026 per millorar l’eficiència energètica?",
+    "opciones": [
+      "Ampliació de l’Skatepark",
+      "Construcció d’un pavelló",
+      "Construcció d’un baixador ferroviari",
+      "Renovació de l’enllumenat públic amb tecnologia LED"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.mollerussa.cat/mollerussa-inicia-la-renovacio-de-lenllumenat-public-en-quatre-carrers-amb-tecnologia-led-per-millorar-leficiencia/",
+    "explicacion": "L’Ajuntament va anunciar l’inici de les obres en quatre carrers, dins la renovació de la xarxa municipal."
   }
 }
