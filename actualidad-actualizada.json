@@ -10996,5 +10996,525 @@
     "fecha": "2026-12-11",
     "fuente": "https://2021-2025.state.gov/reports/2022-country-reports-on-human-rights-practices/chad/",
     "explicacion": "L’informe de drets humans de 2022 documenta la suspensió de l’activitat de set partits al Txad durant tres mesos, sota la presidència de transició de Mahamat Idriss Déby."
+  },
+  "P-000117": {
+    "pregunta": "Quina cantant catalana va publicar l’àlbum LUX el novembre de 2025?",
+    "opciones": [
+      "Rosalía",
+      "Aitana",
+      "Rigoberta Bandini",
+      "Bad Gyal"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.sonymusic.ca/press_release/31530",
+    "explicacion": "El quart àlbum de Rosalía es va publicar el 7 de novembre de 2025."
+  },
+  "P-000690": {
+    "pregunta": "Qui va guanyar el Benidorm Fest 2026 amb T AMARÉ?",
+    "opciones": [
+      "Melody",
+      "Tony Grox i LUCYCALYS",
+      "Blanca Paloma",
+      "Nebulossa"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/play/noticias/20260215/tony-grox-lucycalys-te-amare-ganadores-benidorm-fest-2026/16938124.shtml",
+    "explicacion": "El duet va guanyar la cinquena edició del festival."
+  },
+  "P-000941": {
+    "pregunta": "Qui presenta el programa de true crime Crims de 3Cat?",
+    "opciones": [
+      "Jordi Basté",
+      "Toni Cruanyes",
+      "Carles Porta",
+      "Albert Om"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3cat/crims-tv/mes-info/",
+    "explicacion": "Carles Porta presenta els casos del programa."
+  },
+  "P-000946": {
+    "pregunta": "Quina d’aquestes artistes col·labora a l’àlbum LUX de Rosalía, publicat el 2025?",
+    "opciones": [
+      "Taylor Swift",
+      "Dua Lipa",
+      "Adele",
+      "Björk"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.sonymusic.ca/press_release/31530",
+    "explicacion": "Sony Music identifica Björk entre les col·laboradores del disc."
+  },
+  "P-001779": {
+    "pregunta": "Quina artista catalana va publicar Jesucrista Superstar el març de 2025?",
+    "opciones": [
+      "Rigoberta Bandini",
+      "Rosalía",
+      "Aitana",
+      "Bad Gyal"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/play/videos/late-xou-con-marc-giro/rigoberta-bandini-presenta-jesucrista-superstar/16505844/",
+    "explicacion": "És el segon àlbum d’estudi de Paula Ribó, coneguda com Rigoberta Bandini."
+  },
+  "P-003022": {
+    "pregunta": "Qui va guanyar l’Oscar a la millor direcció el 2024 per Oppenheimer?",
+    "opciones": [
+      "Martin Scorsese",
+      "Christopher Nolan",
+      "Yorgos Lanthimos",
+      "Steven Spielberg"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2024",
+    "explicacion": "Nolan va rebre el premi de direcció a la 96a edició dels Oscars."
+  },
+  "P-003024": {
+    "pregunta": "Quin grup català va popularitzar la cançó Coti x Coti el 2023?",
+    "opciones": [
+      "Figa Flawas",
+      "Oques Grasses",
+      "The Tyets",
+      "Stay Homas"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/la-sardana-tambe-es-balla-a-la-discoteca-la-canco-de-the-tyets-que-ha-unit-dos-mons/noticia/3223089/",
+    "explicacion": "La cançó incorpora elements de sardana a la música urbana."
+  },
+  "P-003074": {
+    "pregunta": "Quina actriu va guanyar el Gaudí de millor protagonista femenina el 2025 per Casa en flames?",
+    "opciones": [
+      "Clara Segura",
+      "Nora Navas",
+      "Laia Costa",
+      "Emma Vilarasau"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://academiadelcinema.cat/ca/articles-i/4676-el-47-i-polvo-seran-les-millors-pellicules-dels-gaudi-2025",
+    "explicacion": "L’Acadèmia del Cinema Català va premiar Vilarasau per aquest paper."
+  },
+  "P-003075": {
+    "pregunta": "Quina pel·lícula de Marcel Barrena va guanyar el Gaudí a la millor pel·lícula en català el 2025?",
+    "opciones": [
+      "El 47",
+      "Casa en flames",
+      "Polvo serán",
+      "Mamífera"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://academiadelcinema.cat/ca/articles-i/4676-el-47-i-polvo-seran-les-millors-pellicules-dels-gaudi-2025",
+    "explicacion": "El 47 va obtenir el premi a millor pel·lícula en llengua catalana."
+  },
+  "P-003076": {
+    "pregunta": "Quin duet va publicar La Marina sta morena l’estiu de 2024?",
+    "opciones": [
+      "The Tyets",
+      "Figa Flawas",
+      "Estopa",
+      "Sopa de Cabra"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rac1.cat/cultura/20240704/182626/figa-flawas-marina-morena-canco-estiu-amor-costa-daurada.html",
+    "explicacion": "Figa Flawas va estrenar la cançó el juliol de 2024."
+  },
+  "P-003214": {
+    "pregunta": "Quina banda britànica va iniciar la gira europea Sixty a Madrid l’1 de juny de 2022?",
+    "opciones": [
+      "Queen",
+      "Coldplay",
+      "The Rolling Stones",
+      "U2"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20220602/concierto-rolling-stones-metropolitano-madrid/2357427.shtml",
+    "explicacion": "La gira commemorava seixanta anys de trajectòria del grup."
+  },
+  "P-003421": {
+    "pregunta": "Amb quina pel·lícula va guanyar Pedro Almodóvar el Lleó d’Or de Venècia el 2024?",
+    "opciones": [
+      "Pain and Glory",
+      "Parallel Mothers",
+      "The Skin I Live In",
+      "The Room Next Door"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.labiennale.org/en/news/official-awards-81st-venice-international-film-festival",
+    "explicacion": "The Room Next Door és el títol anglès de La habitación de al lado."
+  },
+  "P-003509": {
+    "pregunta": "Quin actor neozelandès, conegut pel paper del doctor Alan Grant a Jurassic Park, va morir el juliol de 2026?",
+    "opciones": [
+      "Sam Neill",
+      "Jeff Goldblum",
+      "Harrison Ford",
+      "Liam Neeson"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://apnews.com/article/91f11b230d06771fb4680c0916b0c876",
+    "explicacion": "La mort de Sam Neill es va anunciar el juliol de 2026."
+  },
+  "P-003520": {
+    "pregunta": "Com es titulava la gira de Bad Bunny que va portar dotze concerts a Espanya el 2026?",
+    "opciones": [
+      "World’s Hottest Tour",
+      "DeBÍ TiRAR MáS FOToS World Tour",
+      "Most Wanted Tour",
+      "El Último Tour del Mundo"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.livenation.es/noticias/badbunny-rompe-records",
+    "explicacion": "La gira tenia deu dates a Madrid i dues a Barcelona."
+  },
+  "P-003531": {
+    "pregunta": "Quin escriptor lleidatà, creador del Rovelló, va morir el juliol de 2026?",
+    "opciones": [
+      "Quim Monzó",
+      "Jaume Cabré",
+      "Josep Vallverdú",
+      "Màrius Serra"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/mor-als-103-anys-josep-vallverdu-creador-del-rovello-i-un-dels-escriptors-mes-prolifics-en-catala/noticia-amp/3421568/",
+    "explicacion": "Vallverdú va morir el juliol de 2026 als 103 anys."
+  },
+  "P-003535": {
+    "pregunta": "Quina pel·lícula va guanyar la Palma d’Or al Festival de Canes 2026?",
+    "opciones": [
+      "Anora",
+      "Anatomie d’une chute",
+      "Titane",
+      "Fjord"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.festival-cannes.com/en/press/press-releases/the-79th-festival-de-cannes-winners-list/",
+    "explicacion": "El palmarès de la 79a edició identifica Fjord com a guanyadora."
+  },
+  "P-003637": {
+    "pregunta": "Quina cançó van publicar conjuntament Romeo Santos i Rosalía el setembre de 2022?",
+    "opciones": [
+      "El Pañuelo",
+      "TQG",
+      "Despechá",
+      "Con altura"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20220902/rosalia-romeo-santos-panuelo/2399825.shtml",
+    "explicacion": "La col·laboració combina bachata i flamenc."
+  },
+  "P-003650": {
+    "pregunta": "Quin festival cinematogràfic va celebrar la seva 83a edició el setembre de 2026?",
+    "opciones": [
+      "Canes",
+      "Venècia",
+      "Berlín",
+      "Sant Sebastià"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.labiennale.org/en/news/official-awards-83rd-venice-international-film-festival",
+    "explicacion": "La Biennal va publicar el palmarès de la 83a Mostra el 12 de setembre de 2026."
+  },
+  "P-003756": {
+    "pregunta": "Quin cantant espanyol va publicar Todo es posible en Navidad el 2024?",
+    "opciones": [
+      "Pablo Alborán",
+      "Alejandro Sanz",
+      "David Bisbal",
+      "Manuel Carrasco"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://davidbisbal.com/david-bisbal-presenta-su-album-todo-es-posible-en-navidad/",
+    "explicacion": "Es tracta d’un disc de repertori nadalenc de David Bisbal."
+  },
+  "P-003942": {
+    "pregunta": "Quin país va guanyar el Festival d’Eurovisió 2026?",
+    "opciones": [
+      "Àustria",
+      "Suïssa",
+      "Suècia",
+      "Bulgària"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.eurovision.com/stories/dara-wins-the-eurovision-song-contest-2026-for-bulgaria/",
+    "explicacion": "DARA va aconseguir la primera victòria búlgara al concurs."
+  },
+  "P-004002": {
+    "pregunta": "Quina cantant va guanyar Eurovisió 2026 amb Bangaranga?",
+    "opciones": [
+      "DARA",
+      "Netta",
+      "Loreen",
+      "Nemo"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.eurovision.com/stories/dara-wins-the-eurovision-song-contest-2026-for-bulgaria/",
+    "explicacion": "DARA representava Bulgària a la 70a edició."
+  },
+  "P-004144": {
+    "pregunta": "Qui presenta les edicions de dilluns a divendres de Saber y Ganar durant la temporada 2026-2027?",
+    "opciones": [
+      "Rodrigo Vázquez",
+      "Jordi Hurtado",
+      "Ion Aramendi",
+      "Arturo Valls"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/rtve/20260911/saber-ganar-estrena-nueva-temporada/17220827.shtml",
+    "explicacion": "Jordi Hurtado presenta les edicions diàries; Rodrigo Vázquez, les de cap de setmana."
+  },
+  "P-004181": {
+    "pregunta": "Amb quina cantant colombiana va publicar Shakira la cançó TQG el febrer de 2023?",
+    "opciones": [
+      "Becky G",
+      "Rosalía",
+      "Karol G",
+      "Natti Natasha"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://efe.com/cultura/2023-02-24/shakira-y-karol-g-publican-la-cancion-tqg-con-alusiones-a-sus-exparejas/",
+    "explicacion": "Shakira i Karol G van col·laborar en TQG."
+  },
+  "P-004194": {
+    "pregunta": "Quina sèrie va guanyar l’Emmy a la millor sèrie dramàtica el 2026?",
+    "opciones": [
+      "Succession",
+      "Pluribus",
+      "Severance",
+      "The Pitt"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.televisionacademy.com/features/news/awards-news/78th-emmys-winners-recap",
+    "explicacion": "The Pitt va obtenir el guardó de drama a la 78a edició."
+  },
+  "P-004195": {
+    "pregunta": "A quines malalties es dedica La Marató de 3Cat prevista per al 13 de desembre de 2026?",
+    "opciones": [
+      "Malalties neurodegeneratives i neuromusculars",
+      "Malalties cardiovasculars",
+      "Salut sexual i reproductiva",
+      "Malalties respiratòries"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/la-35a-edicio-de-la-marato-donara-veu-a-les-persones-que-conviuen-amb-malalties-neurodegeneratives-i-neuromusculars/noticia/3438415/",
+    "explicacion": "La 35a edició està dedicada a malalties neurodegeneratives i neuromusculars; a la data de verificació encara no s’ha celebrat."
+  },
+  "P-004201": {
+    "pregunta": "Quin artista va encapçalar Spotify Wrapped 2026 en reproduccions mundials?",
+    "opciones": [
+      "Taylor Swift",
+      "Bad Bunny",
+      "Drake",
+      "The Weeknd"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-bad-bunny-global-top-artist/",
+    "explicacion": "Spotify va publicar el rànquing el 2 de desembre de 2026 i va situar Bad Bunny primer."
+  },
+  "P-004220": {
+    "pregunta": "Qui dirigeix i presenta Versió RAC1 segons la graella de RAC1 consultada l’11 de desembre de 2026?",
+    "opciones": [
+      "Jordi Basté",
+      "Roger Escapa",
+      "Toni Clapés",
+      "Òscar Andreu"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://api.audioteca.rac1.cat/v2/graella",
+    "explicacion": "La graella de RAC1 identifica Toni Clapés com a presentador."
+  },
+  "P-004502": {
+    "pregunta": "Quin país va obtenir la seva primera victòria a Eurovisió el 2026?",
+    "opciones": [
+      "Àustria",
+      "Itàlia",
+      "Països Baixos",
+      "Bulgària"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.eurovision.com/stories/dara-wins-the-eurovision-song-contest-2026-for-bulgaria/",
+    "explicacion": "La victòria de DARA amb Bangaranga va ser la primera de Bulgària."
+  },
+  "P-005262": {
+    "pregunta": "Qui presenta El món a RAC1 segons la graella consultada l’11 de desembre de 2026?",
+    "opciones": [
+      "Jordi Basté",
+      "Toni Clapés",
+      "Ricard Ustrell",
+      "Roger Escapa"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://api.audioteca.rac1.cat/v2/graella",
+    "explicacion": "Jordi Basté figura a la graella com a presentador del magazín matinal."
+  },
+  "P-005315": {
+    "pregunta": "Amb quina cançó va guanyar Bulgària Eurovisió 2026?",
+    "opciones": [
+      "The Code",
+      "Bangaranga",
+      "Tattoo",
+      "Zitti e buoni"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.eurovision.com/stories/dara-wins-the-eurovision-song-contest-2026-for-bulgaria/",
+    "explicacion": "Bangaranga va ser la cançó guanyadora interpretada per DARA."
+  },
+  "P-005369": {
+    "pregunta": "Com es titula l’àlbum de comiat de Txarango publicat el 2020?",
+    "opciones": [
+      "El cor de la terra",
+      "Som riu",
+      "De vent i ales",
+      "Benvinguts al llarg viatge"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.eltemps.cat/article/10691/txarango-vent-en-les-ales-al-final-de-la-travessia",
+    "explicacion": "De vent i ales és el disc de comiat de la banda publicat el 2020; El cor de la terra és anterior."
+  },
+  "P-005679": {
+    "pregunta": "Qui figura com a director de Televisió de 3Cat a l’estructura organitzativa consultada l’11 de desembre de 2026?",
+    "opciones": [
+      "Carles Porta",
+      "Jordi Basté",
+      "Toni Cruanyes",
+      "Sigfrid Gras"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/corporatiu/ca/estructura-organitzativa/",
+    "explicacion": "El web corporatiu de 3Cat identifica Sigfrid Gras i Salicrú com a director de Televisió."
+  },
+  "P-005823": {
+    "pregunta": "Quina pel·lícula va guanyar l’Oscar al millor disseny de producció a la cerimònia de 2024?",
+    "opciones": [
+      "Poor Things",
+      "Barbie",
+      "Oppenheimer",
+      "Napoleon"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.oscars.org/oscars/ceremonies/2024",
+    "explicacion": "L’Acadèmia va premiar el disseny de producció de Poor Things (Pobres criatures)."
+  },
+  "P-005828": {
+    "pregunta": "Quin duet va publicar Estopía el març de 2024?",
+    "opciones": [
+      "Camela",
+      "Estopa",
+      "Figa Flawas",
+      "The Tyets"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.estopa.com/2024/03/15/estopa-publica-su-nuevo-album-estopia/",
+    "explicacion": "Estopa va publicar aquest disc coincidint amb el seu 25è aniversari."
+  },
+  "P-006231": {
+    "pregunta": "Quants concerts incloïa la gira espanyola de Bad Bunny el 2026 i com es repartien?",
+    "opciones": [
+      "4 a Barcelona i 8 a Madrid",
+      "6 a cada ciutat",
+      "2 a Barcelona i 10 a Madrid",
+      "10 a Barcelona i 2 a Madrid"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.livenation.es/noticias/badbunny-rompe-records",
+    "explicacion": "La promotora va anunciar dotze dates: dues a Barcelona i deu a Madrid."
+  },
+  "P-006299": {
+    "pregunta": "Quina cantant va oferir un concert gratuït a Copacabana, Rio de Janeiro, el maig de 2025?",
+    "opciones": [
+      "Madonna",
+      "Beyoncé",
+      "Dua Lipa",
+      "Lady Gaga"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://apnews.com/article/c8425c13df8bee50880984329116fc9d",
+    "explicacion": "Lady Gaga va actuar a la platja de Copacabana el 3 de maig de 2025."
+  },
+  "P-006305": {
+    "pregunta": "A quin país es va celebrar Eurovisió 2026?",
+    "opciones": [
+      "Àustria",
+      "Suïssa",
+      "Bulgària",
+      "Suècia"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.eurovision.com/eurovision-song-contest/vienna-2026/",
+    "explicacion": "La 70a edició es va celebrar al Wiener Stadthalle de Viena."
+  },
+  "P-006306": {
+    "pregunta": "El logotip de quin artista va lluir el Barça al Clàssic del maig de 2025 gràcies a l’acord amb Spotify?",
+    "opciones": [
+      "Drake",
+      "Travis Scott",
+      "Bad Bunny",
+      "The Weeknd"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fcbarcelona.es/es/club/noticias/4257581/travis-scott-en-la-camiseta-del-clsico-de-la-mano-de-spotify",
+    "explicacion": "El Barça va presentar el logotip Cactus Jack de Travis Scott per al partit."
+  },
+  "P-006331": {
+    "pregunta": "Quina vocalista va deixar La Oreja de Van Gogh l’octubre de 2024 després de disset anys al grup?",
+    "opciones": [
+      "Amaia Montero",
+      "Edurne",
+      "Leire Martínez",
+      "Vanesa Martín"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.rtve.es/noticias/20241014/leire-martinez-abandona-oreja-van-gogh-despues-17-anos-como-vocalista/16287141.shtml",
+    "explicacion": "La banda va anunciar la sortida de Leire Martínez el 14 d’octubre de 2024."
+  },
+  "P-006398": {
+    "pregunta": "Quina companyia teatral va acomiadar definitivament el musical Mar i cel el juliol de 2025?",
+    "opciones": [
+      "La Fura dels Baus",
+      "Els Joglars",
+      "Tricicle",
+      "Dagoll Dagom"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.dagolldagom.com/es/final-maricel",
+    "explicacion": "La darrera funció de Mar i cel al Teatre Victòria va ser el 13 de juliol de 2025."
   }
 }
