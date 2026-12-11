@@ -11776,5 +11776,148 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.fmirobcn.org/ca/50aniversari-fundaciomiro/activitats/",
     "explicacion": "La Fundació Joan Miró es va inaugurar el 10 de juny de 1975."
+  },
+  "P-005226": {
+    "pregunta": "Quins tres equips van ascendir a Primera Divisió de futbol per a la temporada 2026-2027?",
+    "opciones": [
+      "Racing de Santander, Deportivo de la Corunya i Màlaga",
+      "Almeria, Castelló i Cadis",
+      "Llevant, Elx i Oviedo",
+      "Espanyol, Mallorca i Rayo Vallecano"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.laliga.com/noticias/laliga-da-la-bienvenida-a-los-siete-clubes-ascendidos-para-la-temporada-2026-27",
+    "explicacion": "LaLiga identifica els tres clubs ascendits al final de la temporada 2025-2026."
+  },
+  "P-005227": {
+    "pregunta": "Quin equip va guanyar l’Eurolliga masculina de bàsquet de la temporada 2025-2026?",
+    "opciones": [
+      "Real Madrid",
+      "Olympiacos",
+      "Panathinaikos",
+      "Fenerbahçe"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://mediacentre.euroleague.net/en/app/2/communication/communication/preview/24306",
+    "explicacion": "Olympiacos va derrotar el Real Madrid a la final del 2026."
+  },
+  "P-005257": {
+    "pregunta": "Qui va ser reelegit president del FC Barcelona el març de 2026 per a un mandat fins al 2031?",
+    "opciones": [
+      "Víctor Font",
+      "Josep Maria Bartomeu",
+      "Joan Laporta",
+      "Sandro Rosell"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fcbarcelona.es/es/club/noticias/4470025/joan-laporta-reelegido-como-presidente-del-fc-barcelona/",
+    "explicacion": "Laporta va obtenir el 68,18 % dels vots."
+  },
+  "P-005297": {
+    "pregunta": "Quin pilot va guanyar el Campionat Mundial de Fórmula 1 de 2026?",
+    "opciones": [
+      "Max Verstappen",
+      "Lando Norris",
+      "Charles Leclerc",
+      "Andrea Kimi Antonelli"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.fia.com/news/f1-antonelli-crowned-f1s-youngest-world-champion-verstappen-wins-mexico-city",
+    "explicacion": "Antonelli es va proclamar campió al Gran Premi de Mèxic i es va convertir en el campió més jove."
+  },
+  "P-005300": {
+    "pregunta": "Quin equip va guanyar la Primera Divisió masculina de futbol espanyol la temporada 2025-2026?",
+    "opciones": [
+      "FC Barcelona",
+      "Real Madrid",
+      "Atlètic de Madrid",
+      "Athletic Club"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.laliga.com/es-GB/videos/fc-barcelona-campeon-de-laliga-ea-sports-2025-26",
+    "explicacion": "El FC Barcelona va revalidar el títol de LALIGA EA SPORTS."
+  },
+  "P-005301": {
+    "pregunta": "Quin equip va guanyar la Segona Divisió de futbol espanyol (LALIGA HYPERMOTION) la temporada 2025-2026?",
+    "opciones": [
+      "Deportivo de la Corunya",
+      "Real Racing Club de Santander",
+      "Màlaga CF",
+      "UD Almeria"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.laliga.com/videos/el-real-racing-club-termina-la-temporada-como-campeon-de-laliga-hypermotion",
+    "explicacion": "LaLiga identifica el Racing com a campió de la categoria."
+  },
+  "P-005373": {
+    "pregunta": "Qui ocupa l’alcaldia de Donostia-Sant Sebastià a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Eneko Goia Laso",
+      "Juan Karlos Izagirre",
+      "Jon Insausti Maisterrena",
+      "Odón Elorza"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.donostia.eus/es/gobierno-administracion/corporacion-municipal/jon-insausti-maisterrena",
+    "explicacion": "La fitxa institucional de l’Ajuntament identifica Jon Insausti com a alcalde."
+  },
+  "P-005374": {
+    "pregunta": "Qui presideix el Consell Comarcal de la Selva a data d’11 de desembre de 2026?",
+    "opciones": [
+      "Salvador Balliu i Torroella",
+      "Jordi Soler i Casals",
+      "Miquel Noguer i Planas",
+      "Martí Pujals Castelló"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://seu-e.cat/es/web/ccselva/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals/-/grupPolitic/veureCarrec/20001",
+    "explicacion": "El portal de transparència identifica Martí Pujals com a president."
+  },
+  "P-005379": {
+    "pregunta": "Quina novel·la de Carlota Gurt va obtenir l’11è Premi Llibres Anagrama de Novel·la, corresponent a 2026?",
+    "opciones": [
+      "Els erms",
+      "Teoria del joc",
+      "Napalm al cor",
+      "No soc aquí"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.anagrama-ed.es/premios/llibres-anagrama-de-novel-la",
+    "explicacion": "El jurat va atorgar el guardó a Els erms el desembre de 2025 per a l’edició 2026."
+  },
+  "P-005380": {
+    "pregunta": "Quina novel·la va guanyar el 48è Premi Joanot Martorell de narrativa de Gandia el 2026?",
+    "opciones": [
+      "País natal",
+      "Distreta solitud",
+      "Els erms",
+      "Teoria del joc"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://llegim.ara.cat/actualitat/josep-maria-fulquet-vicent-enric-belda-guanyen-premis-ciutat-gandia-2026_25_5798383.html",
+    "explicacion": "Vicent Enric Belda va guanyar amb Distreta solitud; País natal va obtenir l’Ausiàs March de poesia."
+  },
+  "P-006359": {
+    "pregunta": "Qui era el president d’Ucraïna quan va començar la invasió russa a gran escala el 24 de febrer de 2022?",
+    "opciones": [
+      "Petró Poroixenko",
+      "Víktor Ianukóvitx",
+      "Volodímir Zelenski",
+      "Víktor Iúsxenko"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.president.gov.ua/en/news/promova-prezidenta-ukrayini-volodimira-zelenskogo-pered-kong-73609",
+    "explicacion": "Zelenski era el president d’Ucraïna i va recordar la data en el seu discurs al Congrés dels EUA."
   }
 }
