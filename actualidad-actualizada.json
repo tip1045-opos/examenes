@@ -6108,5 +6108,434 @@
     "fecha": "2026-12-11",
     "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-17339&p=20210915&tn=0",
     "explicacion": "Disposició de l’exercici 2021; no s’ha de confondre amb el règim pressupostari vigent el 2026."
+  },
+  "P-000672": {
+    "pregunta": "A quines malalties està dedicada La Marató de 3Cat prevista per al 13 de desembre de 2026?",
+    "opciones": [
+      "Malalties cardiovasculars",
+      "Malalties neurodegeneratives i neuromusculars",
+      "Malalties respiratòries",
+      "Malalties minoritàries"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/tv3/marato/benvinguts-a-la-marato-2026/noticia/3432675/",
+    "explicacion": "La 35a edició està prevista per al 13 de desembre de 2026; a la data de verificació encara no s’ha celebrat."
+  },
+  "P-000677": {
+    "pregunta": "Quin país va aconseguir aterrar a les latituds meridionals de la Lluna amb Chandrayaan-3 el 23 d’agost de 2023?",
+    "opciones": [
+      "Índia",
+      "Xina",
+      "Rússia",
+      "Estats Units"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.isro.gov.in/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html",
+    "explicacion": "La missió índia va aconseguir un aterratge suau a la regió propera al pol sud lunar."
+  },
+  "P-001369": {
+    "pregunta": "Quina empresa xinesa d’intel·ligència artificial va popularitzar el model R1 el gener de 2025?",
+    "opciones": [
+      "OpenAI",
+      "Anthropic",
+      "Mistral AI",
+      "DeepSeek"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "explicacion": "DeepSeek és una empresa xinesa d’IA, amb seu a Hangzhou."
+  },
+  "P-001373": {
+    "pregunta": "Quin canal de YouTube liderava el rànquing mundial de subscriptors el 9 de desembre de 2026 segons vidIQ?",
+    "opciones": [
+      "T-Series",
+      "SET India",
+      "MrBeast",
+      "PewDiePie"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://vidiq.com/youtube-stats/top/100/",
+    "explicacion": "MrBeast comptava aproximadament amb 530 milions de subscriptors en la data indicada."
+  },
+  "P-001513": {
+    "pregunta": "A quines malalties està dedicada La Marató de 3Cat prevista per al 13 de desembre de 2026?",
+    "opciones": [
+      "Malalties cardiovasculars",
+      "Malalties neurodegeneratives i neuromusculars",
+      "Malalties respiratòries",
+      "Malalties minoritàries"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/tv3/marato/benvinguts-a-la-marato-2026/noticia/3432675/",
+    "explicacion": "La 35a edició està prevista per al 13 de desembre de 2026; a la data de verificació encara no s’ha celebrat."
+  },
+  "P-001693": {
+    "pregunta": "Quina empresa va anunciar l’adquisició de xAI, grup que inclou la plataforma X, l’any 2026?",
+    "opciones": [
+      "SpaceX",
+      "Meta",
+      "Microsoft",
+      "Alphabet"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://new.spacex.com/updates",
+    "explicacion": "SpaceX va anunciar l’adquisició de xAI; X és l’antiga Twitter."
+  },
+  "P-001696": {
+    "pregunta": "Com s’anomena la pràctica de presentar enganyosament una empresa o un producte com a respectuós amb el medi ambient?",
+    "opciones": [
+      "Crowdfunding",
+      "Greenfield investment",
+      "Outsourcing",
+      "Greenwashing"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.un.org/en/node/209041",
+    "explicacion": "L’ONU denuncia el blanqueig verd i promou compromisos climàtics verificables."
+  },
+  "P-001735": {
+    "pregunta": "Quina illa va patir un terratrèmol de magnitud 7,4 prop de Hualien el 3 d’abril de 2024, en hora local?",
+    "opciones": [
+      "Luzon",
+      "Hokkaido",
+      "Taiwan",
+      "Borneo"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.usgs.gov/news/featured-story/strong-quake-and-aftershocks-rattle-eastern-taiwan",
+    "explicacion": "El Servei Geològic dels EUA situa el sisme a la costa oriental de Taiwan."
+  },
+  "P-001746": {
+    "pregunta": "Quina borrasca va afectar Espanya durant la Setmana Santa de 2024 i va ser nomenada per AEMET el 26 de març?",
+    "opciones": [
+      "Laurence",
+      "Nelson",
+      "Aline",
+      "Filomena"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.aemet.es/es/web/conocermas/borrascas/2023-2024/estudios_e_impactos/nelson",
+    "explicacion": "Nelson va provocar un episodi de pluja i temporal durant aquelles dates."
+  },
+  "P-001765": {
+    "pregunta": "¿Qué aventurero español formó parte de la misión suborbital NS-30 de Blue Origin en febrero de 2025?",
+    "opciones": [
+      "Jesús Calleja",
+      "Frank Cuesta",
+      "Pedro Duque",
+      "Miguel López-Alegría"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.blueorigin.com/es-MX/news/new-shepard-ns-30-mission",
+    "explicacion": "Blue Origin anunció a Jesús Calleja entre los seis tripulantes de NS-30."
+  },
+  "P-001771": {
+    "pregunta": "¿Qué borrasca de gran impacto fue nombrada por el IPMA el 14 de marzo de 2025?",
+    "opciones": [
+      "Nelson",
+      "Martinho",
+      "Filomena",
+      "Laurence"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.aemet.es/en/conocermas/borrascas/2024-2025/estudios_e_impactos/laurence",
+    "explicacion": "Se fija la fecha de denominación para distinguirla de otras borrascas de marzo."
+  },
+  "P-001772": {
+    "pregunta": "¿Qué nave transportó de regreso a la Tierra a la tripulación de Artemis II en abril de 2026?",
+    "opciones": [
+      "Dragon",
+      "Starliner",
+      "Orion",
+      "Soyuz"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+    "explicacion": "Orion completó un viaje tripulado alrededor de la Luna y regresó el 10 de abril de 2026."
+  },
+  "P-001908": {
+    "pregunta": "Quin telescopi espacial va captar imatges de la regió de formació estel·lar Sagitari C al cor de la Via Làctia el novembre de 2023?",
+    "opciones": [
+      "Hubble",
+      "James Webb",
+      "Kepler",
+      "Chandra"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-new-features-in-heart-of-milky-way/",
+    "explicacion": "La NASA va publicar la imatge el 20 de novembre de 2023."
+  },
+  "P-001971": {
+    "pregunta": "Quin telescopi va detectar vapor d’aigua a l’atmosfera de l’exoplaneta WASP-96 b en les seves primeres observacions de 2022?",
+    "opciones": [
+      "James Webb",
+      "Hubble",
+      "Spitzer",
+      "Kepler"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/webbs-impact-on-exoplanet-research/",
+    "explicacion": "L’espectre de transmissió de Webb va confirmar senyals de vapor d’aigua; es concreta l’exoplaneta i l’any."
+  },
+  "P-002071": {
+    "pregunta": "Com s’anomena el telescopi espacial de la NASA llançat el 30 d’agost de 2026 per estudiar, entre altres qüestions, l’energia fosca i els exoplanetes?",
+    "opciones": [
+      "James Webb",
+      "Hubble",
+      "Kepler",
+      "Nancy Grace Roman"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/",
+    "explicacion": "La NASA confirma el llançament amb un Falcon Heavy el 30 d’agost de 2026."
+  },
+  "P-002279": {
+    "pregunta": "A quina ciutat es va celebrar la COP31 de les Nacions Unides sobre el canvi climàtic el novembre de 2026?",
+    "opciones": [
+      "Bonn",
+      "Dubai",
+      "Antalya",
+      "Belém"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://unfccc.int/news/un-climate-change-executive-secretary-simon-stiell-remarks-at-the-closing-plenary-of-cop31",
+    "explicacion": "La cimera es va celebrar a Antalya, Turquia, i la clausura va tenir lloc el 22 de novembre."
+  },
+  "P-002425": {
+    "pregunta": "Quina institució de la UE va aprovar en plenari el juny de 2026 mesures de simplificació del Reglament d’IA i la prohibició de determinades aplicacions que generen imatges íntimes falses?",
+    "opciones": [
+      "Tribunal de Justícia de la UE",
+      "Parlament Europeu",
+      "Banc Central Europeu",
+      "Consell d’Europa"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+    "explicacion": "El Parlament va donar l’aprovació a les modificacions incloses en el paquet digital."
+  },
+  "P-002574": {
+    "pregunta": "Quin organisme català de diàleg social va crear un grup tècnic sobre la bretxa salarial per promoure la igualtat retributiva?",
+    "opciones": [
+      "Consell de Relacions Laborals de Catalunya",
+      "Ajuntament de Barcelona",
+      "Banc d’Espanya",
+      "UNESCO"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://igualtat.gencat.cat/ca/ambits-dactuacio/cures-temps-i-treballs/Equitat-en-els-treballs/igualtat-salarial/",
+    "explicacion": "El Consell treballa específicament en igualtat retributiva des de 2016."
+  },
+  "P-003405": {
+    "pregunta": "Quina malaltia vírica, coneguda també com a verola del mico, pot causar erupcions cutànies i lesions mucoses?",
+    "opciones": [
+      "Grip",
+      "Febre del Nil occidental",
+      "Llengua blava",
+      "Mpox"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.who.int/es/news-room/fact-sheets/detail/mpox",
+    "explicacion": "L’OMS utilitza el nom mpox; l’erupció és un símptoma freqüent."
+  },
+  "P-003510": {
+    "pregunta": "Quin dia està previst el proper eclipsi solar total visible des del sud de la península Ibèrica, després del del 12 d’agost de 2026?",
+    "opciones": [
+      "12 d’agost de 2027",
+      "26 de gener de 2028",
+      "2 d’agost de 2027",
+      "2 d’octubre de 2027"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.esa.int/media/2026-2028-solar-eclipses-crossing-spain",
+    "explicacion": "El següent eclipsi total visible al sud d’Espanya serà el 2 d’agost de 2027."
+  },
+  "P-003761": {
+    "pregunta": "A quines malalties està dedicada La Marató de 3Cat prevista per al 13 de desembre de 2026?",
+    "opciones": [
+      "Malalties cardiovasculars",
+      "Malalties neurodegeneratives i neuromusculars",
+      "Malalties respiratòries",
+      "Malalties minoritàries"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/tv3/marato/benvinguts-a-la-marato-2026/noticia/3432675/",
+    "explicacion": "La 35a edició està prevista per al 13 de desembre de 2026; a la data de verificació encara no s’ha celebrat."
+  },
+  "P-004680": {
+    "pregunta": "Segons l’OMS i la CIM-11, quina afirmació és correcta sobre el burnout i el trastorn per videojocs?",
+    "opciones": [
+      "El burnout és un fenomen ocupacional i el trastorn per videojocs és un trastorn reconegut",
+      "Tots dos són malalties infeccioses",
+      "El burnout és una malaltia clínica i el trastorn per videojocs no existeix",
+      "Cap dels dos consta a la CIM-11"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon",
+    "explicacion": "L’OMS no classifica el burnout com a malaltia. El trastorn per videojocs sí està reconegut a la CIM-11: https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder."
+  },
+  "P-004705": {
+    "pregunta": "A quines malalties està dedicada La Marató de 3Cat prevista per al 13 de desembre de 2026?",
+    "opciones": [
+      "Malalties cardiovasculars",
+      "Malalties respiratòries",
+      "Malalties minoritàries",
+      "Malalties neurodegeneratives i neuromusculars"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/tv3/marato/benvinguts-a-la-marato-2026/noticia/3432675/",
+    "explicacion": "La 35a edició està prevista per al 13 de desembre de 2026; a la data de verificació encara no s’ha celebrat."
+  },
+  "P-005256": {
+    "pregunta": "Quina d’aquestes vacunes protegeix contra la malaltia meningocòccica invasiva del grup B i no contra la COVID-19?",
+    "opciones": [
+      "Comirnaty",
+      "Spikevax",
+      "Bexsero",
+      "Vaxzevria"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.ema.europa.eu/en/medicines/human/EPAR/bexsero",
+    "explicacion": "Bexsero és una vacuna antimeningocòccica del grup B."
+  },
+  "P-005428": {
+    "pregunta": "Quina substància va confirmar SOFIA, l’observatori aerotransportat de la NASA, a la superfície lunar il·luminada pel Sol l’octubre de 2020?",
+    "opciones": [
+      "Ozó",
+      "Aigua",
+      "Metà",
+      "Fòssils"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://science.nasa.gov/moon/moon-water-and-ices/",
+    "explicacion": "SOFIA va confirmar la presència de molècules d’aigua a la superfície il·luminada."
+  },
+  "P-005432": {
+    "pregunta": "Quin portal oficial de la Generalitat ofereix informació sanitària i recomanacions sobre vacunació contra la COVID-19?",
+    "opciones": [
+      "Canal Salut",
+      "Canal Universitats",
+      "Portal Jurídic de Catalunya",
+      "Meteocat"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://canalsalut.gencat.cat/ca/salut-a-z/c/covid-19/vacunacio/",
+    "explicacion": "Canal Salut és el portal d’informació sanitària de la Generalitat."
+  },
+  "P-005437": {
+    "pregunta": "Quin reial decret de novembre de 2026 regula la identificació dels animals de companyia?",
+    "opciones": [
+      "Reial decret 1428/2003",
+      "Reial decret 818/2009",
+      "Reial decret 902/2020",
+      "Reial decret 986/2026"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-23763",
+    "explicacion": "El RD 986/2026, d’11 de novembre, desenvolupa la identificació dels animals de companyia; cal consultar-ne l’àmbit i l’entrada en vigor."
+  },
+  "P-005708": {
+    "pregunta": "Quina mesura tecnològica es va incorporar com a prova pilot a les PAU de Catalunya de juny de 2026 per detectar dispositius prohibits?",
+    "opciones": [
+      "Escàners biomètrics facials",
+      "Bloqueig integral d’internet",
+      "Controls aleatoris amb detectors de freqüència",
+      "Lectors d’empremtes digitals"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/comenca-la-selectivitat-2026-nou-control-daparells-electronics-visita-del-papa-i-vaga-de-docents/noticia-amp/3412886/",
+    "explicacion": "Els controls aleatoris pretenien detectar l’ús de dispositius electrònics no autoritzats."
+  },
+  "P-005755": {
+    "pregunta": "Quin sector va protagonitzar una vaga unitària a Catalunya l’11 de febrer de 2026 per reclamar millores laborals?",
+    "opciones": [
+      "Indústria automobilística",
+      "Educació",
+      "Sector judicial",
+      "Transport aeri"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.3cat.cat/3catinfo/el-sector-de-leducacio-torna-a-la-vaga-les-demandes-del-col-lectiu-i-que-hi-diu-la-conselleria/noticia/3394035/",
+    "explicacion": "La convocatòria incloïa docents i altres professionals de l’atenció educativa."
+  },
+  "P-005974": {
+    "pregunta": "Com s’anomena la malaltia causada pel virus SARS-CoV-2?",
+    "opciones": [
+      "COVID-19",
+      "Grip A",
+      "SARS-CoV-2",
+      "MERS"
+    ],
+    "respuesta": "A",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.who.int/emergencies/diseases/novel-Coronavirus-2019/technical-Guidance/naming-the-Coronavirus-Disease-%28covid-2019%29-and-the-Virus-That-Causes-It",
+    "explicacion": "COVID-19 és la malaltia; SARS-CoV-2 és el virus."
+  },
+  "P-005996": {
+    "pregunta": "Quina bioquímica espanyola pionera en biologia molecular va morir el 7 de novembre de 2019?",
+    "opciones": [
+      "María Blasco",
+      "Margarita Robles",
+      "Josefina Castellví",
+      "Margarita Salas"
+    ],
+    "respuesta": "D",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.csic.es/es/actualidad-del-csic/fallece-margarita-salas-una-de-las-mayores-cientificas-espanolas-del-siglo-xx",
+    "explicacion": "El CSIC confirma el 7 de novembre, no l’octubre com deia l’enunciat original."
+  },
+  "P-006033": {
+    "pregunta": "En quin mes es va iniciar la vacunació contra la COVID-19 a Catalunya?",
+    "opciones": [
+      "Octubre de 2020",
+      "Gener de 2021",
+      "Desembre de 2020",
+      "Març de 2021"
+    ],
+    "respuesta": "C",
+    "fecha": "2026-12-11",
+    "fuente": "https://canalsalut.gencat.cat/ca/inici/nota-premsa/?id=455242",
+    "explicacion": "La Generalitat situa l’inici de la vacunació el desembre de 2020, a la residència Feixa Llarga."
+  },
+  "P-006630": {
+    "pregunta": "De quin estat era la bandera del creuer M/V Hondius, afectat per un brot d’hantavirus Andes el maig de 2026?",
+    "opciones": [
+      "Espanya",
+      "Països Baixos",
+      "Argentina",
+      "Regne Unit"
+    ],
+    "respuesta": "B",
+    "fecha": "2026-12-11",
+    "fuente": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611",
+    "explicacion": "L’OMS identifica el vaixell com a neerlandès."
   }
 }
