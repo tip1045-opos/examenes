@@ -1,13 +1,862 @@
 {
-  "preguntas": [],
-  "examenes": [],
+  "preguntas": [
+    {
+      "id": "CHATI-ALELLA-T07-001",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 1,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte",
+      "idioma": "Catalán",
+      "pregunta": "Quina de les afirmacions següents defineix correctament les ordenances municipals?",
+      "opciones": [
+        "Són disposicions administratives de caràcter general amb rang de llei dins del terme municipal.",
+        "Són disposicions administratives de caràcter general i naturalesa reglamentària, dictades en l'àmbit de les competències municipals.",
+        "Són actes administratius de caràcter general dictats per l'alcalde en exercici de la potestat reglamentària.",
+        "Són disposicions reglamentàries que poden modificar la legislació sectorial en matèries de competència municipal."
+      ],
+      "respuesta": "B",
+      "explicacion": "Les ordenances són normes reglamentàries subordinades a la llei (LRBRL art. 4.1.a i ROAS art. 58).",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-002",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 2,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte",
+      "idioma": "Catalán",
+      "pregunta": "Quina de les normes següents desenvolupa de manera més específica el règim jurídic de les ordenances i els bans a Catalunya?",
+      "opciones": [
+        "El Decret legislatiu 2/2003, de 28 d'abril.",
+        "La Llei 7/1985, de 2 d'abril.",
+        "La Llei 39/2015, d'1 d'octubre.",
+        "El Decret 179/1995, de 13 de juny."
+      ],
+      "respuesta": "D",
+      "explicacion": "El ROAS desenvolupa específicament les ordenances i els bans als articles 58-70.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-003",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 3,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte",
+      "idioma": "Catalán",
+      "pregunta": "Pel que fa a les competències municipals, quina afirmació és correcta?",
+      "opciones": [
+        "L'aprovació de les ordenances correspon al ple i la facultat de dictar bans correspon a l'alcalde, i ambdues competències són indelegables.",
+        "L'aprovació de les ordenances correspon al ple, que pot delegar-la en la junta de govern local, però la facultat de dictar bans és indelegable.",
+        "L'aprovació de les ordenances i la facultat de dictar bans corresponen al ple, que pot delegar aquesta darrera competència en l'alcalde.",
+        "Ambdues competències són delegables sempre que hi hagi un acord exprés del ple."
+      ],
+      "respuesta": "A",
+      "explicacion": "Règim municipal comú: LRBRL arts. 21.1.e, 21.3, 22.2.d i 22.4.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-004",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 4,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte",
+      "idioma": "Catalán",
+      "pregunta": "En quines circumstàncies es poden aprovar normes de caràcter general mitjançant un ban municipal?",
+      "opciones": [
+        "Quan el ple delegui expressament aquesta facultat en l'alcalde.",
+        "Quan es tracti de matèries no regulades per cap ordenança municipal.",
+        "En situacions de reconeguda urgència i mentre aquestes perdurin.",
+        "Quan les mesures adoptades tinguin una vigència inferior a trenta dies."
+      ],
+      "respuesta": "C",
+      "explicacion": "ROAS art. 67.2: excepció per urgència reconeguda i limitada a la seva durada.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-005",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 5,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte",
+      "idioma": "Catalán",
+      "pregunta": "En cas de catàstrofe, infortuni públic o greu perill que es produeixin, l'alcalde:",
+      "opciones": [
+        "Ha d'obtenir l'autorització prèvia del ple, llevat que sigui materialment impossible convocar-lo.",
+        "Pot adoptar personalment i sota la seva responsabilitat les mesures necessàries, donant-ne compte immediatament al ple.",
+        "Pot adoptar les mesures necessàries, donant-ne compte obligatòriament en la següent sessió ordinària del ple.",
+        "Ha de sol·licitar la ratificació prèvia de la junta de govern local."
+      ],
+      "respuesta": "B",
+      "explicacion": "LRBRL art. 21.1.m: mesures sota la responsabilitat de l'alcalde i compte immediat al ple.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-006",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 6,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "D'acord amb el ROAS, en quines matèries no és procedent la iniciativa dels veïns per elaborar o modificar ordenances?",
+      "opciones": [
+        "En matèries tributàries i en matèries alienes a les competències municipals.",
+        "En matèries tributàries i en totes les que afectin la seguretat ciutadana.",
+        "Únicament en matèries reservades a l'Estat.",
+        "En matèries relatives als serveis públics municipals i en matèries tributàries."
+      ],
+      "respuesta": "A",
+      "explicacion": "ROAS art. 61: exclusions per manca de competència local o caràcter tributari.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-007",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 7,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Qui s'encarrega de redactar l'avantprojecte d'una ordenança municipal, segons el ROAS?",
+      "opciones": [
+        "La secretaria municipal, amb l'assessorament preceptiu de la junta de govern local.",
+        "Una comissió informativa integrada exclusivament per membres electes de la corporació.",
+        "L'alcalde, assistit necessàriament pel secretari i l'interventor municipals.",
+        "Una comissió d'estudi integrada per membres de la corporació i personal tècnic, presidida per un membre de la corporació."
+      ],
+      "respuesta": "D",
+      "explicacion": "ROAS art. 62: comissió d'estudi amb membres corporatius i tècnics.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-008",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 8,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Quina majoria es requereix, com a regla general, per aprovar una ordenança municipal ordinària?",
+      "opciones": [
+        "Majoria absoluta del nombre legal de membres de la corporació.",
+        "Majoria absoluta dels membres presents en la sessió.",
+        "Majoria simple dels membres presents.",
+        "Majoria de dos terços dels membres presents."
+      ],
+      "respuesta": "C",
+      "explicacion": "LRBRL art. 47: més vots afirmatius que negatius, llevat dels supòsits especials.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-009",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 9,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Quin és el procediment ordinari d'aprovació de les ordenances municipals?",
+      "opciones": [
+        "Aprovació inicial pel ple, informació pública i audiència dels interessats durant un mínim de trenta dies, resolució de les reclamacions i aprovació definitiva.",
+        "Aprovació inicial per l'alcalde, informació pública durant trenta dies i aprovació definitiva pel ple.",
+        "Informació pública durant un mínim de quinze dies, aprovació provisional pel ple i aprovació definitiva per l'alcalde.",
+        "Aprovació inicial pel ple, informació pública durant un màxim de trenta dies i aprovació definitiva per la junta de govern local."
+      ],
+      "respuesta": "A",
+      "explicacion": "LRBRL art. 49 i TRLMRLC art. 178: tres fases essencials.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-010",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 10,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Què succeeix si durant el termini d'informació pública d'una ordenança no es presenta cap reclamació ni suggeriment?",
+      "opciones": [
+        "L'alcalde ha d'aprovar definitivament l'ordenança mitjançant un decret.",
+        "L'acord d'aprovació inicial esdevé definitiu sense necessitat d'un nou acord del ple.",
+        "El ple ha de ratificar l'acord inicial mitjançant una nova votació.",
+        "L'ordenança entra automàticament en vigor l'endemà de la finalització del termini."
+      ],
+      "respuesta": "B",
+      "explicacion": "LRBRL art. 49: elevació automàtica a definitiu; encara cal publicació i entrada en vigor.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-011",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 11,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Segons el ROAS, en quins mitjans s'ha de publicar l'anunci d'informació pública d'una ordenança?",
+      "opciones": [
+        "Únicament al BOP i al tauler d'anuncis de la corporació.",
+        "Al BOP, al DOGC i al Butlletí Oficial de l'Estat.",
+        "Al DOGC, al tauler d'anuncis i a la seu electrònica municipal.",
+        "Al BOP, al DOGC, en un mitjà de comunicació escrita diària i al tauler d'anuncis de la corporació."
+      ],
+      "respuesta": "D",
+      "explicacion": "ROAS art. 63.2: aquests quatre mitjans de publicitat.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-012",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 12,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Quins requisits s'han de complir perquè una ordenança municipal ordinària pugui entrar en vigor?",
+      "opciones": [
+        "La publicació íntegra al DOGC i el transcurs de quinze dies hàbils des de l'aprovació definitiva.",
+        "La publicació de l'acord d'aprovació definitiva al BOP i el transcurs de trenta dies naturals.",
+        "La publicació íntegra del text al BOP i el transcurs del termini de quinze dies hàbils previst a la legislació de règim local.",
+        "La publicació íntegra al BOP, que determina en tots els casos l'entrada en vigor immediata."
+      ],
+      "respuesta": "C",
+      "explicacion": "LRBRL arts. 65.2 i 70.2: requisits acumulatius.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-013",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 13,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Des de quin moment es computa el termini de quinze dies hàbils vinculat a l'entrada en vigor de les ordenances ordinàries?",
+      "opciones": [
+        "Des de la data de l'acord d'aprovació definitiva.",
+        "Des de la recepció de la comunicació de l'acord per les administracions estatal i autonòmica corresponents.",
+        "Des de la publicació íntegra de l'ordenança al BOP.",
+        "Des de la publicació al DOGC de la referència de l'ordenança."
+      ],
+      "respuesta": "B",
+      "explicacion": "LRBRL art. 65.2: el termini està vinculat a la recepció de la comunicació, no necessàriament a la publicació.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-014",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 14,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Quina de les afirmacions següents és correcta respecte a la publicitat dels bans municipals?",
+      "opciones": [
+        "S'han de publicar al tauler d'anuncis de la corporació i als butlletins informatius locals, si n'hi ha, procurant-ne la màxima difusió.",
+        "S'han de publicar íntegrament al BOP en tots els casos.",
+        "Únicament els bans d'urgència requereixen publicitat.",
+        "S'han de publicar obligatòriament al DOGC i han d'estar exposats durant quinze dies hàbils."
+      ],
+      "respuesta": "A",
+      "explicacion": "ROAS art. 70: publicitat local i màxima difusió.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-015",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 15,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Destinataris",
+      "idioma": "Catalán",
+      "pregunta": "Pel que fa als destinataris de les ordenances municipals, quina afirmació és correcta?",
+      "opciones": [
+        "Les ordenances obliguen els veïns empadronats i les persones jurídiques amb domicili social al municipi.",
+        "Les ordenances obliguen totes les persones físiques presents al municipi, però no les persones jurídiques que hi tenen una activitat temporal.",
+        "Les ordenances obliguen els residents habituals i només són aplicables als visitants si ho preveuen expressament.",
+        "Les ordenances obliguen les persones físiques i jurídiques compreses en el seu àmbit d'aplicació, independentment de l'empadronament."
+      ],
+      "respuesta": "D",
+      "explicacion": "L'àmbit d'aplicació de la norma determina els destinataris; el padró no és un requisit general.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-016",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 16,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "Quina afirmació és correcta en relació amb la potestat sancionadora municipal?",
+      "opciones": [
+        "Correspon necessàriament al ple, atès que és l'òrgan competent per aprovar les ordenances.",
+        "Correspon a l'alcalde i constitueix, en tots els casos, una competència indelegable.",
+        "Correspon amb caràcter general a l'alcalde, llevat que estigui atribuïda a un altre òrgan, i és generalment delegable.",
+        "Correspon als agents de la Policia Local quan constaten directament la comissió d'una infracció."
+      ],
+      "respuesta": "C",
+      "explicacion": "LRBRL arts. 21.1.n i 21.3; TRLMRLC art. 237.5.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-017",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 17,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "D'acord amb la Llei 7/1985, i llevat de previsió legal diferent, quins són els límits màxims de les multes per infracció de les ordenances locals?",
+      "opciones": [
+        "Lleus: 750 euros; greus: 1.500 euros; molt greus: 3.000 euros.",
+        "Lleus: 750 euros; greus: 2.000 euros; molt greus: 3.000 euros.",
+        "Lleus: 600 euros; greus: 1.500 euros; molt greus: 3.000 euros.",
+        "Lleus: 750 euros; greus: 1.500 euros; molt greus: 6.000 euros."
+      ],
+      "respuesta": "A",
+      "explicacion": "LRBRL art. 141: límits generals, llevat de previsió legal diferent.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-018",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 18,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "Atenent exclusivament la literalitat del Decret legislatiu 2/2003, quin límit de multa s'estableix per als municipis de 5.001 a 20.000 habitants, en absència d'un règim sancionador específic establert per llei?",
+      "opciones": [
+        "150,25 euros.",
+        "300,51 euros.",
+        "450,76 euros.",
+        "901,52 euros."
+      ],
+      "respuesta": "B",
+      "explicacion": "TRLMRLC art. 237.3, literalitat. Cal distingir els límits posteriors de l'art. 141 LRBRL en el seu àmbit material.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-019",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 19,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "Quina de les conductes següents està expressament prevista com a infracció molt greu en la classificació de la Llei 7/1985?",
+      "opciones": [
+        "Qualsevol deteriorament d'un element del mobiliari urbà, independentment de la seva intensitat.",
+        "Qualsevol molèstia que afecti la tranquil·litat dels veïns.",
+        "Impedir que una persona utilitzi un servei públic al qual té dret.",
+        "Qualsevol incompliment de les condicions d'utilització d'un servei públic."
+      ],
+      "respuesta": "C",
+      "explicacion": "LRBRL art. 140.1.b: impedir l'ús d'un servei públic a qui hi té dret.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-020",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 20,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "L'alcalde dicta un ban ordinari que recorda una prohibició ja establerta en una ordenança municipal. Un agent de la Policia Local constata que un ciutadà incompleix aquesta prohibició. Quina actuació és jurídicament correcta?",
+      "opciones": [
+        "Sancionar directament el ciutadà per desobediència a l'autoritat de l'alcalde.",
+        "Denunciar exclusivament l'incompliment del ban, encara que la conducta no estigui tipificada.",
+        "Abstenir-se de denunciar, atès que els bans ordinaris no tenen naturalesa reglamentària.",
+        "Formular la denúncia d'acord amb la normativa que tipifica la conducta infractora, perquè l'òrgan competent resolgui el procediment corresponent."
+      ],
+      "respuesta": "D",
+      "explicacion": "Cal tipicitat i competència sancionadora; el ban recordatori no crea una infracció autònoma.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-021",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 21,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte i règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "En un municipi de règim comú, una ordenança ordinària obté cinc vots favorables, quatre de contraris i quatre abstencions. Quina és la conseqüència?",
+      "opciones": [
+        "No s'aprova perquè no assoleix set vots favorables.",
+        "No s'aprova perquè les abstencions computen com a vots contraris.",
+        "Cal repetir la votació sense comptar els membres que s'han abstingut.",
+        "S'aprova perquè els vots favorables superen els contraris."
+      ],
+      "respuesta": "D",
+      "explicacion": "LRBRL art. 47.1: la majoria simple exigeix més vots favorables que contraris.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-022",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 22,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte i règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "El ple aprova inicialment una ordenança i, durant el termini d'informació pública, es presenta una única reclamació. Què correspon fer?",
+      "opciones": [
+        "Elevar automàticament l'acord a definitiu si la reclamació no modifica el text.",
+        "Resoldre la reclamació i adoptar l'acord d'aprovació definitiva pel ple.",
+        "Traslladar la reclamació a l'alcalde perquè aprovi definitivament l'ordenança.",
+        "Repetir sempre l'aprovació inicial i tot el termini d'informació pública."
+      ],
+      "respuesta": "B",
+      "explicacion": "LRBRL art. 49: amb reclamacions presentades cal resoldre-les i aprovar definitivament.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-023",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 23,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte i règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Quina relació hi ha entre la potestat reglamentària municipal i la legislació sectorial?",
+      "opciones": [
+        "L'ordenança pot concretar la regulació legal dins de les competències locals, però no contradir-la.",
+        "L'ordenança pot substituir una norma legal sectorial quan regula un interès exclusivament municipal.",
+        "La legislació sectorial només vincula les ordenances aprovades després de la seva entrada en vigor.",
+        "L'ordenança pot establir excepcions a la llei sempre que siguin més restrictives."
+      ],
+      "respuesta": "A",
+      "explicacion": "TRLMRLC art. 237.1: les ordenances i bans no poden contradir les lleis ni altres disposicions generals.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-024",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 24,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte i règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Una ordenança ordinària ha estat aprovada definitivament i ha transcorregut el termini legal de quinze dies hàbils, però al BOP només s'ha publicat un extracte del text. Quina afirmació és correcta?",
+      "opciones": [
+        "És aplicable perquè l'acord definitiu ja és executiu.",
+        "És aplicable si el text íntegre es pot consultar al web municipal.",
+        "No pot entrar en vigor fins que se'n publiqui íntegrament el text al BOP.",
+        "No pot entrar en vigor fins que es publiqui íntegrament al DOGC."
+      ],
+      "respuesta": "C",
+      "explicacion": "LRBRL art. 70.2: la publicació íntegra al BOP és imprescindible.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-025",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 25,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte i règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Quina actuació correspon a la comissió informativa quan s'han presentat reclamacions durant la tramitació d'una ordenança?",
+      "opciones": [
+        "Resoldre definitivament les reclamacions i aprovar el text.",
+        "Proposar-ne l'estimació o desestimació, total o parcial, i formular la proposta d'aprovació.",
+        "Remetre-les a l'alcalde perquè decideixi si cal sotmetre-les al ple.",
+        "Redactar necessàriament un nou avantprojecte i obrir un nou tràmit d'informació pública."
+      ],
+      "respuesta": "B",
+      "explicacion": "ROAS art. 64.1: la comissió proposa; el ple resol.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-026",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 26,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte i règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "En una iniciativa veïnal per elaborar una ordenança, quin tràmit específic preveu el ROAS després de l'aprovació inicial?",
+      "opciones": [
+        "La ratificació de la iniciativa per tots els veïns del municipi.",
+        "L'aprovació del projecte pels promotors abans de l'aprovació definitiva.",
+        "La substitució de la informació pública per l'audiència dels promotors.",
+        "L'audiència als veïns o associacions que han exercit la iniciativa, sense substituir la informació pública."
+      ],
+      "respuesta": "D",
+      "explicacion": "ROAS art. 63.3: audiència dels promotors en els termes reglamentaris.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-027",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 27,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte i règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Una ordenança ordinària ja s'ha publicat íntegrament al BOP. Quina publicitat complementària preveu el ROAS al DOGC?",
+      "opciones": [
+        "La publicació íntegra obligatòria del mateix text.",
+        "La publicació exclusiva de les sancions que conté l'ordenança.",
+        "L'anunci de la referència del BOP on s'ha publicat íntegrament el text.",
+        "La publicació de l'acta del ple que en va acordar l'aprovació inicial."
+      ],
+      "respuesta": "C",
+      "explicacion": "ROAS art. 66.1: al DOGC es publica la referència del BOP.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-028",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 28,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte i règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Un ajuntament vol modificar només un article d'una ordenança ordinària. Quin règim s'ha de seguir, com a regla general?",
+      "opciones": [
+        "El procediment legal d'aprovació d'ordenances, encara que la modificació sigui parcial.",
+        "Un decret d'alcaldia amb informació pública de quinze dies.",
+        "Un acord definitiu del ple sense informació pública, perquè no es crea una norma nova.",
+        "Un ban ratificat pel ple en la sessió següent."
+      ],
+      "respuesta": "A",
+      "explicacion": "ROAS art. 60.1: aprovació i modificació segueixen el procediment normatiu aplicable.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-029",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 29,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte i règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Quina diferència existeix entre l'aprovació d'una ordenança ordinària i la d'una ordenança fiscal?",
+      "opciones": [
+        "Les fiscals les aprova l'alcalde i les ordinàries, el ple.",
+        "Les fiscals no requereixen exposició pública.",
+        "Les fiscals exigeixen sempre majoria absoluta i les ordinàries, majoria simple.",
+        "Les fiscals tenen un règim específic de tramitació i publicació establert per la legislació d'hisendes locals."
+      ],
+      "respuesta": "D",
+      "explicacion": "TRLRHL arts. 15-19; LRBRL art. 70.2: règim especial fiscal.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-030",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 30,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Concepte i règim d'aprovació",
+      "idioma": "Catalán",
+      "pregunta": "Un ban d'urgència estableix temporalment una mesura general necessària per afrontar un perill greu. Quan desapareix la situació que la justifica, què succeeix?",
+      "opciones": [
+        "La mesura no es pot mantenir emparant-se exclusivament en l'urgència desapareguda.",
+        "La mesura continua vigent fins a la seva derogació expressa pel ple, en qualsevol cas.",
+        "La mesura es converteix automàticament en una ordenança municipal.",
+        "La mesura conserva la vigència durant trenta dies addicionals."
+      ],
+      "respuesta": "A",
+      "explicacion": "ROAS art. 67.2: les normes generals per ban només es justifiquen mentre perdura la urgència.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-031",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 31,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Destinataris",
+      "idioma": "Catalán",
+      "pregunta": "Una empresa amb domicili social fora del municipi desenvolupa una activitat temporal dins del terme municipal. Quina afirmació és correcta?",
+      "opciones": [
+        "Només està subjecta a les ordenances del municipi on té el domicili social.",
+        "Només està subjecta a les ordenances locals si hi té un establiment permanent.",
+        "Està subjecta a les ordenances locals aplicables a l'activitat que desenvolupa al municipi.",
+        "Està subjecta a les ordenances locals únicament si ha rebut una notificació individual."
+      ],
+      "respuesta": "C",
+      "explicacion": "La subjecció deriva de l'àmbit material i territorial de la norma.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-032",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 32,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Destinataris",
+      "idioma": "Catalán",
+      "pregunta": "Un ciutadà incompleix una ordenança vigent i al·lega que desconeixia la prohibició. Quina afirmació és correcta?",
+      "opciones": [
+        "El desconeixement impedeix sempre apreciar responsabilitat administrativa.",
+        "El desconeixement no l'eximeix per si sol, però cal acreditar la responsabilitat exigible.",
+        "El desconeixement és irrellevant fins i tot si no hi ha hagut dolo ni culpa.",
+        "Només se'l pot sancionar si anteriorment havia rebut un advertiment policial."
+      ],
+      "respuesta": "B",
+      "explicacion": "Codi civil art. 6.1 i Llei 40/2015 art. 28: ignorància no excusa automàticament, responsabilitat per dol o culpa.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-033",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 33,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "Quins principis regeixen específicament la intervenció local sobre l'activitat dels ciutadans segons la Llei 7/1985?",
+      "opciones": [
+        "Igualtat de tracte, necessitat i proporcionalitat.",
+        "Jerarquia, desconcentració i coordinació.",
+        "Publicitat, concurrència i especialitat pressupostària.",
+        "Eficàcia, jerarquia i descentralització."
+      ],
+      "respuesta": "A",
+      "explicacion": "LRBRL art. 84.2: igualtat de tracte, necessitat i proporcionalitat.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-034",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 34,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "En quin supòsit habilita la Llei 7/1985 els ens locals per tipificar infraccions en matèria de convivència i ús d'espais i serveis públics, d'acord amb els criteris del seu títol XI?",
+      "opciones": [
+        "Quan existeix normativa sectorial específica, encara que aquesta estableixi un règim incompatible.",
+        "Sempre que el ple aprovi l'ordenança per majoria absoluta.",
+        "Només quan el municipi supera els 20.000 habitants.",
+        "En defecte de normativa sectorial específica aplicable a la matèria."
+      ],
+      "respuesta": "D",
+      "explicacion": "LRBRL art. 139: habilitació en defecte de normativa sectorial específica.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-035",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 35,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "D'acord amb la Llei 16/1991, quina naturalesa té l'actuació policial destinada a comprovar una llicència municipal i el compliment d'una ordenança?",
+      "opciones": [
+        "Policia judicial, sempre que es pugui obrir un expedient sancionador.",
+        "Policia administrativa, sens perjudici d'altres funcions si apareixen indicis de delicte.",
+        "Policia de seguretat ciutadana exclusivament, perquè es controla una activitat privada.",
+        "Policia judicial per delegació de l'alcalde."
+      ],
+      "respuesta": "B",
+      "explicacion": "Llei 16/1991 art. 11.d i LO 2/1986 art. 53.1.d: policia administrativa.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-036",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 36,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "Un agent formalitza una denúncia per infracció d'una ordenança. Quin valor tenen els fets que ha constatat directament i documentat d'acord amb els requisits legals?",
+      "opciones": [
+        "Constitueixen una prova que no es pot desvirtuar en via administrativa.",
+        "Tenen el mateix valor que una mera sospita, fins que l'agent els ratifica judicialment.",
+        "Constitueixen prova, llevat que s'acrediti el contrari.",
+        "Tenen valor probatori únicament si el presumpte infractor els reconeix."
+      ],
+      "respuesta": "C",
+      "explicacion": "Llei 39/2015 art. 77.5: valor probatori dels fets constatats, amb prova en contrari.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-037",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 37,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "Una llei sectorial aplicable a una determinada infracció municipal preveu una multa màxima de 5.000 euros. Quina afirmació és correcta respecte del límit general de 3.000 euros de la Llei 7/1985?",
+      "opciones": [
+        "La multa no pot superar els 3.000 euros en cap municipi.",
+        "El municipi pot superar els 3.000 euros només si té més de 250.000 habitants.",
+        "Cal una autorització de la Generalitat per superar els 3.000 euros.",
+        "La previsió legal sectorial pot permetre superar el límit general, si és aplicable al cas."
+      ],
+      "respuesta": "D",
+      "explicacion": "LRBRL art. 141: els màxims generals operen llevat de previsió legal diferent.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-038",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 38,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "Segons la classificació general de la Llei 7/1985, quin criteri permet diferenciar les infraccions greus de les lleus?",
+      "opciones": [
+        "La quantia de la multa que decideixi imposar inicialment l'agent denunciant.",
+        "L'existència d'una denúncia prèvia en el mateix any natural.",
+        "La intensitat de la perturbació o del deteriorament, segons els criteris legals.",
+        "El nombre d'habitants del municipi on es comet la infracció."
+      ],
+      "respuesta": "C",
+      "explicacion": "LRBRL art. 140.2: intensitat de la perturbació o dels danys, segons els béns afectats.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-039",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 39,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "Una infracció d'una ordenança ha causat danys en un equipament municipal. És compatible la sanció administrativa amb l'exigència de reparar el dany?",
+      "opciones": [
+        "Sí, la sanció i el restabliment de la situació alterada poden ser compatibles.",
+        "No, perquè constituiria necessàriament una doble sanció pels mateixos fets.",
+        "Només si la infracció està classificada com a molt greu.",
+        "Només si el ple aprova individualment la reparació i la sanció."
+      ],
+      "respuesta": "A",
+      "explicacion": "Llei 40/2015 art. 28.2: compatibilitat de responsabilitat sancionadora amb reposició i indemnització.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    },
+    {
+      "id": "CHATI-ALELLA-T07-040",
+      "examen": "CHATI-ALELLA-T07",
+      "numero": 40,
+      "tipo": "Ordinaria",
+      "categoria": "Temario",
+      "tema": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
+      "subtema": "Control del seu compliment",
+      "idioma": "Catalán",
+      "pregunta": "Quina afirmació és correcta sobre la impugnació d'una ordenança municipal de naturalesa reglamentària?",
+      "opciones": [
+        "S'ha d'interposar necessàriament un recurs de reposició abans d'acudir als tribunals.",
+        "No hi cap recurs administratiu directe contra la disposició general, sens perjudici de la seva impugnació judicial.",
+        "Només es pot impugnar quan s'ha imposat una sanció en aplicació seva.",
+        "S'ha d'interposar sempre un recurs d'alçada davant la Generalitat."
+      ],
+      "respuesta": "B",
+      "explicacion": "Llei 39/2015 art. 112.3 i LJCA arts. 25-26: impugnació judicial directa o indirecta.",
+      "vigencia": "Verificada",
+      "fuente": "Entreno Chati · OPOS ALELLA · pregunta de elaboración propia"
+    }
+  ],
+  "examenes": [
+    {
+      "id": "CHATI-ALELLA-T07",
+      "municipio": "Entreno Chati",
+      "fecha": "11/12/2026",
+      "modelo": "Tema 7 · Preguntas propias (no examen oficial)",
+      "titulo": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment."
+    }
+  ],
   "temas": [
     {
       "id": "ALELLA-T07",
       "titulo": "Tema 7 — Les ordenances i els bans. Concepte. Règim d’aprovació. Destinataris. Control del seu compliment.",
       "proyecto": "OPOS - ALELLA 2",
-      "estado": "Pendiente de recuperar los enunciados y opciones originales",
-      "esperadas": 20
+      "estado": "Completo",
+      "esperadas": 40
     }
   ]
 }
